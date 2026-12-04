@@ -51,7 +51,7 @@ def coverage(sr):
     save(fig, "coverage.svg")
 
 
-def detector_intervals(by_model):
+def detector_intervals(by_model, metric, title, xlabel):
     detectors = {
         "fast_gpt2": "Fast-GPT2", "desklib": "Desklib", "roberta": "RoBERTa",
         "superannotate": "SuperAnnotate", "radar": "RADAR", "mage": "MAGE",
@@ -61,11 +61,11 @@ def detector_intervals(by_model):
         ("deepseek-v4-flash-0731", "DeepSeek", CHANGED, "s", .14),
     )
     fig, ax = plt.subplots(figsize=(8.8, 4.2), layout="constrained")
-    ax.set_title("How adding a plan changed detector AUROC", loc="left", fontweight="bold", pad=30)
+    ax.set_title(title, loc="left", fontweight="bold", pad=30)
     ax.axvline(0, color="#536984", linewidth=1, linestyle="--")
     for model, label, color, marker, offset in models:
         for i, key in enumerate(detectors):
-            stat = by_model[model]["detectors"][key]["delta_auroc"]
+            stat = by_model[model]["detectors"][key][f"delta_{metric}"]
             center = stat["estimate"] * 100
             lo, hi = (v * 100 for v in stat["ci95"])
             ax.errorbar(center, i + offset, xerr=[[center - lo], [hi - center]],
@@ -73,13 +73,13 @@ def detector_intervals(by_model):
                         label=label if i == 0 else None)
     ax.set_yticks(range(len(detectors)), detectors.values())
     ax.invert_yaxis()
-    ax.set_xlabel("AUROC change, SR − R (percentage points) · 95% paired bootstrap intervals", labelpad=9)
+    ax.set_xlabel(xlabel, labelpad=9)
     ax.set_axisbelow(True)
     ax.grid(axis="y", color="#dbe4eb", linewidth=.8)
     ax.spines[["right", "top", "left"]].set_visible(False)
     ax.tick_params(axis="y", length=0)
     ax.legend(loc="lower right", bbox_to_anchor=(1, 1.015), ncols=2, frameon=False)
-    save(fig, "sr-auroc.svg")
+    save(fig, f"sr-{metric}.svg")
 
 
 if __name__ == "__main__":
@@ -88,4 +88,8 @@ if __name__ == "__main__":
                          "xtick.color": INK, "ytick.color": INK, "svg.hashsalt": "b31-readme"})
     archived = read_result("sr/live_analysis/paired_analysis.json")["analysis"]["strata"]["same_batch|plan_used"]
     coverage(archived["summary"])
-    detector_intervals(archived["paired_bootstrap_by_model"])
+    by_model = archived["paired_bootstrap_by_model"]
+    detector_intervals(by_model, "auroc", "How adding a plan changed detector AUROC",
+                       "AUROC change, SR − R (percentage points) · 95% paired bootstrap intervals")
+    detector_intervals(by_model, "fnr", "How adding a plan changed the false-negative rate",
+                       "FNR change, SR − R (percentage points) · Positive = more missed detections")
