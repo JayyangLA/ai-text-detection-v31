@@ -1,20 +1,20 @@
 # Route B31 · 检索、规划与审阅对照
 
-B31 在 [Route B3](https://github.com/JayyangLA/route-b3-ai-text-detection) 的生成工作流和六个 AI 文本检测器上增加了逐题证据审计、规划校验，以及能单独比较检索证据、规划和审阅建议的对照。问题、模型、seed、原检索片段和检测阈值因此可以逐项核查。 [工作区导航](WORKSPACE_PATHS.md)
+B31 沿用 B3 的生成流程和六个检测器，在 LFRQA 上逐题核对三个问题：检索片段支持了哪些事实，规划让初稿多答对或漏答了什么，审阅建议让同一份初稿改对或改错了什么。 [B3 基线](https://github.com/JayyangLA/route-b3-ai-text-detection) · [工作区导航](WORKSPACE_PATHS.md)
 
 ## 相对 B3 的改进
 
 | 环节 | B31 的改动 | 核验证据 |
 |---|---|---|
-| 检索 | 在文档命中之外，核查实际进入 Writer 的 top-3 片段能支持哪些事实。用单段替换检验新证据的作用。 | LFRQA 40 题中，10 题命中标注文档，21 题的片段完整支持至少一个关键事实。归档审计涵盖 480 份 D、S、R 答案。 [逐题报告](deliverables/LFRQA_AUDIT_ZH.md) |
-| 规划 | 校验结束状态、JSON 结构和来源 ID。无效或截断的规划回退到无规划 Writer，记录原始输出和回退原因。 | 复核 440 份 B3 规划。438 份有效规划的 Writer 请求逐字段一致，另 2 份非法 JSON 从预写区移除。 [改动与验收](deliverables/DEFECTS_ZH.md) |
-| 审阅 | 为同一初稿构造空反馈和保留建议两臂，固定修订提示、长度约束及其它设置。 | 160 组归档请求中有 69 组可比较两种不同输入。同期、跨日和同次补发的结果分别报告。 [完整结果](deliverables/M_EMPTY_FEEDBACK_ZH.md) |
+| 检索 | 逐题标注 Writer 收到的 top-3 片段能支持哪些事实，再做一次只替换其中一段的对照。 | LFRQA 40 题中，10 题命中标注文档，21 题的片段完整支持至少一个关键事实。审计覆盖 480 份答案，含直接写作、规划后写作和检索后写作。 [逐题报告](deliverables/LFRQA_AUDIT_ZH.md) |
+| 规划 | Writer 收到规划前先检查结束状态、JSON 结构和来源 ID。规划无效或被截断时，Writer 直接根据原问题和证据作答。 | 复核 440 份 B3 规划。438 份有效规划对应的 Writer 请求与 B3 逐字段一致。另有 2 份非法 JSON，B31 会将它们从预写区移除。 [改动与验收](deliverables/DEFECTS_ZH.md) |
+| 审阅 | 同一份初稿都修订一轮，一臂保留内容建议，一臂清空建议。两臂使用相同的修订提示、长度约束和采样设置。 | 160 组归档请求中，69 组原本有内容建议，可用于两臂对照。同期、跨日补齐和两臂同次补发分别统计。 [完整结果](deliverables/M_EMPTY_FEEDBACK_ZH.md) |
 
-## 已完成的实验
+## 三个对照测到了什么
 
 ![三个 LFRQA 对照各自的完整事实覆盖。单段替换 10 到 24，反馈建议 92 到 98，加入规划 385 到 357。](deliverables/figures/coverage.svg)
 
-图中各面板有独立的计数轴。R 面板统计预先指定的目标事实。M 和 SR 面板统计全部关键与补充要点的完整覆盖，同一要点可在不同答案中重复计数。
+每个面板用自己的计数轴。R 只数预先指定的目标事实，M 和 SR 数全部关键与补充要点。同一个要点在不同答案里答对时分别计数。
 
 | 对照 | 样本 | 事实完整覆盖 | 确认错误 |
 |---|---:|---:|---:|
@@ -24,17 +24,19 @@ B31 在 [Route B3](https://github.com/JayyangLA/route-b3-ai-text-detection) 的�
 | M 空反馈 → 保留建议 | 两臂同次补发 1 对 | 1 → 0 | 1 → 1 |
 | R → SR，固定证据再加规划 | 40 题 · 160 对 | 385 → 357 | 51 → 46 |
 
-单段替换补到了目标事实，同时带入了两个额外错误。保留建议的同期净增来自补充事实，关键事实新增 7 次、失去 8 次。加入规划后关键事实新增 21 次、失去 48 次。48 次失去中，规划漏列 23 次、只列部分 20 次、写错 5 次。 [证据替换](deliverables/R_SWAP_ZH.md) · [审阅反馈](deliverables/M_EMPTY_FEEDBACK_ZH.md) · [规划对照](deliverables/LFRQA_SR_LIVE_ZH.md) · [69 条事实变化的追溯](deliverables/LFRQA_SR_FACT_TRACE_ZH.md)
+- **替换一段证据后，答案答对了更多目标事实，错误也多了两个。** 这项结果来自表中的 4 道题。 [证据替换](deliverables/R_SWAP_ZH.md)
+- **同期保留审阅建议后，多答对的是补充事实。** 关键事实新增 7 次、失去 8 次。 [审阅反馈](deliverables/M_EMPTY_FEEDBACK_ZH.md)
+- **加规划后，答案答对的事实更少，确认错误也更少。** 关键事实新增 21 次、失去 48 次。失去的事实中，规划漏列 23 次、只列部分 20 次、写错 5 次。 [规划对照](deliverables/LFRQA_SR_LIVE_ZH.md) · [69 条事实变化的追溯](deliverables/LFRQA_SR_FACT_TRACE_ZH.md)
 
 ### 六个检测器的变化
 
 ![SR 相对 R 的 AUROC 差值。六个检测器各画两种生成器的点估计与区间。](deliverables/figures/sr-auroc.svg)
 
-SR−R 使用同一组 100 份人类答案，每个生成器比较 80 对。图中区间为按题配对重抽的未调整 95% 百分位区间，题内保留两个 seed。Qwen 的 MAGE 差值为 −12.14 个百分点，DeepSeek 的 SuperAnnotate 为 −4.15 个百分点，这两项的区间均低于零。所有 FNR 差值区间都包含零。 [完整点估计、区间和报警数](deliverables/LFRQA_SR_LIVE_ZH.md#六个检测器)
+加入规划后，MAGE 对 Qwen 答案的 AUROC 下降 12.14 个百分点，SuperAnnotate 对 DeepSeek 答案下降 4.15 个百分点。这两项的 95% 区间均低于零，所有漏检率差值的区间都包含零。每个生成器比较 80 对答案，使用同一组 100 份人类答案作为参照。区间按题重抽，同题的两个 seed 一起抽，未作多重比较校正。 [完整点估计、区间和报警数](deliverables/LFRQA_SR_LIVE_ZH.md#六个检测器)
 
 ### 新版 Planner 的进度
 
-“先列清题目要求再取证”和“逐项核对证据、动作与适用条件”都已完成 160 对的离线输入验收。两项改动对初稿质量的影响待同期生成与盲评。 [对照设计、验收和预算](deliverables/LFRQA_PLANNER_CONTROLS_ZH.md)
+两个新版 Planner 各有 160 对输入通过离线验收。一版让 Planner 先列清题目要求再取证，另一版逐项核对证据、动作和适用条件。两版对初稿质量的影响还要用同期生成和盲评来测。 [对照设计、验收和预算](deliverables/LFRQA_PLANNER_CONTROLS_ZH.md)
 
 ## 阅读与复算
 
