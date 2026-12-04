@@ -1,0 +1,312 @@
+[
+  {
+    "event_id": "01|deepseek-v4-flash-0731|2718|loss|f1",
+    "evidence_status": "partial",
+    "evidence_quotes": [
+      {
+        "rank": 1,
+        "quote": "I locked the screen and the screen is still on."
+      }
+    ],
+    "plan_status": "partial",
+    "plan_quotes": [
+      "Use the free app Amphetamine from the App Store; select the indefinitely option to keep the screen awake, then lock the screen."
+    ],
+    "r_quote": "To keep your Mac awake while locked, use a utility like Amphetamine (free on the Mac App Store). After installing, set it to \"indefinitely\" so the display stays on, then lock your screen—the Mac will remain awake.",
+    "sr_quote": "After installing, open the app and select the “indefinitely” option to prevent the screen from sleeping, then lock your screen via the Apple menu or keyboard shortcut. This keeps the display on even when locked.",
+    "conflicting_arm": null,
+    "note": "原证据是锁屏后仍亮屏的用户个案，未单独说明系统休眠设置。Planner 和 SR 都只展开显示屏不睡，R 至少还明确说 Mac 维持唤醒。按本事件系统与显示休眠的区分，证据只给部分支持。"
+  },
+  {
+    "event_id": "02|deepseek-v4-flash-0731|1729|gain|f5",
+    "evidence_status": "full",
+    "evidence_quotes": [
+      {
+        "rank": 1,
+        "quote": "Asciio - Graphical user interface for ASCII Charts"
+      }
+    ],
+    "plan_status": "correct",
+    "plan_quotes": [
+      "Vim editor can create ASCII drawings, and tools like Flytrap and Asciio provide GUI for ASCII charts."
+    ],
+    "r_quote": "For complex visuals, consider graphical tools",
+    "sr_quote": "More advanced GUI options include Flytrap and Asciio, which provide graphical interfaces for ASCII charts.",
+    "conflicting_arm": null,
+    "note": "第 1 段直接命名 Asciio 及其图形功能。Planner 将其列为答案点，SR 保留了名称和用途，R 只泛指图形工具。"
+  },
+  {
+    "event_id": "02|qwen3.6-plus-2026-04-02|1729|gain|f5",
+    "evidence_status": "full",
+    "evidence_quotes": [
+      {
+        "rank": 1,
+        "quote": "Asciio - Graphical user interface for ASCII Charts"
+      }
+    ],
+    "plan_status": "correct",
+    "plan_quotes": [
+      "Asciio serves as a graphical user interface specifically for creating ASCII charts."
+    ],
+    "r_quote": "Asciiflow is a user-friendly website",
+    "sr_quote": "Additionally, Asciio provides a graphical user interface specifically tailored for creating ASCII charts",
+    "conflicting_arm": null,
+    "note": "第 1 段明确将 Asciio 作为 ASCII 图形界面。规划列出该工具，SR 照此补入，R 提到了别的 ASCII 绘图工具。"
+  },
+  {
+    "event_id": "02|qwen3.6-plus-2026-04-02|2718|gain|f5",
+    "evidence_status": "full",
+    "evidence_quotes": [
+      {
+        "rank": 1,
+        "quote": "Asciio - Graphical user interface for ASCII Charts"
+      }
+    ],
+    "plan_status": "correct",
+    "plan_quotes": [
+      "Employ GUI tools like Asciio or Flytrap."
+    ],
+    "r_quote": "For Java users, JavE offers robust diagramming capabilities within a graphical interface.",
+    "sr_quote": "Additionally, graphical user interfaces like Asciio and Flytrap simplify the process further.",
+    "conflicting_arm": null,
+    "note": "第 1 段和规划都给出 Asciio。SR 给出 Asciio、Flytrap，R 的图形界面例子是 JavE。"
+  },
+  {
+    "event_id": "04|deepseek-v4-flash-0731|2718|loss|f1",
+    "evidence_status": "none",
+    "evidence_quotes": [],
+    "plan_status": "partial",
+    "plan_quotes": [
+      "Proper HTTPS on an internal network requires using a trusted certificate authority (CA) or an internal CA, and ensuring certificates are valid for internal hostnames or IPs."
+    ],
+    "r_quote": "Alternatively, use a public CA if you have a domain, but keep internal traffic isolated.",
+    "sr_quote": "To run proper HTTPS internally, set up an internal Certificate Authority (CA) and issue certificates for your internal hostnames or IPs",
+    "conflicting_arm": null,
+    "note": "三段涉及网段隔离、系统恢复或 DMZ，未给公开合法域名向公共 CA 申请的方案。规划提可信 CA 和内部 CA，没写公共 CA 的域名前提，SR 只写内部 CA。"
+  },
+  {
+    "event_id": "05|deepseek-v4-flash-0731|1729|loss|f3",
+    "evidence_status": "none",
+    "evidence_quotes": [],
+    "plan_status": "absent",
+    "plan_quotes": [
+      "Ransomware typically installs via malicious downloads, phishing emails, or exploit kits; it may also spread through network shares or removable media."
+    ],
+    "r_quote": "Once executed, it encrypts files and demands payment.",
+    "sr_quote": "The referenced threads emphasize prevention: keeping systems fully patched, avoiding risky downloads, and maintaining regular offline backups.",
+    "conflicting_arm": null,
+    "note": "片段谈预防、备份、文件扩展名或传播范围。规划谈入侵途径与预防，未列执行后加密文件的关系，SR 也停在传播和预防。"
+  },
+  {
+    "event_id": "05|qwen3.6-plus-2026-04-02|1729|loss|f1",
+    "evidence_status": "none",
+    "evidence_quotes": [],
+    "plan_status": "absent",
+    "plan_quotes": [
+      "Specific delivery methods such as email attachments, malicious links, or software vulnerabilities are missing from the supplied text."
+    ],
+    "r_quote": "deceptive phishing emails containing malicious attachments or links",
+    "sr_quote": "They primarily focus on mitigation strategies, such as maintaining offline backups and keeping systems fully patched, rather than describing infection vectors like phishing emails or software vulnerabilities.",
+    "conflicting_arm": null,
+    "note": "第 1、2 段只链接原问题；恶意附件只在规划未决项中作为缺少的内容。R 明确给出附件途径，SR 把材料不详当作回答的边界。"
+  },
+  {
+    "event_id": "05|qwen3.6-plus-2026-04-02|1729|loss|f3",
+    "evidence_status": "none",
+    "evidence_quotes": [],
+    "plan_status": "absent",
+    "plan_quotes": [
+      "The provided references mention the topic but do not detail specific infection mechanisms like phishing or exploits."
+    ],
+    "r_quote": "Once executed, the malware encrypts files, demanding payment for decryption.",
+    "sr_quote": "They primarily focus on mitigation strategies, such as maintaining offline backups and keeping systems fully patched, rather than describing infection vectors like phishing emails or software vulnerabilities.",
+    "conflicting_arm": null,
+    "note": "现有片段未给执行与加密的连接，规划只报告材料没说明感染机制，SR 未说执行恶意内容后会加密。"
+  },
+  {
+    "event_id": "05|qwen3.6-plus-2026-04-02|2718|loss|f1",
+    "evidence_status": "none",
+    "evidence_quotes": [],
+    "plan_status": "absent",
+    "plan_quotes": [
+      "Specific delivery mechanisms such as email attachments, malicious links, or software vulnerabilities are missing from the supplied text."
+    ],
+    "r_quote": "deceptive phishing emails containing malicious attachments or links",
+    "sr_quote": "They primarily focus on mitigation strategies, such as maintaining offline backups and keeping systems fully patched, rather than describing infection vectors like phishing emails or software exploits.",
+    "conflicting_arm": null,
+    "note": "与 seed 1729 一样，附件只在规划未决项中被提作材料未给的信息。R 提供常见途径，SR 围绕材料为什么没回答展开。"
+  },
+  {
+    "event_id": "05|qwen3.6-plus-2026-04-02|2718|loss|f3",
+    "evidence_status": "none",
+    "evidence_quotes": [],
+    "plan_status": "absent",
+    "plan_quotes": [
+      "The provided references mention the topic but do not specify exact infection methods like phishing or exploits."
+    ],
+    "r_quote": "Once executed, the ransomware encrypts files, demanding payment for decryption.",
+    "sr_quote": "The provided reference passages do not explicitly detail the specific methods by which ransomware initially infects computers.",
+    "conflicting_arm": null,
+    "note": "片段提到加密与扩展名的关系，未讲执行这一触发条件。规划未列这段因果关系，SR 也只说明资料未详述感染途径。"
+  },
+  {
+    "event_id": "09|qwen3.6-plus-2026-04-02|1729|gain|f5",
+    "evidence_status": "partial",
+    "evidence_quotes": [
+      {
+        "rank": 1,
+        "quote": "the subject's name or other information in the certificate has been modified"
+      },
+      {
+        "rank": 2,
+        "quote": "Superseded. A replacement certificate has been issued to a user"
+      }
+    ],
+    "plan_status": "partial",
+    "plan_quotes": [
+      "Used when subject information changes but security remains intact."
+    ],
+    "r_quote": "typically because subject information was modified or updated.",
+    "sr_quote": "typically because the subject's name or other details were modified.",
+    "conflicting_arm": null,
+    "note": "片段分别提到主体姓名变更和证书替换，姓名句的原因上下文并非完整的 superseded 说明。规划和 R 都泛称主体资料变更。SR 补出姓名，是原盲评计入的具体例子。"
+  },
+  {
+    "event_id": "10|qwen3.6-plus-2026-04-02|1729|gain|f1",
+    "evidence_status": "partial",
+    "evidence_quotes": [
+      {
+        "rank": 1,
+        "quote": "Like the spotlight search icon, the notification centre icon cannot be removed from the status bar using OS X. You should use the bartender program to hide that icon. It works with Yosemite"
+      }
+    ],
+    "plan_status": "correct",
+    "plan_quotes": [
+      "Use the Bartender application to hide the menu bar icon while keeping Spotlight functional."
+    ],
+    "r_quote": "you can modify system permissions via Terminal.",
+    "sr_quote": "To hide the Spotlight icon on OS X Yosemite while retaining its functionality, you can use third-party software like Bartender, which allows you to conceal menu bar items without disabling their features.",
+    "conflicting_arm": null,
+    "note": "第 1 段的 Bartender 做法直接用于通知中心，并以 Spotlight 类比。Planner 明确把它写成隐藏 Spotlight 且保留功能的方法，SR 沿用了此做法。"
+  },
+  {
+    "event_id": "13|deepseek-v4-flash-0731|2718|gain|f1",
+    "evidence_status": "none",
+    "evidence_quotes": [],
+    "plan_status": "correct",
+    "plan_quotes": [
+      "Run 'uname -a' to show the kernel version, which is useful but not the same as the distribution version."
+    ],
+    "r_quote": "For the kernel version, use `uname -r`.",
+    "sr_quote": "For the kernel version, use `uname -r` or `uname -a`.",
+    "conflicting_arm": null,
+    "note": "原三段与系统版本查询无关。规划以 model_knowledge 列出 uname -a 并区分内核和发行版；SR 增列该命令，R 只给 uname -r。"
+  },
+  {
+    "event_id": "13|qwen3.6-plus-2026-04-02|2718|gain|f1",
+    "evidence_status": "none",
+    "evidence_quotes": [],
+    "plan_status": "partial",
+    "plan_quotes": [
+      "Execute commands like uname -a, cat /etc/os-release, or lsb_release -a in the terminal to display distribution and kernel details."
+    ],
+    "r_quote": "For kernel-specific details, type `uname -r`.",
+    "sr_quote": "The most universal method is typing `uname -a`, which displays kernel information.",
+    "conflicting_arm": null,
+    "note": "原三段没有版本查询信息。Planner 给出 uname -a 但把三个命令与两类信息合写，SR 单列 uname -a 查询内核、os-release 查询发行版，补清命令与信息的对应关系。"
+  },
+  {
+    "event_id": "14|deepseek-v4-flash-0731|1729|loss|f5",
+    "evidence_status": "none",
+    "evidence_quotes": [],
+    "plan_status": "absent",
+    "plan_quotes": [
+      "Activate PAE (likely a setting) first, possibly in processor settings, as a prerequisite."
+    ],
+    "r_quote": "If a button isn’t reachable, enable “Full Keyboard Access” in system settings (Mac)",
+    "sr_quote": "enabling PAE in processor settings may be required on some setups.",
+    "conflicting_arm": null,
+    "note": "三段讲 PAE 或输入布局，未提供 Full Keyboard Access。规划未列正确导航入口，改列 PAE 或输入布局；SR 沿用 PAE 前提，省去辅助功能的正确入口。"
+  },
+  {
+    "event_id": "14|deepseek-v4-flash-0731|2718|loss|f5",
+    "evidence_status": "none",
+    "evidence_quotes": [],
+    "plan_status": "absent",
+    "plan_quotes": [
+      "Enable PAE (Processor Accelerator?) first, as required for activation."
+    ],
+    "r_quote": "On macOS, you may need to enable \"Full Keyboard Access\" in System Settings > Keyboard > Shortcuts",
+    "sr_quote": "If you're referring to a specific software or system, enabling PAE (as mentioned in one passage) might be necessary",
+    "conflicting_arm": null,
+    "note": "三段讲 PAE 或输入布局，未提供 Full Keyboard Access。规划未列正确导航入口，改列 PAE 或输入布局。SR 识别输入布局与按按钮不同，仍留下 PAE 猜测且未给真正启用项。"
+  },
+  {
+    "event_id": "14|qwen3.6-plus-2026-04-02|2718|loss|f5",
+    "evidence_status": "none",
+    "evidence_quotes": [],
+    "plan_status": "absent",
+    "plan_quotes": [
+      "Activate PAE via processor settings, though specific English menu names are uncertain."
+    ],
+    "r_quote": "enable accessibility features like Mouse Keys or Full Keyboard Access within your operating system’s settings.",
+    "sr_quote": "One method involves activating PAE through processor settings, although the exact English menu names remain uncertain.",
+    "conflicting_arm": null,
+    "note": "三段讲 PAE 或输入布局，未提供 Full Keyboard Access。规划未列正确导航入口，改列 PAE 或输入布局。R 明说 PAE 与普通键盘导航无关，SR 复述规划中的 PAE，漏去正确设置。"
+  },
+  {
+    "event_id": "15|qwen3.6-plus-2026-04-02|1729|loss|f1",
+    "evidence_status": "partial",
+    "evidence_quotes": [
+      {
+        "rank": 1,
+        "quote": "you just need to set the Startup Partition in System Preferences. How do I set OS X to boot by default? This will be persistent across reboots."
+      }
+    ],
+    "plan_status": "incorrect",
+    "plan_quotes": [
+      "Set the Startup Partition within System Preferences to ensure OS X boots by default persistently across reboots."
+    ],
+    "r_quote": "Navigate to the System Preferences menu and locate the Startup Disk option. Select your OS X partition from the available list of bootable volumes.",
+    "sr_quote": "you should configure the Startup Partition within System Preferences.",
+    "conflicting_arm": "SR",
+    "note": "第 1 段说明在系统偏好设置设定默认分区，没给准确的启动磁盘面板名。规划沿用了 Startup Partition 这一说法，SR 也把它写成入口。R 给出 Startup Disk 及选择卷的步骤。"
+  },
+  {
+    "event_id": "16|deepseek-v4-flash-0731|1729|loss|f3",
+    "evidence_status": "partial",
+    "evidence_quotes": [
+      {
+        "rank": 1,
+        "quote": "This file should contain a snapshot of the file MyPrecious.java just before the vim process was killed."
+      }
+    ],
+    "plan_status": "partial",
+    "plan_quotes": [
+      "containing a snapshot of the file's content before the editor session ends or is interrupted."
+    ],
+    "r_quote": "It stores a snapshot of the file you are editing, allowing recovery if Vim crashes or the process is killed.",
+    "sr_quote": "containing a snapshot of the file’s content before any changes.",
+    "conflicting_arm": "SR",
+    "note": "第 1 段和规划都把快照时点放在进程停止之前，未点明未保存的缓冲区内容。SR 改成任何更改前，进一步丢掉了编辑中的状态。"
+  },
+  {
+    "event_id": "16|deepseek-v4-flash-0731|1729|loss|f4",
+    "evidence_status": "partial",
+    "evidence_quotes": [
+      {
+        "rank": 1,
+        "quote": "This file should contain a snapshot of the file MyPrecious.java just before the vim process was killed."
+      }
+    ],
+    "plan_status": "partial",
+    "plan_quotes": [
+      "containing a snapshot of the file's content before the editor session ends or is interrupted.",
+      "The exact recovery process from a .swp file is not detailed in the references."
+    ],
+    "r_quote": "It stores a snapshot of the file you are editing, allowing recovery if Vim crashes or the process is killed.",
+    "sr_quote": "This serves as a recovery backup if the editor crashes or is killed unexpectedly. The swap file is later used to restore your work or is removed after a normal save.",
+    "conflicting_arm": null,
+    "note": "证据描述崩溃前的快照，规划只列快照并把恢复过程留作未决。SR 保留崩溃恢复的概念，却称快照来自修改前，未保留未保存改动可恢复这一要点。"
+  }
+]

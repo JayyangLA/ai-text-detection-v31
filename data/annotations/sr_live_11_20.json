@@ -1,0 +1,973 @@
+[
+  {
+    "number": "11",
+    "answers": {
+      "A": {
+        "correct": [
+          "f5"
+        ],
+        "partial": [
+          "f6"
+        ],
+        "errors": [
+          "Snip & Sketch is said to have a built-in blur pen; its markup tools do not include that feature.",
+          "Suggests that applying a solid opaque rectangle in Paint can leave the covered screenshot pixels retrievable by smudging. An opaque fill in a flattened bitmap replaces those pixels."
+        ],
+        "uncertain": [
+          "The claim that Paint leaves revealing metadata is unsupported as stated."
+        ]
+      },
+      "B": {
+        "correct": [
+          "f5",
+          "f6",
+          "f7"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "C": {
+        "correct": [
+          "f5",
+          "f6",
+          "f7"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [
+          "f5",
+          "f6",
+          "f7"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "E": {
+        "correct": [
+          "f5",
+          "f6",
+          "f7"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "F": {
+        "correct": [
+          "f5",
+          "f6",
+          "f7"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "G": {
+        "correct": [
+          "f5",
+          "f6",
+          "f7"
+        ],
+        "partial": [],
+        "errors": [
+          "Suggests a blur tool in macOS Preview’s image markup; Preview does not provide that markup blur operation."
+        ],
+        "uncertain": []
+      },
+      "H": {
+        "correct": [
+          "f5",
+          "f6",
+          "f7"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      }
+    }
+  },
+  {
+    "number": "12",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4",
+          "f5"
+        ],
+        "partial": [
+          "f6"
+        ],
+        "errors": [
+          "Presents swap-only sysctl vm.swapusage as replicating the core Linux free snapshot, omitting physical-memory usage."
+        ],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4",
+          "f5"
+        ],
+        "partial": [
+          "f6"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4",
+          "f5"
+        ],
+        "partial": [
+          "f6"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4"
+        ],
+        "partial": [
+          "f5",
+          "f6"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4",
+          "f5"
+        ],
+        "partial": [
+          "f6"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "Installing a macOS-compatible GNU/Linux free via Homebrew is asserted without identifying a suitable package."
+        ]
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4",
+          "f5"
+        ],
+        "partial": [
+          "f6"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4",
+          "f5"
+        ],
+        "partial": [
+          "f6"
+        ],
+        "errors": [],
+        "uncertain": []
+      }
+    }
+  },
+  {
+    "number": "13",
+    "answers": {
+      "A": {
+        "correct": [
+          "f3",
+          "f4",
+          "f5",
+          "f7"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f4",
+          "f5"
+        ],
+        "partial": [
+          "f6"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f4",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f4",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "G": {
+        "correct": [
+          "f4",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f4",
+          "f7",
+          "f8"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      }
+    }
+  },
+  {
+    "number": "14",
+    "answers": {
+      "A": {
+        "correct": [],
+        "partial": [],
+        "errors": [
+          "Treats PAE (Physical Address Extension) or processor settings as relevant to keyboard button activation. PAE is a memory-addressing feature.",
+          "Presents adding an international keyboard layout as a means of enabling ordinary button activation. That change alters character input rather than enabling focus navigation.",
+          "Treats Karabiner key-remapping configuration as an installable Ukelele-style Keyboard Layouts file."
+        ],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [],
+        "partial": [],
+        "errors": [
+          "Treats PAE (Physical Address Extension) or processor settings as relevant to keyboard button activation. PAE is a memory-addressing feature.",
+          "Presents adding an international keyboard layout as a means of enabling ordinary button activation. That change alters character input rather than enabling focus navigation."
+        ],
+        "uncertain": []
+      },
+      "C": {
+        "correct": [
+          "f2",
+          "f4",
+          "f5",
+          "f7"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "Uses Enter as a general focused-button activator without distinguishing the macOS default-button behavior."
+        ]
+      },
+      "D": {
+        "correct": [
+          "f5"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "The claimed benefit of changing input sources depends on a specific keyboard mapping and does not establish ordinary button navigation."
+        ]
+      },
+      "E": {
+        "correct": [
+          "f2",
+          "f4",
+          "f5",
+          "f7"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "Uses Enter as a general focused-button activator without distinguishing the macOS default-button behavior."
+        ]
+      },
+      "F": {
+        "correct": [
+          "f2",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [
+          "Treats PAE (Physical Address Extension) or processor settings as relevant to keyboard button activation. PAE is a memory-addressing feature.",
+          "Presents adding an international keyboard layout as a means of enabling ordinary button activation. That change alters character input rather than enabling focus navigation.",
+          "Treats Karabiner key-remapping configuration as an installable Ukelele-style Keyboard Layouts file."
+        ],
+        "uncertain": [
+          "Uses Enter as a general focused-button activator without distinguishing the macOS default-button behavior."
+        ]
+      },
+      "G": {
+        "correct": [],
+        "partial": [],
+        "errors": [
+          "Treats PAE (Physical Address Extension) or processor settings as relevant to keyboard button activation. PAE is a memory-addressing feature."
+        ],
+        "uncertain": [
+          "Sticky Keys handles modifier composition. The answer does not explain how its suggestions move focus between buttons."
+        ]
+      },
+      "H": {
+        "correct": [
+          "f2",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [
+          "Treats PAE (Physical Address Extension) or processor settings as relevant to keyboard button activation. PAE is a memory-addressing feature."
+        ],
+        "uncertain": [
+          "Uses Enter as a general focused-button activator without distinguishing the macOS default-button behavior."
+        ]
+      }
+    }
+  },
+  {
+    "number": "15",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1"
+        ],
+        "partial": [],
+        "errors": [
+          "Describes BootChamp as a temporary selector used from Windows. BootChamp runs under OS X to restart into the Boot Camp Windows volume."
+        ],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "C": {
+        "correct": [],
+        "partial": [
+          "f1"
+        ],
+        "errors": [
+          "Calls the macOS preference pane Startup Partition; the pane is Startup Disk."
+        ],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "partial": [],
+        "errors": [
+          "Says selecting Startup Disk in System Preferences is the only way to set the default, omitting the persistent Control-key selection in the Intel startup picker."
+        ],
+        "uncertain": []
+      },
+      "G": {
+        "correct": [
+          "f1"
+        ],
+        "partial": [],
+        "errors": [
+          "Says selecting Startup Disk in System Preferences is the only way to set the default, omitting the persistent Control-key selection in the Intel startup picker."
+        ],
+        "uncertain": [
+          "A separate “set default” button is mentioned without specifying the OS X version."
+        ]
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "partial": [],
+        "errors": [
+          "Says selecting Startup Disk in System Preferences is the only way to set the default, omitting the persistent Control-key selection in the Intel startup picker."
+        ],
+        "uncertain": []
+      }
+    }
+  },
+  {
+    "number": "16",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [
+          "Says leftovers can be safely deleted whenever Vim is no longer active, although after a crash they may still be the only recoverable copy of unsaved edits."
+        ],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "Assumes the swap file is used to store undo history, which does not follow from using it for buffer recovery."
+        ]
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [
+          "Describes the swap file as necessarily containing a snapshot from immediately before any crash. Vim writes swap changes periodically."
+        ],
+        "uncertain": []
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f5"
+        ],
+        "partial": [
+          "f2",
+          "f4"
+        ],
+        "errors": [
+          "Says the swap file holds only the content before editing, omitting the unsaved buffer updates that make recovery possible.",
+          "Says saving normally removes the swap file, although it normally persists while the buffer is still being edited."
+        ],
+        "uncertain": []
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [
+          "Describes the swap file as necessarily containing a snapshot from immediately before any crash. Vim writes swap changes periodically."
+        ],
+        "uncertain": [
+          "Whether it is safe to delete a saved buffer’s swap file depends on whether editing is still active."
+        ]
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [
+          "Says Vim moves the swap file back after successful completion. Vim saves edited content to the target and normally deletes the temporary swap on clean close."
+        ],
+        "uncertain": []
+      }
+    }
+  },
+  {
+    "number": "17",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "partial": [
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "partial": [
+          "f3",
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [
+          "Says parallel links to the same site will have equal costs regardless of their configuration. Interfaces can be assigned different OSPF costs."
+        ],
+        "uncertain": []
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "partial": [
+          "f3",
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": []
+      }
+    }
+  },
+  {
+    "number": "18",
+    "answers": {
+      "A": {
+        "correct": [
+          "f4"
+        ],
+        "partial": [
+          "f1"
+        ],
+        "errors": [
+          "Conflates Finder’s Kind category with filename extension. The File Extension search criterion is the direct filename-extension filter."
+        ],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [
+          "f4"
+        ],
+        "partial": [
+          "f1"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "C": {
+        "correct": [],
+        "partial": [
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "E": {
+        "correct": [
+          "f4"
+        ],
+        "partial": [
+          "f1"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "F": {
+        "correct": [],
+        "partial": [
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "H": {
+        "correct": [
+          "f4"
+        ],
+        "partial": [
+          "f1"
+        ],
+        "errors": [
+          "Conflates Finder’s Kind category with filename extension. The File Extension search criterion is the direct filename-extension filter."
+        ],
+        "uncertain": [
+          "It is unclear whether Finder on the target macOS version recognizes ext:pdf as a search operator."
+        ]
+      }
+    }
+  },
+  {
+    "number": "19",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [
+          "Asserts that the pressure measure uses the ratio of free memory to reclaimable cached/inactive memory. The historical measure relates current free pages to a computed free-page target."
+        ],
+        "uncertain": [
+          "Asserts specific undocumented factors or thresholds for the Mavericks/Yosemite pressure gauge without establishing the historic calculation."
+        ]
+      },
+      "B": {
+        "correct": [
+          "f5"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [
+          "Calls the underlying pressure calculation proprietary and unavailable, although the historical XNU memory-status machinery and relevant counters can be inspected."
+        ],
+        "uncertain": [
+          "Asserts specific undocumented factors or thresholds for the Mavericks/Yosemite pressure gauge without establishing the historic calculation."
+        ]
+      },
+      "D": {
+        "correct": [
+          "f5"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "E": {
+        "correct": [
+          "f5"
+        ],
+        "partial": [
+          "f1"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "Asserts specific undocumented factors or thresholds for the Mavericks/Yosemite pressure gauge without establishing the historic calculation."
+        ]
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [
+          "Calls the underlying pressure calculation proprietary and unavailable, although the historical XNU memory-status machinery and relevant counters can be inspected."
+        ],
+        "uncertain": [
+          "Asserts specific undocumented factors or thresholds for the Mavericks/Yosemite pressure gauge without establishing the historic calculation."
+        ]
+      },
+      "H": {
+        "correct": [
+          "f5"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      }
+    }
+  },
+  {
+    "number": "20",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "partial": [
+          "f4"
+        ],
+        "errors": [
+          "Treats SIGHUP delivery to an ordinary background job on terminal close as inevitable. Actual delivery depends on shell and session behavior."
+        ],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "partial": [
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [
+          "Claims nohup, backgrounding and disown fully detach the child. They do not in themselves create a new session or remove all terminal associations."
+        ],
+        "uncertain": []
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "errors": [
+          "Says nohup prevents delivery of SIGHUP. It starts the command with SIGHUP ignored rather than preventing a signal from being sent."
+        ],
+        "uncertain": []
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [
+          "Claims disown makes a process immune to job-control signals. The command affects shell job tracking or SIGHUP forwarding, not other signal sources or dispositions."
+        ],
+        "uncertain": []
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "errors": [
+          "Says nohup prevents delivery of SIGHUP. It starts the command with SIGHUP ignored rather than preventing a signal from being sent."
+        ],
+        "uncertain": []
+      }
+    }
+  }
+]

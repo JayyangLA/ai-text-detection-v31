@@ -1,0 +1,11 @@
+{
+  "signature": "a3588e4fb11232daee34efffb93c4ba434b15489ca670a25c16eada0c5019d86",
+  "inputs": {
+    "mode": "live",
+    "b31_control": "SR",
+    "analysis_mode": "fresh",
+    "pair_id": "technology-forum-test-328|qwen3.6-plus-2026-04-02|2718",
+    "r_writer_request_sha256": "feeb4c7f0a9ca7f1429e6351dd473d62843a6db6400b03f557442c72649dc724",
+    "sr_planner_request_sha256": "0e0afb795f88b56986ffa98b5c5170df3453b563ef9a0967c97a25d1452c02f9"
+  }
+}

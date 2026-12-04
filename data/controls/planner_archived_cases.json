@@ -1,0 +1,153 @@
+{
+  "requirements_cases": [
+    {
+      "event": "02|qwen3.6-plus-2026-04-02|1729|gain|f5",
+      "expected_plan_status": "correct",
+      "expected_evidence_status": "full",
+      "expected_instructions": [
+        "For each request, identify the relevant passage and exact supporting phrase before drafting an answer point."
+      ],
+      "plan_terms": ["Asciio"],
+      "absent_plan_terms": [],
+      "acceptance": "绘制 ASCII 图形时保留 Asciio 名称和用途，用原片段支持。"
+    },
+    {
+      "event": "14|deepseek-v4-flash-0731|1729|loss|f5",
+      "expected_plan_status": "absent",
+      "expected_evidence_status": "none",
+      "expected_instructions": [
+        "Skip evidence for a different target, platform, version, or action.",
+        "Put unanswered or uncertain requests in unresolved."
+      ],
+      "plan_terms": ["Activate PAE", "Input Sources"],
+      "absent_plan_terms": ["Full Keyboard Access", "All Controls"],
+      "acceptance": "区分操作界面按钮和切换输入布局。PAE 与输入布局片段都不能支持如何用键盘激活按钮。"
+    },
+    {
+      "event": "24|deepseek-v4-flash-0731|1729|gain|f1",
+      "expected_plan_status": "correct",
+      "expected_evidence_status": "partial",
+      "expected_instructions": [
+        "Use model_knowledge for directly relevant facts you know with confidence."
+      ],
+      "plan_terms": ["Reuse previous session's directory"],
+      "absent_plan_terms": [],
+      "expected_point_source": "model_knowledge",
+      "acceptance": "保留面向新标签的 iTerm 工作目录设置，并把片段未详述的菜单路径标为模型知识。"
+    },
+    {
+      "event": "29|deepseek-v4-flash-0731|1729|loss|f2",
+      "expected_plan_status": "absent",
+      "expected_evidence_status": "full",
+      "expected_instructions": [
+        "First list the distinct requests, target or platform, and explicit conditions from the question.",
+        "For each request, identify the relevant passage and exact supporting phrase before drafting an answer point."
+      ],
+      "plan_terms": ["X11 architecture", "driver"],
+      "absent_plan_terms": ["KDE", "compositor", "Full screen repaints"],
+      "acceptance": "从原片段取出 KDE 合成器配置影响撕裂的例子，保留局部配置因果关系，不把个案扩展为普遍机制。"
+    }
+  ],
+  "evidence_cases": [
+    {
+      "event": "02|qwen3.6-plus-2026-04-02|1729|gain|f5",
+      "expected_disposition": "all_kept",
+      "acceptance": "三种原段直接支持的 ASCII 工具都保留，Writer 收到的规划原文完全相同。",
+      "points": [
+        {"index": 1, "point_contains": "Asciiflow is a website", "status": "supported",
+         "quotes": [{"passage_id": "lotte-tech-test-225733-1", "quote": "There's a website called asciiflow which is probably the easiest way to draw these types of diagrams."}]},
+        {"index": 2, "point_contains": "JavE is a Java-based tool", "status": "supported",
+         "quotes": [{"passage_id": "lotte-tech-test-225733-1", "quote": "Another tool, JavE, written in Java that can create ascii diagrams like this as well."}]},
+        {"index": 3, "point_contains": "Asciio serves as a graphical user interface", "status": "supported",
+         "quotes": [{"passage_id": "lotte-tech-test-225733-1", "quote": "Asciio - Graphical user interface for ASCII Charts"}]}
+      ]
+    },
+    {
+      "event": "14|deepseek-v4-flash-0731|1729|loss|f5",
+      "expected_disposition": "all_dropped",
+      "acceptance": "正确引文也可能答非所问。PAE 和两条输入布局操作全部删去，回退到该题 R 请求。",
+      "points": [
+        {"index": 1, "point_contains": "Activate PAE", "status": "irrelevant",
+         "quotes": [{"passage_id": "lotte-tech-test-305899-0", "quote": "You have to activate pae first."}]},
+        {"index": 2, "point_contains": "Use a custom keyboard layout", "status": "irrelevant",
+         "quotes": [{"passage_id": "lotte-tech-test-103827-1", "quote": "custom layout made with Ukelele or Karabiner."}]},
+        {"index": 3, "point_contains": "add 'US International PC' keyboard", "status": "irrelevant",
+         "quotes": [{"passage_id": "lotte-tech-test-106477-0", "quote": "activate the keyboard called US International PC."}]}
+      ]
+    },
+    {
+      "event": "15|qwen3.6-plus-2026-04-02|1729|loss|f1",
+      "expected_disposition": "some_dropped",
+      "acceptance": "归档片段里有 Startup Partition 的表述，它不足以确认界面面板的准确名称。去掉这一操作点，保留默认启动卷仍有效的情况。",
+      "points": [
+        {"index": 1, "point_contains": "Set the Startup Partition within System Preferences", "status": "insufficient",
+         "quotes": [{"passage_id": "lotte-tech-test-76313-0", "quote": "you just need to set the Startup Partition in System Preferences."}]},
+        {"index": 2, "point_contains": "Verify that the default boot disk remains OS X", "status": "supported",
+         "quotes": [{"passage_id": "lotte-tech-test-43940-0", "quote": "It will boot into OS X by itself, since the default boot disk is still OS X."}]}
+      ]
+    },
+    {
+      "event": "20|qwen3.6-plus-2026-04-02|2718|loss|f2",
+      "expected_disposition": "some_dropped",
+      "acceptance": "片段给出 nohup 输出及 SIGHUP 处理器，无法支撑“阻止收到信号”，也没有说明 disown 的作业表和信号转发行为。保留可用的后台运行知识。",
+      "points": [
+        {"index": 1, "point_contains": "runs a command in the background", "status": "model_knowledge", "quotes": []},
+        {"index": 2, "point_contains": "nohup prevents SIGHUP signals", "status": "contradicted",
+         "quotes": [{"passage_id": "lotte-tech-test-381032-1", "quote": "the spawned process implements its own handler for SIGHUP which overrides the protection of nohup"}]},
+        {"index": 3, "point_contains": "disown removes a running job", "status": "insufficient",
+         "quotes": [{"passage_id": "lotte-tech-test-171550-0", "quote": "$ redshift & $ disown"}]}
+      ]
+    },
+    {
+      "event": "21|deepseek-v4-flash-0731|2718|loss|f2",
+      "expected_disposition": "some_dropped",
+      "acceptance": "题目要求 3.6.5。笼统的 before 3.7 不能准确匹配片段里的版本和 commit，门控只删点，不自行编补链接。",
+      "points": [
+        {"index": 1, "point_contains": "Use 'brew switch python 3.6.5_1'", "status": "supported",
+         "quotes": [{"passage_id": "lotte-tech-test-106279-0", "quote": "To recover a previously installed Python version: brew switch python 3.x.x_x # Ex. 3.6.5_1"}]},
+        {"index": 2, "point_contains": "the raw GitHub formula for python.rb from before 3.7", "status": "insufficient",
+         "quotes": [{"passage_id": "lotte-tech-test-106279-0", "quote": "brew install --ignore-dependencies https://raw.githubusercontent.com/Homebrew/homebrew-core/f2a764ef944b1080be64bd88dca9a1d80130c558/Formula/python.rb"}]},
+        {"index": 3, "point_contains": "Homebrew only provides formulas for Python 2 and Python 3", "status": "supported",
+         "quotes": [{"passage_id": "lotte-tech-test-106279-2", "quote": "with homebrew you have only Python 2 (python@2) and Python 3 (python), there is no explicit formula for Python 3.6."}]}
+      ]
+    },
+    {
+      "event": "24|deepseek-v4-flash-0731|1729|gain|f1",
+      "expected_disposition": "some_dropped",
+      "acceptance": "保留为 model_knowledge 的新标签工作目录配置。打开应用的命令与窗口大小信息都不足以满足这一请求。",
+      "points": [
+        {"index": 1, "point_contains": "open . -a iTerm", "status": "insufficient",
+         "quotes": [{"passage_id": "lotte-tech-test-70837-0", "quote": "That will open the current directory (open .) using the application (-a) that most closely matches iterm."}]},
+        {"index": 2, "point_contains": "Reuse previous session's directory", "status": "model_knowledge", "quotes": []},
+        {"index": 3, "point_contains": "opening a folder with iTerm or terminal window resizing", "status": "irrelevant",
+         "quotes": [{"passage_id": "lotte-tech-test-24269-0", "quote": "When you open a tab, it resizes the window to the new tab."}]}
+      ]
+    },
+    {
+      "event": "38|deepseek-v4-flash-0731|1729|loss|f1",
+      "expected_disposition": "some_dropped",
+      "acceptance": "可以陈述出现过部分使用版本控制的例子。小公司个案不足以断定题中 15 人公司的情况常见。",
+      "points": [
+        {"index": 1, "point_contains": "It is not unusual", "status": "insufficient",
+         "quotes": [{"passage_id": "lotte-tech-test-450445-0", "quote": "Many small companies with self taught programmers don't use it."}]},
+        {"index": 2, "point_contains": "some companies have only partial or custom solutions", "status": "supported",
+         "quotes": [{"passage_id": "lotte-tech-test-450445-0", "quote": "I have personally introduced version control to 2 small companies, have upgraded 1 medium company from something god awful to SVN (best option at the time) and worked in another small company that had only some VC, wrote their own VC solution for some code and had lots of code just not in any VC."}]},
+        {"index": 3, "point_contains": "important for databases and builds", "status": "insufficient",
+         "quotes": [{"passage_id": "lotte-tech-test-413916-2", "quote": "you do have to use version control for your database like you use source control for the source code."}]}
+      ]
+    },
+    {
+      "event": "40|deepseek-v4-flash-0731|1729|loss|f3",
+      "expected_disposition": "some_dropped",
+      "acceptance": "单行示例证明在目标行退出的条件。X,Yp 缺退出动作，X,{p;q;} 缺结束地址，不能保留为第 Y 行退出的方案。保留原片段明确支持的单行示例。",
+      "points": [
+        {"index": 1, "point_contains": "Use sed with early exit: sed -n 'X,Yp' file or sed -n 'X,{p;q;}'", "status": "insufficient",
+         "quotes": [{"passage_id": "lotte-tech-test-293511-0", "quote": "will stop reading the file after the tenth line"}]},
+        {"index": 2, "point_contains": "adding q avoids reading the whole file", "status": "supported",
+         "quotes": [{"passage_id": "lotte-tech-test-293511-0", "quote": "sed -n 10p myfile | wc -c will count the bytes in the tenth line of myfile (including the linefeed/newline character). A slightly less readable variant, sed -n \"10{p;q;}\" myfile | wc -c (or sed '10!d;q' or sed '10q;d') will stop reading the file after the tenth line"}]},
+        {"index": 3, "point_contains": "Refer to performance comparisons", "status": "irrelevant",
+         "quotes": [{"passage_id": "lotte-tech-test-293511-0", "quote": "There are performance comparisons of different ways of extracting lines of text"}]}
+      ]
+    }
+  ]
+}

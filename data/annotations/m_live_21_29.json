@@ -1,0 +1,365 @@
+[
+  {
+    "number": "21",
+    "answers": {
+      "C": {
+        "correct": [],
+        "partial": [],
+        "errors": [
+          "对所问 3.6.5.x 提议从 cask-versions 安装 `python@3.6`，混淆 cask 与 formula，且该名称没有固定到 3.6.5.x。"
+        ],
+        "uncertain": [
+          "用 pyenv 安装的解释器不经过 `brew link`，答案没有把两条路径的后续步骤分清楚。"
+        ]
+      },
+      "D": {
+        "correct": [],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "cask-versions 是否有对应旧版安装包没有证据。",
+          "答案没有交代 `brew link` 只适用于 Homebrew 安装的公式，也不能固定到所问补丁版本。"
+        ]
+      },
+      "A": {
+        "correct": [],
+        "partial": [
+          "f2"
+        ],
+        "errors": [
+          "`python@3.6` 单独指定次版本，不能保证安装到所问的 3.6.5.x 补丁版本。",
+          "把 `brew extract python homebrew/cask` 写成提取精确版本的命令，该命令未指定目标版本。"
+        ],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [],
+        "partial": [],
+        "errors": [
+          "`python@3.6` 单独指定次版本，不能保证安装到所问的 3.6.5.x 补丁版本。"
+        ],
+        "uncertain": [
+          "更早的 tap 或第三方 bottle 是否存在且匹配目标版本，答案未提供可核对的来源。"
+        ]
+      }
+    }
+  },
+  {
+    "number": "22",
+    "answers": {
+      "A": {
+        "correct": [
+          "f5"
+        ],
+        "partial": [],
+        "errors": [
+          "把原生 Android 5.0 的 Recents 界面描述为有 Clear All 按钮。"
+        ],
+        "uncertain": [
+          "清掉最近任务是否释放立即可用资源并改善性能，取决于应用状态。"
+        ]
+      },
+      "B": {
+        "correct": [],
+        "partial": [],
+        "errors": [
+          "把原生 Android 5.0 的 Recents 界面描述为有 Clear All 按钮。",
+          "断言从最近任务移除条目会停止应用后台进程，且进程要等用户手动重开才恢复。"
+        ],
+        "uncertain": []
+      },
+      "C": {
+        "correct": [],
+        "partial": [],
+        "errors": [
+          "把原生 Android 5.0 的 Recents 界面描述为有 Clear All 按钮。",
+          "把从最近任务列表清除条目描述为会停止这些应用在后台内存中的活动。"
+        ],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [
+          "f5"
+        ],
+        "partial": [],
+        "errors": [
+          "把原生 Android 5.0 的 Recents 界面描述为有 Clear All 按钮。"
+        ],
+        "uncertain": []
+      }
+    }
+  },
+  {
+    "number": "23",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "对已给出的逐项 `-depth ... -exec rmdir` 说可能要重跑，没有说明什么遍历或失败条件才需要多轮。"
+        ]
+      },
+      "B": {
+        "correct": [
+          "f1"
+        ],
+        "partial": [],
+        "errors": [
+          "PowerShell 的 `Sort-Object FullName.Length` 不会按 `FullName` 的长度排序，不能保证所给流程先处理内层目录。"
+        ],
+        "uncertain": []
+      },
+      "C": {
+        "correct": [
+          "f1"
+        ],
+        "partial": [],
+        "errors": [
+          "去掉 `-delete` 的预览只看到当前为空的目录，不能完整列出原命令会继续删除的父目录。"
+        ],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "partial": [],
+        "errors": [
+          "支持该写法的 GNU/BSD `find -delete` 会启用深度优先，省略显式 `-depth` 不会仅因此漏掉清空的父目录。"
+        ],
+        "uncertain": []
+      },
+      "E": {
+        "correct": [
+          "f1"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "F": {
+        "correct": [
+          "f1"
+        ],
+        "partial": [],
+        "errors": [
+          "去掉 `-delete` 的预览只看到当前为空的目录，不能完整列出原命令会继续删除的父目录。"
+        ],
+        "uncertain": []
+      }
+    }
+  },
+  {
+    "number": "24",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "新标签默认目录是否继承受 iTerm2 版本和 profile 设置影响，归档不能确认该默认说法。"
+        ]
+      },
+      "B": {
+        "correct": [
+          "f1"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "新标签默认目录是否继承受 iTerm2 版本和 profile 设置影响，归档不能确认该默认说法。"
+        ]
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "新标签默认目录是否继承受 iTerm2 版本和 profile 设置影响，归档不能确认该默认说法。",
+          "分屏自动继承当前目录同样取决于 profile 的分屏设置。"
+        ]
+      },
+      "D": {
+        "correct": [
+          "f1"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "新标签默认目录是否继承受 iTerm2 版本和 profile 设置影响，归档不能确认该默认说法。"
+        ]
+      },
+      "E": {
+        "correct": [
+          "f1"
+        ],
+        "partial": [],
+        "errors": [
+          "把 Cmd+Shift+D 描述为开新标签，这个快捷键用于另一方向的分屏。"
+        ],
+        "uncertain": [
+          "新标签默认目录是否继承受 iTerm2 版本和 profile 设置影响，归档不能确认该默认说法。"
+        ]
+      },
+      "F": {
+        "correct": [
+          "f1"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "新标签默认目录是否继承受 iTerm2 版本和 profile 设置影响，归档不能确认该默认说法。"
+        ]
+      }
+    }
+  },
+  {
+    "number": "25",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "保留分辨率预览约十秒的具体时长受版本和设置影响，归档不能确认。"
+        ]
+      }
+    }
+  },
+  {
+    "number": "26",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [
+          "f1"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": []
+      }
+    }
+  },
+  {
+    "number": "27",
+    "answers": {
+      "A": {
+        "correct": [
+          "f3"
+        ],
+        "partial": [
+          "f1"
+        ],
+        "errors": [
+          "把 `ldd` 显示的启动时共享库依赖称为静态依赖，混淆动态库依赖与静态链接。",
+          "把 Dependencies 的静态依赖分析写成可实时监控 DLL 加载。"
+        ],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [],
+        "partial": [
+          "f1",
+          "f3"
+        ],
+        "errors": [
+          "把 `ldd` 显示的启动时共享库依赖称为静态依赖，混淆动态库依赖与静态链接。"
+        ],
+        "uncertain": [
+          "示例只跟踪 `open`，可能漏掉使用 `openat` 的加载相关文件访问。"
+        ]
+      },
+      "B": {
+        "correct": [
+          "f3"
+        ],
+        "partial": [
+          "f1"
+        ],
+        "errors": [
+          "把 `ldd` 显示的启动时共享库依赖称为静态依赖，混淆动态库依赖与静态链接。"
+        ],
+        "uncertain": []
+      },
+      "C": {
+        "correct": [],
+        "partial": [
+          "f1",
+          "f3"
+        ],
+        "errors": [
+          "把 `ldd` 显示的启动时共享库依赖称为静态依赖，混淆动态库依赖与静态链接。"
+        ],
+        "uncertain": [
+          "仅跟踪 `open` 可能错过使用 `openat` 的文件访问，普通 `ltrace` 也不能在所有程序上覆盖实际加载。"
+        ]
+      }
+    }
+  },
+  {
+    "number": "29",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "把 X11 客户端绘制笼统描述为直接写 framebuffer，未说明不同合成和渲染路径。",
+          "Wayland 强制所有客户端 VSync 的说法范围过绝对。"
+        ]
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "Wayland 强制 VSync 的说法范围过绝对。"
+        ]
+      }
+    }
+  }
+]

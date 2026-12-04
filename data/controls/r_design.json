@@ -1,0 +1,38 @@
+[
+  {
+    "qid": "technology-forum-test-1491",
+    "rank": 3,
+    "pid": 100707,
+    "chunk": 0,
+    "target_facts_zh": "KeepingYouAwake 可防止 Mac 进入睡眠，激活后还能锁屏。",
+    "retired_passage_zh": "原第 3 段讲 Android 设备保持唤醒。",
+    "quotes": ["You can use KeepingYouAwake.", "Once you have activated KeepingYouAwake, you can simply lock the screen"]
+  },
+  {
+    "qid": "technology-forum-test-1604",
+    "rank": 3,
+    "pid": 54437,
+    "chunk": 0,
+    "target_facts_zh": "在 iTerm 的 profile 中选择 Reuse previous session's directory，也可按会话类型设定工作目录。",
+    "retired_passage_zh": "原第 3 段主要讲 Terminal.app 和 iTerm2 的窗口尺寸。",
+    "quotes": ["Select \"Reuse previous session's directory\" from the preferences of your profile", "set the working directory separately for new windows, new tabs & new split panes"]
+  },
+  {
+    "qid": "technology-search-test-302",
+    "rank": 2,
+    "pid": 276756,
+    "chunk": 0,
+    "target_facts_zh": "通过 Xfce 菜单的 Display 或 xfce4-display-settings 顶层入口修改分辨率。",
+    "retired_passage_zh": "原第 2 段为 Windows 上 BlueStacks 的注册表调整。",
+    "quotes": ["Application Menu > Settings > Display", "xfce4-display-settings command"]
+  },
+  {
+    "qid": "technology-forum-test-411",
+    "rank": 2,
+    "pid": 171572,
+    "chunk": 0,
+    "target_facts_zh": ".d 可以标记目录，并用以区分命令或配置文件和同名目录。",
+    "retired_passage_zh": "原第 2 段讲 Bash 脚本列出目录项。",
+    "quotes": ["The .d suffix here means directory.", "disambiguate the commands"]
+  }
+]

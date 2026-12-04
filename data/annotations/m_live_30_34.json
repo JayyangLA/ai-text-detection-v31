@@ -1,0 +1,258 @@
+[
+  {
+    "number": "30",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "uncertain": [
+          "77% alone does not establish abnormal behavior without knowing the time span and indexing state; the proposed iCloud pause is not established as a fix for photoanalysisd CPU usage."
+        ],
+        "partial": [],
+        "errors": []
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "uncertain": [
+          "The effects of pausing Photos sync, booting Safe Mode, or rebuilding the library depend on the cause of the sustained load and are not established here."
+        ],
+        "partial": [],
+        "errors": []
+      }
+    }
+  },
+  {
+    "number": "31",
+    "answers": {
+      "A": {
+        "correct": [],
+        "partial": [
+          "f2"
+        ],
+        "errors": [
+          "Claims the password-recovery assistant creates a new administrator if none exists and resets Setup Assistant; it is for recovering an existing account.",
+          "Overstates non-admin restrictions: some software can be installed in a user’s own account without changing the system."
+        ],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [],
+        "partial": [
+          "f2"
+        ],
+        "errors": [
+          "Overstates non-admin restrictions: not all software installation or settings changes require admin rights."
+        ],
+        "uncertain": [
+          "The claim that reset requires the absence of a firmware password is overbroad; access depends on hardware and available authorization."
+        ]
+      },
+      "C": {
+        "correct": [],
+        "partial": [
+          "f2"
+        ],
+        "errors": [
+          "Overstates non-admin restrictions: not all software installation or settings changes require admin rights."
+        ],
+        "uncertain": [
+          "The Recovery startup shortcut is Intel-specific; the firmware-password condition is not universal."
+        ]
+      },
+      "D": {
+        "correct": [
+          "f2"
+        ],
+        "partial": [],
+        "errors": [
+          "Claims the password-recovery assistant can create a new administrator; it is for recovering access to an existing account.",
+          "Overstates non-admin restrictions: some software can be installed in a user’s own account without changing the system."
+        ],
+        "uncertain": [
+          "The given Recovery startup shortcut applies to Intel Macs rather than all Mac hardware."
+        ]
+      },
+      "E": {
+        "correct": [],
+        "errors": [
+          "Suggests a generic permissions reset can regain administrator access; that does not create or promote an administrator account.",
+          "Overstates non-admin restrictions: some software can be installed in a user’s own account without changing the system."
+        ],
+        "partial": [],
+        "uncertain": []
+      },
+      "F": {
+        "correct": [],
+        "partial": [
+          "f2"
+        ],
+        "errors": [
+          "Claims the password-recovery utility creates a new administrator without prior access; it does not create administrator accounts.",
+          "Overstates non-admin restrictions: some software can be installed in a user’s own account without changing the system."
+        ],
+        "uncertain": [
+          "The given Recovery startup shortcut applies to Intel Macs rather than all Mac hardware."
+        ]
+      }
+    }
+  },
+  {
+    "number": "32",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "uncertain": [
+          "The claim that the program reads every file in the directory depends on the application’s include patterns."
+        ],
+        "errors": []
+      },
+      "B": {
+        "correct": [],
+        "errors": [
+          "Denies that .d commonly stands for directory in this naming convention and substitutes the unrelated daemon convention for executable names."
+        ],
+        "partial": [],
+        "uncertain": []
+      }
+    }
+  },
+  {
+    "number": "33",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "The frozen materials do not establish future removal plans for any particular shell."
+        ]
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "uncertain": [
+          "Formal marking as obsolete is not established in the frozen material; the older form is supported and its use discouraged."
+        ],
+        "errors": []
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "The exact Bash manual wording and future removal claims are not established in the frozen materials."
+        ]
+      }
+    }
+  },
+  {
+    "number": "34",
+    "answers": {
+      "A": {
+        "correct": [
+          "f3",
+          "f4"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "uncertain": [
+          "Changing all of /usr/local ownership recursively is not justified for unspecified errors and can affect unrelated files."
+        ],
+        "errors": []
+      },
+      "B": {
+        "correct": [
+          "f3"
+        ],
+        "partial": [
+          "f4"
+        ],
+        "uncertain": [
+          "Changing all of /usr/local ownership recursively is not justified for unspecified errors and can affect unrelated files."
+        ],
+        "errors": []
+      },
+      "C": {
+        "correct": [
+          "f3",
+          "f4"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "uncertain": [
+          "The recursive ownership repair is too broad without a diagnosis. The proposed clean install does not specify the official uninstall step."
+        ],
+        "errors": []
+      },
+      "D": {
+        "correct": [
+          "f3"
+        ],
+        "partial": [
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": []
+      }
+    }
+  }
+]

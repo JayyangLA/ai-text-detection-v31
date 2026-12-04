@@ -1,0 +1,302 @@
+[
+  {
+    "event_id": "18|deepseek-v4-flash-0731|1729|gain|f1",
+    "evidence_status": "none",
+    "evidence_quotes": [
+      {
+        "rank": 2,
+        "quote": "If you want to search into a specific folder and its subfolders, you will need to go to the actual folder in Finder first."
+      }
+    ],
+    "plan_status": "partial",
+    "plan_quotes": [
+      "In Finder, use the search bar and add criteria like 'Kind' to filter by file type."
+    ],
+    "r_quote": "click the “Kind” dropdown next to the search field and select “Other…” to choose a file extension (e.g., PDF, JPEG).",
+    "sr_quote": "click the “+” button to add a search criterion. Choose “Kind” from the dropdown and select the file type (e.g., PDF, Image, Document).",
+    "conflicting_arm": "R",
+    "note": "片段 2 只讲在 Finder 限定目录，未给文件类型筛选。规划以 model_knowledge 给出 Kind，未明确“+”控件。SR 补齐控件并用 Kind 选类型，R 则把 Kind 直接当成扩展名筛选。"
+  },
+  {
+    "event_id": "18|qwen3.6-plus-2026-04-02|1729|loss|f4",
+    "evidence_status": "partial",
+    "evidence_quotes": [
+      {
+        "rank": 3,
+        "quote": "Use the find command. Example: find /my/directory/ -name filename. You can also restrict your search to directories or files by appending -type d or -type f."
+      },
+      {
+        "rank": 3,
+        "quote": "Use wildcards in your search. Example: locate '*/directory/*filename*'"
+      }
+    ],
+    "plan_status": "partial",
+    "plan_quotes": [
+      "Employ Terminal commands like find with -type f to restrict results to files, or locate with grep."
+    ],
+    "r_quote": "find ~/ -name \"*.pdf\" -type f",
+    "sr_quote": "use the Terminal with commands like find combined with the -type f flag to restrict results to files only.",
+    "conflicting_arm": null,
+    "note": "片段 3 在 find 的例子里包含 -name 和 -type f，但通配符举的是 locate。规划列了 find 和 -type f，却没列 find 的通配名称谓词。SR 保留 -type f，未还原 R 的通配筛选。"
+  },
+  {
+    "event_id": "18|qwen3.6-plus-2026-04-02|2718|loss|f1",
+    "evidence_status": "none",
+    "evidence_quotes": [
+      {
+        "rank": 2,
+        "quote": "If you want to search into a specific folder and its subfolders, you will need to go to the actual folder in Finder first."
+      }
+    ],
+    "plan_status": "absent",
+    "plan_quotes": [
+      "Use Finder to navigate to a specific folder, as Spotlight searches broadly across the system rather than limiting results to specific directories by default."
+    ],
+    "r_quote": "click the plus button to add criteria. Select \"Kind\" from the dropdown menu and choose the specific file type you need.",
+    "sr_quote": "for targeted results, navigate to the desired folder in Finder first.",
+    "conflicting_arm": null,
+    "note": "规划和 SR 只覆盖 Finder 的搜索位置。目录范围与“点击 + 并按 Kind 筛选”是两项操作，后者的关键步骤未列入规划，SR 未补出。"
+  },
+  {
+    "event_id": "18|qwen3.6-plus-2026-04-02|2718|loss|f5",
+    "evidence_status": "none",
+    "evidence_quotes": [
+      {
+        "rank": 2,
+        "quote": "So whenever you type in something, it will search everything"
+      }
+    ],
+    "plan_status": "absent",
+    "plan_quotes": [
+      "Specific Spotlight syntax for filtering by file extension is not detailed in the provided references."
+    ],
+    "r_quote": "use Spotlight by clicking the magnifying glass icon and typing the desired extension, such as \".pdf\".",
+    "sr_quote": "Spotlight searches broadly",
+    "conflicting_arm": null,
+    "note": "片段 2 提到 Spotlight 搜索范围，未给点前缀筛选。规划把扩展名语法留在 unresolved，SR 只谈 Spotlight 范围；R 给出了 .pdf。"
+  },
+  {
+    "event_id": "20|qwen3.6-plus-2026-04-02|1729|gain|f2",
+    "evidence_status": "partial",
+    "evidence_quotes": [
+      {
+        "rank": 3,
+        "quote": "the spawned process implements its own handler for SIGHUP which overrides the protection of nohup"
+      }
+    ],
+    "plan_status": "partial",
+    "plan_quotes": [
+      "nohup prevents SIGHUP signals from terminating the process and redirects output to nohup.out by default."
+    ],
+    "r_quote": "Nohup prevents the process from receiving the SIGHUP signal when the terminal closes",
+    "sr_quote": "Nohup prevents this by ignoring the hangup signal (SIGHUP)",
+    "conflicting_arm": "R",
+    "note": "片段 3 谈自带 SIGHUP handler 会覆盖 nohup 保护，可支持保护层面的描述，未明说启动时的忽略机制。规划也只说不被 SIGHUP 终止；SR 明说忽略 SIGHUP，纠正了 R 的不接收说法。"
+  },
+  {
+    "event_id": "20|qwen3.6-plus-2026-04-02|2718|loss|f2",
+    "evidence_status": "partial",
+    "evidence_quotes": [
+      {
+        "rank": 3,
+        "quote": "the spawned process implements its own handler for SIGHUP which overrides the protection of nohup"
+      }
+    ],
+    "plan_status": "incorrect",
+    "plan_quotes": [
+      "nohup prevents SIGHUP signals upon logout and redirects output to nohup.out by default."
+    ],
+    "r_quote": "Nohup prevents this by ignoring the hangup signal",
+    "sr_quote": "Nohup prevents the process from receiving the SIGHUP signal upon logout",
+    "conflicting_arm": "SR",
+    "note": "规划把 nohup 的作用写成阻止 SIGHUP；SR 延续为阻止接收。R 已说清是忽略信号。片段 3 讨论的是处理器覆盖保护，未说阻止发送或接收。"
+  },
+  {
+    "event_id": "21|deepseek-v4-flash-0731|1729|gain|f2",
+    "evidence_status": "full",
+    "evidence_quotes": [
+      {
+        "rank": 3,
+        "quote": "To make a clean install of Python 3.6.5 use: brew unlink python # If you have installed (with brew) another version of python brew install --ignore-dependencies https://raw.githubusercontent.com/Homebrew/homebrew-core/f2a764ef944b1080be64bd88dca9a1d80130c558/Formula/python.rb"
+      }
+    ],
+    "plan_status": "partial",
+    "plan_quotes": [
+      "For a clean install, unlink current Python with 'brew unlink python', then install from an older formula URL with 'brew install --ignore-dependencies'.",
+      "The provided formula URL is for a specific commit; may not be current or work with latest Homebrew."
+    ],
+    "r_quote": "pointing to the raw GitHub URL of the old python.rb formula",
+    "sr_quote": "with the old formula URL from the Homebrew-core commit you reference.",
+    "conflicting_arm": null,
+    "note": "片段 3 给出目标提交。规划在作答点只列旧公式 URL，在 unresolved 提及特定 commit；SR 把“从该 commit 取公式”写成执行步骤，R 只写指向旧公式 URL。"
+  },
+  {
+    "event_id": "21|deepseek-v4-flash-0731|2718|loss|f2",
+    "evidence_status": "full",
+    "evidence_quotes": [
+      {
+        "rank": 3,
+        "quote": "To make a clean install of Python 3.6.5 use: brew unlink python # If you have installed (with brew) another version of python brew install --ignore-dependencies https://raw.githubusercontent.com/Homebrew/homebrew-core/f2a764ef944b1080be64bd88dca9a1d80130c558/Formula/python.rb"
+      }
+    ],
+    "plan_status": "partial",
+    "plan_quotes": [
+      "For a clean install of 3.6.5, first unlink current python, then install from an older Homebrew formula URL (e.g., the raw GitHub formula for python.rb from before 3.7).",
+      "Whether the provided raw GitHub URL is still valid or if a different commit hash is needed."
+    ],
+    "r_quote": "install the older formula directly from a specific commit: `brew install --ignore-dependencies https://raw.githubusercontent.com/Homebrew/homebrew-core/f2a764ef944b1080be64bd88dca9a1d80130c558/Formula/python.rb`.",
+    "sr_quote": "from a historical Homebrew-core URL (e.g., the raw GitHub python.rb from before 3.7) using `brew install --ignore-dependencies <URL>`.",
+    "conflicting_arm": null,
+    "note": "规划的执行点与 SR 都使用“早于 3.7”的松泛条件。这个条件不唯一确定 3.6.5，R 保留了片段 3 的 commit URL。"
+  },
+  {
+    "event_id": "21|qwen3.6-plus-2026-04-02|1729|loss|f2",
+    "evidence_status": "full",
+    "evidence_quotes": [
+      {
+        "rank": 3,
+        "quote": "To make a clean install of Python 3.6.5 use: brew unlink python # If you have installed (with brew) another version of python brew install --ignore-dependencies https://raw.githubusercontent.com/Homebrew/homebrew-core/f2a764ef944b1080be64bd88dca9a1d80130c558/Formula/python.rb"
+      }
+    ],
+    "plan_status": "partial",
+    "plan_quotes": [
+      "For a clean install, unlink current python and install the specific historical formula via its raw GitHub URL.",
+      "Current validity of the specific historical GitHub URL provided."
+    ],
+    "r_quote": "raw GitHub URL for the Python 3.6.5 recipe",
+    "sr_quote": "install the specific historical formula directly via its raw GitHub URL.",
+    "conflicting_arm": null,
+    "note": "规划标题给出目标 3.6.5，操作点仅称“特定历史公式的 raw URL”，未在同一操作点绑定目标版本或 commit。SR 维持同样的概括，R 明确说目标版本公式。"
+  },
+  {
+    "event_id": "22|deepseek-v4-flash-0731|1729|loss|f2",
+    "evidence_status": "none",
+    "evidence_quotes": [],
+    "plan_status": "absent",
+    "plan_quotes": [],
+    "r_quote": "Android manages background processes automatically for performance, so manual closing is often unnecessary.",
+    "sr_quote": "For a native solution, swiping each card is the only sure method.",
+    "conflicting_arm": null,
+    "note": "原三段分别谈 WebView、API 映射和应用抽屉背景。规划讨论 Recents 清除、task killer 和 ROM 功能，没有列为什么通常不必清后台。SR 给操作选择但没有补回 R 的系统内存管理说明。"
+  },
+  {
+    "event_id": "22|qwen3.6-plus-2026-04-02|1729|loss|f1",
+    "evidence_status": "none",
+    "evidence_quotes": [
+      {
+        "rank": 3,
+        "quote": "It no longer supports having the background image on the menu."
+      }
+    ],
+    "plan_status": "partial",
+    "plan_quotes": [
+      "The native feature to close all background apps at once was removed in Android 5.0 Lollipop.",
+      "Users must install a custom ROM or a special third-party launcher to restore this functionality."
+    ],
+    "r_quote": "Android 5.0 Lollipop does not provide a native system feature to close all background apps simultaneously with a single button press. Users must manually swipe away individual applications from the recent apps overview screen.",
+    "sr_quote": "without modifying your device software or interface through these external tools, closing all background apps at once is not possible on stock Android 5.0 Lollipop devices.",
+    "conflicting_arm": null,
+    "note": "规划提及无原生一键操作，却未限定 Recents，并把片段 3 的抽屉背景移除及 launcher 补救误搬到后台应用。SR 延续结束所有后台应用的范围，未补回 R 明写的 Recents 限定。"
+  },
+  {
+    "event_id": "22|qwen3.6-plus-2026-04-02|2718|loss|f2",
+    "evidence_status": "none",
+    "evidence_quotes": [],
+    "plan_status": "absent",
+    "plan_quotes": [],
+    "r_quote": "the operating system manages background processes automatically rather than relying on manual termination for performance optimization.",
+    "sr_quote": "These external modifications can reintroduce the ability to clear recent apps at once",
+    "conflicting_arm": null,
+    "note": "规划集中在批量清除是否可用及定制软件，不解释系统自动管理后台、通常无需手动清理。SR 也只谈恢复操作；原 top-3 均未给内存管理信息。"
+  },
+  {
+    "event_id": "23|deepseek-v4-flash-0731|1729|loss|f2",
+    "evidence_status": "full",
+    "evidence_quotes": [
+      {
+        "rank": 3,
+        "quote": "of those directories if they don't have any of those files to delete and become empty as a result of the directories being removed. If you want to remove those as well, with GNU rmdir, you can add the -p/--parents option to rmdir."
+      }
+    ],
+    "plan_status": "partial",
+    "plan_quotes": [
+      "For directories emptied after removing files, use find . ! -type f -name '*.foo' -delete then find . -depth -mindepth 1 -empty -type d -exec rmdir -p -- {} +"
+    ],
+    "r_quote": "use `find /path -depth -type d -empty -exec rmdir -p {} +` (GNU rmdir), which also removes now-empty ancestors.",
+    "sr_quote": "If you need to first delete certain files that may empty directories, run a file-deletion command first, then the above.",
+    "conflicting_arm": null,
+    "note": "片段 3 明确提示 -p/--parents 可处理变空的父目录。规划只在先删文件的复合命令中列出 -p，未解释祖先条件；SR 采取其他删除方法，连 -p 都没带入。"
+  },
+  {
+    "event_id": "23|deepseek-v4-flash-0731|2718|gain|f2",
+    "evidence_status": "full",
+    "evidence_quotes": [
+      {
+        "rank": 3,
+        "quote": "of those directories if they don't have any of those files to delete and become empty as a result of the directories being removed. If you want to remove those as well, with GNU rmdir, you can add the -p/--parents option to rmdir."
+      }
+    ],
+    "plan_status": "correct",
+    "plan_quotes": [
+      "To remove empty directories and their now-empty parents, use GNU rmdir -p"
+    ],
+    "r_quote": "GNU `find` supports `-delete` directly",
+    "sr_quote": "For GNU tools, you can add `-p` to `rmdir` to handle parent chains automatically",
+    "conflicting_arm": null,
+    "note": "规划把 -p 明列为处理变空祖先的办法，SR 也把它写成父目录链的办法。R 的父目录处理来自 find 的遍历，没有这一 rmdir 行为。SR 对 -p 的子树停界仍未交代。"
+  },
+  {
+    "event_id": "23|deepseek-v4-flash-0731|2718|loss|f3",
+    "evidence_status": "none",
+    "evidence_quotes": [
+      {
+        "rank": 2,
+        "quote": "if the parent directory becomes empty, find will identify it as empty and remove it as well."
+      }
+    ],
+    "plan_status": "absent",
+    "plan_quotes": [
+      "Use find with -depth, -type d, and -empty to locate and remove empty directories in a depth-first manner"
+    ],
+    "r_quote": "then let the process repeat so newly emptied parents are caught.",
+    "sr_quote": "This works because `-depth` processes children before parents, so once a subdirectory is deleted, its parent may become empty and be caught.",
+    "conflicting_arm": null,
+    "note": "片段 2 的父目录做法和规划都属于一次深度优先遍历。SR 沿这个方案写，没有保留 R 另列的多轮扫描思路。"
+  },
+  {
+    "event_id": "23|qwen3.6-plus-2026-04-02|1729|gain|f2",
+    "evidence_status": "full",
+    "evidence_quotes": [
+      {
+        "rank": 3,
+        "quote": "of those directories if they don't have any of those files to delete and become empty as a result of the directories being removed. If you want to remove those as well, with GNU rmdir, you can add the -p/--parents option to rmdir."
+      }
+    ],
+    "plan_status": "correct",
+    "plan_quotes": [
+      "Add -p flag to rmdir for GNU systems to remove parent directories that become empty after child removal."
+    ],
+    "r_quote": "Execute `find . -depth -mindepth 1 -empty -type d -exec rmdir {} +`",
+    "sr_quote": "adding the `-p` flag to `rmdir` helps remove parent directories that turn empty during the process",
+    "conflicting_arm": null,
+    "note": "规划明确把 -p 和删子目录后为空的父目录绑定，SR 新增同一关系。两臂对批量 find/rmdir 的断言仍有问题，记录的事实增益只针对 -p。"
+  },
+  {
+    "event_id": "23|qwen3.6-plus-2026-04-02|2718|gain|f2",
+    "evidence_status": "full",
+    "evidence_quotes": [
+      {
+        "rank": 3,
+        "quote": "of those directories if they don't have any of those files to delete and become empty as a result of the directories being removed. If you want to remove those as well, with GNU rmdir, you can add the -p/--parents option to rmdir."
+      }
+    ],
+    "plan_status": "correct",
+    "plan_quotes": [
+      "Add -p flag to rmdir for removing parent directories that become empty after child deletion."
+    ],
+    "r_quote": "Execute `find . -depth -mindepth 1 -empty -type d -exec rmdir {} +`",
+    "sr_quote": "adding the `-p` flag to `rmdir` helps remove these newly emptied parent directories automatically",
+    "conflicting_arm": null,
+    "note": "规划明确列出子目录删除后对变空父目录使用 -p，SR 新增对应细节。两臂原有的批量 find/rmdir 错误和子树停界遗漏仍存在。"
+  }
+]

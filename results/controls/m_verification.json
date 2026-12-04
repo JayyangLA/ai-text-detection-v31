@@ -1,0 +1,51 @@
+{
+  "control": "M",
+  "questions": 40,
+  "request_pairs": 160,
+  "queries_made": 0,
+  "frozen_code_sha256": {
+    "protocol.json": "8506efafde62033d8cba808e980755a3f72b1e921e7a7a24c3e8cf1c21d38be1",
+    "workflow.py": "6fa189f892723c9da2c751684d20de041846cce636c0dd852e9250bb6af60a5e",
+    "review_tools.py": "141c357a2b119050d740cf15bc5d7818e99cc419c821bec402a4d359c3aae398"
+  },
+  "changed_input_pairs": 69,
+  "identical_input_pairs": 91,
+  "accepted_issues": 108,
+  "reviewer_parse_status": {
+    "valid": 160
+  },
+  "by_cohort_and_model": {
+    "original/qwen3.6-plus-2026-04-02": {
+      "pairs": 40,
+      "changed_input_pairs": 20,
+      "identical_input_pairs": 20,
+      "revisions_changed_without_accepted_issues": 20
+    },
+    "original/deepseek-v4-flash-0731": {
+      "pairs": 40,
+      "changed_input_pairs": 15,
+      "identical_input_pairs": 25,
+      "revisions_changed_without_accepted_issues": 25
+    },
+    "added/qwen3.6-plus-2026-04-02": {
+      "pairs": 40,
+      "changed_input_pairs": 16,
+      "identical_input_pairs": 24,
+      "revisions_changed_without_accepted_issues": 21
+    },
+    "added/deepseek-v4-flash-0731": {
+      "pairs": 40,
+      "changed_input_pairs": 18,
+      "identical_input_pairs": 22,
+      "revisions_changed_without_accepted_issues": 21
+    }
+  },
+  "next_stage_calls_fresh_both_arms": 138,
+  "next_stage_calls_reusing_archived_feedback": 69,
+  "optional_calls_repeat_identical_requests": 91,
+  "local_transport_smoke": {
+    "pair_id": "technology-forum-test-1491|qwen3.6-plus-2026-04-02|2718",
+    "mock_calls": 2,
+    "calls_added_on_resume": 0
+  }
+}

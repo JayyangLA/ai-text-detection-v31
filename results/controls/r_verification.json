@@ -1,0 +1,18 @@
+{
+  "control": "R",
+  "questions": 4,
+  "request_pairs": 16,
+  "queries_made": 0,
+  "frozen_code_sha256": {
+    "protocol.json": "8506efafde62033d8cba808e980755a3f72b1e921e7a7a24c3e8cf1c21d38be1",
+    "workflow.py": "6fa189f892723c9da2c751684d20de041846cce636c0dd852e9250bb6af60a5e",
+    "review_tools.py": "141c357a2b119050d740cf15bc5d7818e99cc419c821bec402a4d359c3aae398"
+  },
+  "next_stage_calls_fresh_both_arms": 32,
+  "next_stage_calls_reusing_archived_original": 16,
+  "local_transport_smoke": {
+    "pair_id": "technology-forum-test-1491|qwen3.6-plus-2026-04-02|2718",
+    "mock_calls": 2,
+    "calls_added_on_resume": 0
+  }
+}

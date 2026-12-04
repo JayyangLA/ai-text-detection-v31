@@ -1,0 +1,293 @@
+[
+  {
+    "number": "31",
+    "answers": {
+      "A": {
+        "correct": [
+          "f4"
+        ],
+        "partial": [
+          "f5"
+        ],
+        "errors": [
+          "把当前无法解锁 Users & Groups 当成系统中没有管理员账号的判断依据。当前账号或密码问题也可能导致解锁失败。"
+        ],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [],
+        "partial": [
+          "f2",
+          "f5"
+        ],
+        "errors": [
+          "把密码重置工具写成能创建新管理员账号。密码重置工具用于恢复已有账号访问。"
+        ],
+        "uncertain": []
+      },
+      "C": {
+        "correct": [
+          "f4"
+        ],
+        "partial": [
+          "f5"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [
+          "f4"
+        ],
+        "partial": [
+          "f5"
+        ],
+        "errors": [
+          "把密码重置工具写成能创建新管理员账号。密码重置工具用于恢复已有账号访问。"
+        ],
+        "uncertain": [
+          "仅凭当前用户无法解锁设置，无法区分目前账号无权限、凭据错误与没有可用管理员。"
+        ]
+      },
+      "E": {
+        "correct": [
+          "f4",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "答案未给出可核对的 Apple 官方指南，无法确认所指指南及其适用版本。"
+        ]
+      },
+      "F": {
+        "correct": [
+          "f4"
+        ],
+        "partial": [
+          "f5"
+        ],
+        "errors": [],
+        "uncertain": [
+          "未说明恢复模式创建临时管理员或重置权限的方法与适用版本。"
+        ]
+      },
+      "G": {
+        "correct": [
+          "f4"
+        ],
+        "partial": [
+          "f2",
+          "f5"
+        ],
+        "errors": [],
+        "uncertain": [
+          "创建管理员所提及的单用户模式或恢复模式依赖版本、设备和现有访问条件。"
+        ]
+      },
+      "H": {
+        "correct": [
+          "f2"
+        ],
+        "partial": [],
+        "errors": [
+          "把密码重置工具写成能创建新管理员账号。密码重置工具用于恢复已有账号访问。",
+          "把没有管理员概括成无法安装任何软件。部分软件可以安装在当前用户可写的位置。",
+          "把恢复模式说成系统没有管理员时唯一的选项。历史 Setup Assistant 或目录服务方案取决于版本。"
+        ],
+        "uncertain": []
+      }
+    }
+  },
+  {
+    "number": "32",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1"
+        ],
+        "partial": [
+          "f2",
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "/etc/apache2/conf.d 是否存在取决于 Apache 版本和发行版。"
+        ]
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "/etc/apache2/conf.d 是否存在取决于 Apache 版本和发行版。"
+        ]
+      },
+      "D": {
+        "correct": [
+          "f1"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "partial": [],
+        "errors": [
+          "把 .d 的目录命名约定同时套用于普通文件。"
+        ],
+        "uncertain": []
+      },
+      "F": {
+        "correct": [
+          "f1"
+        ],
+        "partial": [
+          "f2",
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "partial": [],
+        "errors": [
+          "把 APT 的配置片段目录写成 /etc/apt.conf.d。常见路径是 /etc/apt/apt.conf.d。"
+        ],
+        "uncertain": []
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "partial": [],
+        "errors": [
+          "把后缀的点误当作名称开头的点，声称 .d 结尾的目录默认隐藏。"
+        ],
+        "uncertain": []
+      }
+    }
+  },
+  {
+    "number": "33",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "将 linter 的格式建议说成标记弃用，具体措辞取决于工具。"
+        ]
+      }
+    }
+  }
+]

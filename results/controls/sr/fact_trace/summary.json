@@ -1,0 +1,121 @@
+{
+  "by_direction": {
+    "gain": {
+      "events": 21,
+      "facts": 16,
+      "pairs": 20,
+      "questions": 14,
+      "path": {
+        "plan_carried_through": 10,
+        "writer_completed_partial": 10,
+        "writer_supplied": 1
+      },
+      "evidence": {
+        "full": 8,
+        "partial": 8,
+        "none": 5
+      },
+      "planner": {
+        "correct": 10,
+        "partial": 10,
+        "absent": 1
+      },
+      "evidence_for_plan_carried_through": {
+        "full": 7,
+        "partial": 2,
+        "none": 1
+      },
+      "paths_deepseek-v4-flash-0731": {
+        "plan_carried_through": 4,
+        "writer_completed_partial": 3
+      },
+      "other_arm_grade": {
+        "omitted": 11,
+        "partial": 10
+      },
+      "other_arm_explicit_conflict": {
+        "false": 15,
+        "true": 6
+      },
+      "paths_qwen3.6-plus-2026-04-02": {
+        "plan_carried_through": 6,
+        "writer_completed_partial": 7,
+        "writer_supplied": 1
+      },
+      "evidence_for_writer_completed_partial": {
+        "partial": 6,
+        "none": 3,
+        "full": 1
+      },
+      "evidence_for_writer_supplied": {
+        "none": 1
+      }
+    },
+    "loss": {
+      "events": 48,
+      "facts": 30,
+      "pairs": 41,
+      "questions": 20,
+      "path": {
+        "planner_missing": 43,
+        "planner_wrong": 5
+      },
+      "evidence": {
+        "partial": 17,
+        "none": 26,
+        "full": 5
+      },
+      "planner": {
+        "partial": 20,
+        "absent": 23,
+        "incorrect": 5
+      },
+      "evidence_for_planner_missing": {
+        "partial": 12,
+        "none": 26,
+        "full": 5
+      },
+      "paths_deepseek-v4-flash-0731": {
+        "planner_missing": 25,
+        "planner_wrong": 2
+      },
+      "other_arm_grade": {
+        "partial": 23,
+        "omitted": 25
+      },
+      "other_arm_explicit_conflict": {
+        "false": 40,
+        "true": 8
+      },
+      "paths_qwen3.6-plus-2026-04-02": {
+        "planner_missing": 18,
+        "planner_wrong": 3
+      },
+      "evidence_for_planner_wrong": {
+        "partial": 5
+      }
+    }
+  },
+  "questions_with_changes": 27,
+  "pairs_with_changes": 59,
+  "core_facts_changed": 38,
+  "earlier_evidence_status_disagreements": [
+    "01|deepseek-v4-flash-0731|2718|loss|f1",
+    "09|qwen3.6-plus-2026-04-02|1729|gain|f5",
+    "15|qwen3.6-plus-2026-04-02|1729|loss|f1",
+    "16|deepseek-v4-flash-0731|1729|loss|f3",
+    "20|qwen3.6-plus-2026-04-02|1729|gain|f2",
+    "20|qwen3.6-plus-2026-04-02|2718|loss|f2"
+  ],
+  "archived_pairs": 160,
+  "unchanged_review_baseline": true,
+  "api_submissions": 0,
+  "input_file_sha256": {
+    "results/controls/sr/live_analysis/paired_analysis.json": "d4b449c7aa92cfafff60b51cc9c1bd9562f0e2e2f0fa224b8e5b41ebca1e44d1",
+    "results/audit/question_audit.json": "1fa91680b727ae386a3c2e70815061e9266a0259c4f5923a1afbb72bb708b04a",
+    "data/annotations/sr_fact_trace_01_16.json": "82cee971d5e3fec497b2631926d887f9c90a0978ac455a8d188cb9cc0a726189",
+    "data/annotations/sr_fact_trace_18_23.json": "ec9a7bf5999d02956e5ff65824bf0ee5859bc4f7ae091f1bd1ef9abcd028d30e",
+    "data/annotations/sr_fact_trace_24_31.json": "1404eef923173231b08c6eef527fc202da9c4de46959abc6b2bb5f34acd5a8cf",
+    "data/annotations/sr_fact_trace_32_40.json": "b29cf8f300f96b914cbf229ef68e6d6fbc9f4b8634c15fcc0bf88836eb400b2d"
+  }
+}

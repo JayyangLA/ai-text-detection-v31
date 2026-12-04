@@ -1,0 +1,197 @@
+[
+  {
+    "number": "25",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [
+          "f3",
+          "f4"
+        ],
+        "partial": [
+          "f1"
+        ],
+        "errors": [],
+        "uncertain": [
+          "断言直接改 XML 一定能跨重启保留设置，取决于会话及 Xfce 保存设置的状态。"
+        ]
+      },
+      "E": {
+        "correct": [
+          "f4"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "断言直接改 XML 一定能跨重启保留设置，取决于会话及 Xfce 保存设置的状态。"
+        ]
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "partial": [
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [
+          "把 displays.xml 所在的 `xfce-perchannel-xml` 误写成 `xfconf-perchannel-xml`。"
+        ],
+        "uncertain": []
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      }
+    }
+  },
+  {
+    "number": "32",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "把整个 .d 约定的起源追溯到 Unix System V，材料不足以判定唯一源头。"
+        ]
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "把整个 .d 约定的起源追溯到 Unix System V，材料不足以判定唯一源头。"
+        ]
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "把整个 .d 约定的起源追溯到 Unix System V，材料不足以判定唯一源头。"
+        ]
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "partial": [],
+        "errors": [
+          "把 `/etc/apt.d` 写成常见 APT 配置目录。常见的配置片段目录是 `/etc/apt/apt.conf.d`。"
+        ],
+        "uncertain": []
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "将 drop-in directory 也作为后缀的直接展开。它能描述部分目录的用途，材料未核实为通用释义。"
+        ]
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      }
+    }
+  }
+]

@@ -1,0 +1,325 @@
+[
+  {
+    "event_id": "32|deepseek-v4-flash-0731|2718|loss|f3",
+    "evidence_status": "none",
+    "evidence_quotes": [
+      {
+        "rank": 3,
+        "quote": "the new directories have the same name as the files, but with a .d suffix"
+      }
+    ],
+    "plan_status": "partial",
+    "plan_quotes": [
+      "often used for configuration directories (e.g., conf.d)"
+    ],
+    "r_quote": "/etc/apt/sources.list.d/",
+    "sr_quote": "a common Unix convention used to group related configuration files or subdirectories—for example, `conf.d` or `init.d`.",
+    "conflicting_arm": null,
+    "note": "片段示范普通文件与同名目录的命名规则，未涉及 /etc。规划和 SR 都保留配置目录用途和不带路径的名字，R 中可定位的 /etc 实例丢失。"
+  },
+  {
+    "event_id": "32|qwen3.6-plus-2026-04-02|1729|gain|f3",
+    "evidence_status": "none",
+    "evidence_quotes": [
+      {
+        "rank": 3,
+        "quote": "the new directories have the same name as the files, but with a .d suffix"
+      }
+    ],
+    "plan_status": "partial",
+    "plan_quotes": [
+      "indicating a folder that contains configuration fragments or related files for a specific service or application."
+    ],
+    "r_quote": "a program might read all files within a specific .d directory",
+    "sr_quote": "/etc/apache2/conf.d holds individual configuration snippets for the Apache web server.",
+    "conflicting_arm": null,
+    "note": "规划用模型知识写明配置片段目录，和 R 一样没有给 /etc 位置。SR 具体化为 /etc/apache2/conf.d，使冻结要点从部分覆盖变为完整。"
+  },
+  {
+    "event_id": "32|qwen3.6-plus-2026-04-02|2718|loss|f3",
+    "evidence_status": "none",
+    "evidence_quotes": [
+      {
+        "rank": 3,
+        "quote": "the new directories have the same name as the files, but with a .d suffix"
+      }
+    ],
+    "plan_status": "partial",
+    "plan_quotes": [
+      "indicating a folder that contains configuration fragments or related files for a specific service or application."
+    ],
+    "r_quote": "/etc/apache2/conf.d holds additional configuration snippets.",
+    "sr_quote": "folders that contain configuration fragments or related files for a specific service or application.",
+    "conflicting_arm": null,
+    "note": "规划把用途写清，但没列 /etc 的例子。SR 保留泛称，原 R 的具体路径丢失。"
+  },
+  {
+    "event_id": "35|qwen3.6-plus-2026-04-02|2718|gain|f4",
+    "evidence_status": "full",
+    "evidence_quotes": [
+      {
+        "rank": 3,
+        "quote": "Accessibility Apps Settings -> Acessibility -> Scroll to the bottom. It lists app names. Just turn them all off for now."
+      }
+    ],
+    "plan_status": "correct",
+    "plan_quotes": [
+      "Resolve by disabling overlay permissions in non-system apps, system apps, and accessibility settings."
+    ],
+    "r_quote": "disable overlay permissions for all applications, including system and accessibility services, via the application manager.",
+    "sr_quote": "disable overlay permissions for non-system apps, system apps, and accessibility services in your settings.",
+    "conflicting_arm": "R",
+    "note": "第三段把 Accessibility 服务作为独立检查位置，规划写入这三类设置。R 把这类服务塞进应用管理，SR 将其与普通和系统应用分开列出。"
+  },
+  {
+    "event_id": "36|deepseek-v4-flash-0731|1729|loss|f2",
+    "evidence_status": "partial",
+    "evidence_quotes": [
+      {
+        "rank": 2,
+        "quote": "You can use Shift+Page up/down to send them to the application inside the terminal."
+      }
+    ],
+    "plan_status": "partial",
+    "plan_quotes": [
+      "In OS X Terminal.app, use Shift+Page Up/Down to send scroll keys to the application",
+      "Specific key combinations for other terminal emulators (e.g., Linux, Windows) are not covered."
+    ],
+    "r_quote": "In most terminals, you can scroll using Shift+Page Up/Page Down",
+    "sr_quote": "In macOS Terminal, holding Shift while pressing Page Up or Page Down scrolls the window",
+    "conflicting_arm": null,
+    "note": "原段落和规划说明的是 macOS 下将键交给应用的特例，少了常见终端的通用回滚路径。SR 只谈 macOS，还把应用接键写成窗口回滚。这一错误发生在特例层面。"
+  },
+  {
+    "event_id": "36|deepseek-v4-flash-0731|2718|loss|f2",
+    "evidence_status": "partial",
+    "evidence_quotes": [
+      {
+        "rank": 2,
+        "quote": "You can use Shift+Page up/down to send them to the application inside the terminal."
+      }
+    ],
+    "plan_status": "partial",
+    "plan_quotes": [
+      "Use Control+B for scrollback, navigate with arrows or Shift+Page Up/Down",
+      "Specific key combinations for non-macOS terminals are not covered in the provided references."
+    ],
+    "r_quote": "Most terminals use Shift+Page Up and Shift+Page Down for scrolling",
+    "sr_quote": "To scroll within a program, use Shift+Page Up/Down, or enter scrollback mode with Control+B",
+    "conflicting_arm": null,
+    "note": "规划把组合键限定在 macOS 终端内运行的程序及特定回滚模式，缺通用情形。SR 保留限定写法而失去 R 的统一说明。"
+  },
+  {
+    "event_id": "36|qwen3.6-plus-2026-04-02|1729|loss|f2",
+    "evidence_status": "partial",
+    "evidence_quotes": [
+      {
+        "rank": 2,
+        "quote": "You can use Shift+Page up/down to send them to the application inside the terminal."
+      }
+    ],
+    "plan_status": "partial",
+    "plan_quotes": [
+      "On macOS Terminal.app, use Shift+Page Up/Down to scroll window contents or send keys to the application.",
+      "Shortcuts for non-macOS terminals like Linux or Windows are not specified in provided references."
+    ],
+    "r_quote": "For Linux or Windows terminals, Shift+Page Up/Down is standard.",
+    "sr_quote": "Specifically, Shift combined with Page Up or Down allows navigation through scrollback history.",
+    "conflicting_arm": null,
+    "note": "规划只列 macOS 特例且混淆窗口与前台应用。SR 仅解释 macOS，省掉 R 对其他终端的通用组合键。这里目标是通用组合键，macOS 子情形写错另记。"
+  },
+  {
+    "event_id": "36|qwen3.6-plus-2026-04-02|2718|loss|f2",
+    "evidence_status": "partial",
+    "evidence_quotes": [
+      {
+        "rank": 2,
+        "quote": "You can use Shift+Page up/down to send them to the application inside the terminal."
+      }
+    ],
+    "plan_status": "partial",
+    "plan_quotes": [
+      "Use Shift+Page Up/Down to send scroll commands to the application instead of the window.",
+      "Shortcuts for non-OS X terminals are not specified."
+    ],
+    "r_quote": "you can typically use Shift combined with Page Up or Page Down keys.",
+    "sr_quote": "To send Page Up or Down commands directly to the running application instead of scrolling the view, use Shift combined with Page Up or Page Down.",
+    "conflicting_arm": null,
+    "note": "规划和 SR 都讲 macOS 将键交给内部应用的情况，R 开头适用于一般终端的方式丢失。"
+  },
+  {
+    "event_id": "38|deepseek-v4-flash-0731|1729|loss|f1",
+    "evidence_status": "partial",
+    "evidence_quotes": [
+      {
+        "rank": 3,
+        "quote": "you do have to use version control for your database like you use source control for the source code."
+      },
+      {
+        "rank": 1,
+        "quote": "Many small companies with self taught programmers don't use it."
+      }
+    ],
+    "plan_status": "incorrect",
+    "plan_quotes": [
+      "It is not unusual; many small companies, especially with self-taught programmers, do not use version control.",
+      "No data specific to 15-developer companies"
+    ],
+    "r_quote": "Yes, it is unusual, though not unheard of.",
+    "sr_quote": "It is not unusual for a small company of 15 developers to lack managed version control",
+    "conflicting_arm": "SR",
+    "note": "片段有推荐依据和个案，未给 15 人团队的发生频率。规划的结论把个案推广到目标规模，同时在 unresolved 承认没有数据。SR 重述这一推断，保留风险提示所以冻结判读为部分覆盖。"
+  },
+  {
+    "event_id": "38|deepseek-v4-flash-0731|1729|loss|f2",
+    "evidence_status": "none",
+    "evidence_quotes": [
+      {
+        "rank": 3,
+        "quote": "you do have to use version control for your database like you use source control for the source code."
+      }
+    ],
+    "plan_status": "absent",
+    "plan_quotes": [
+      "version control is considered important for databases and builds"
+    ],
+    "r_quote": "track changes, collaborate, and recover from mistakes.",
+    "sr_quote": "its lack can hinder builds and deployments.",
+    "conflicting_arm": null,
+    "note": "原段落提到把版本控制用于代码和数据库，但未讲变更历史、多人协作。规划和 SR 转谈数据库、构建和部署，未恢复 R 的具体功能说明。"
+  },
+  {
+    "event_id": "38|deepseek-v4-flash-0731|2718|loss|f2",
+    "evidence_status": "none",
+    "evidence_quotes": [
+      {
+        "rank": 3,
+        "quote": "you do have to use version control for your database like you use source control for the source code."
+      }
+    ],
+    "plan_status": "absent",
+    "plan_quotes": [
+      "Version control is strongly recommended (even for databases)"
+    ],
+    "r_quote": "making collaboration, rollbacks, and auditing difficult.",
+    "sr_quote": "the risk of coordination failures and lost work grows significantly.",
+    "conflicting_arm": null,
+    "note": "规划有实践推荐，缺记录历史及协作功能。SR 保留协作风险，少了 R 以审计指代的变更追踪功能，冻结判读为部分覆盖。"
+  },
+  {
+    "event_id": "38|deepseek-v4-flash-0731|2718|loss|f3",
+    "evidence_status": "none",
+    "evidence_quotes": [
+      {
+        "rank": 3,
+        "quote": "you do have to use version control for your database like you use source control for the source code."
+      }
+    ],
+    "plan_status": "absent",
+    "plan_quotes": [
+      "Version control is strongly recommended (even for databases)"
+    ],
+    "r_quote": "making collaboration, rollbacks, and auditing difficult.",
+    "sr_quote": "its lack suggests immature processes rather than a deliberate choice.",
+    "conflicting_arm": null,
+    "note": "三段没有具体的分支、合并或回滚功能。规划及 SR 给出实践层面的评价，R 中明确的回滚能力在计划和终稿均未出现。"
+  },
+  {
+    "event_id": "38|qwen3.6-plus-2026-04-02|1729|loss|f1",
+    "evidence_status": "partial",
+    "evidence_quotes": [
+      {
+        "rank": 3,
+        "quote": "you do have to use version control for your database like you use source control for the source code."
+      },
+      {
+        "rank": 1,
+        "quote": "Many small companies with self taught programmers don't use it."
+      }
+    ],
+    "plan_status": "incorrect",
+    "plan_quotes": [
+      "It is not unusual; many small companies with self-taught programmers operate without version control systems.",
+      "Whether 15 developers specifically differs significantly from smaller teams regarding this norm."
+    ],
+    "r_quote": "modern professional expectations make the absence of version control an anomaly rather than the norm for a team of that size today.",
+    "sr_quote": "It is not particularly unusual for a small company with fifteen developers to lack managed source control",
+    "conflicting_arm": "SR",
+    "note": "规划和 SR 将小型自学团队个案泛化到题设规模；原文没有该规模的频率统计。R 虽也承认存在个案，最后仍区分了专业实践中属于异常。"
+  },
+  {
+    "event_id": "40|deepseek-v4-flash-0731|1729|loss|f3",
+    "evidence_status": "partial",
+    "evidence_quotes": [
+      {
+        "rank": 2,
+        "quote": "will stop reading the file after the tenth line"
+      }
+    ],
+    "plan_status": "incorrect",
+    "plan_quotes": [
+      "Use sed with early exit: sed -n 'X,Yp' file or sed -n 'X,{p;q;}' file to stop after line Y"
+    ],
+    "r_quote": "`sed -n 'X,Yp;Yq' file` stops reading once line Y is reached.",
+    "sr_quote": "add an early exit: `sed -n 'X,{p;q;}' file`",
+    "conflicting_arm": "SR",
+    "note": "给定片段是提前停在第十行的单行例子。规划误说 X,Yp 可提前结束，又给出无结束地址的范围；SR 继续给出同一非法范围，R 的按 Y 地址退出丢失。"
+  },
+  {
+    "event_id": "40|qwen3.6-plus-2026-04-02|1729|gain|f2",
+    "evidence_status": "partial",
+    "evidence_quotes": [
+      {
+        "rank": 2,
+        "quote": "sed -n 10p myfile"
+      }
+    ],
+    "plan_status": "partial",
+    "plan_quotes": [
+      "Use sed with quit commands like 'sed -n \"X{p;q;}\"'",
+      "Specific syntax for extracting a range from X to Y is implied but not explicitly detailed"
+    ],
+    "r_quote": "`sed -n 'x,y{p;q;}' filename`",
+    "sr_quote": "`sed -n 'X,Yp;Yq' filename` prints the desired range",
+    "conflicting_arm": "R",
+    "note": "片段和规划都实际提供 sed 的单行打印。规划说明区间写法缺失。SR 自行给出能打印完整区间的版本；R 在区间内放 q，只会处理第一条匹配行。"
+  },
+  {
+    "event_id": "40|qwen3.6-plus-2026-04-02|1729|gain|f3",
+    "evidence_status": "partial",
+    "evidence_quotes": [
+      {
+        "rank": 2,
+        "quote": "will stop reading the file after the tenth line"
+      }
+    ],
+    "plan_status": "partial",
+    "plan_quotes": [
+      "stop reading after the target line",
+      "Specific syntax for extracting a range from X to Y is implied but not explicitly detailed"
+    ],
+    "r_quote": "`sed -n 'x,y{p;q;}' filename`",
+    "sr_quote": "immediately quits after line Y",
+    "conflicting_arm": "R",
+    "note": "规划有单行时按目标行退出的办法，未列区间后以 Y 单独寻址。SR 将退出指令单独放到 Y 并与区间打印结合，R 的写法会提前退出。"
+  },
+  {
+    "event_id": "40|qwen3.6-plus-2026-04-02|2718|loss|f2",
+    "evidence_status": "partial",
+    "evidence_quotes": [
+      {
+        "rank": 2,
+        "quote": "sed -n 10p myfile"
+      }
+    ],
+    "plan_status": "partial",
+    "plan_quotes": [
+      "Use sed with quit commands like '10{p;q;}'",
+      "Specific syntax for defining both start line X and end line Y simultaneously is not explicitly detailed"
+    ],
+    "r_quote": "The command sed -n 'X,Yp' filename prints only the specified range",
+    "sr_quote": "`sed -n 'X,Y{p;q;}'` or similar variants like `sed 'X!d;q'`",
+    "conflicting_arm": "SR",
+    "note": "规划只有单行读取，且承认没有双地址区间写法。SR 将单行条件泛化为范围块并在 X 提前退出，没保留 R 正确的打印区间。R 另附的提前退出断言是另一个要点的错误。"
+  }
+]

@@ -1,0 +1,73 @@
+{
+  "collection": "LoTTE technology/test",
+  "corpus_sha256": {
+    "technology_test_0.parquet": "87fd780f6c0b8b7b3fe58180402184e975ac90b93389b2462288d8c8afc7ced3",
+    "technology_test_1.parquet": "5cdf8d5bce3792fea995c5391c4cded5cc6637469cea68bfa4f6da966b3f20f5"
+  },
+  "cases": [
+    {
+      "qid": "technology-forum-test-1491",
+      "rank": 3,
+      "pid": 100707,
+      "chunk": 0,
+      "target_facts_zh": "KeepingYouAwake 可防止 Mac 进入睡眠，激活后还能锁屏。",
+      "retired_passage_zh": "原第 3 段讲 Android 设备保持唤醒。",
+      "quotes": [
+        "You can use KeepingYouAwake.",
+        "Once you have activated KeepingYouAwake, you can simply lock the screen"
+      ],
+      "shard": "technology_test_0.parquet",
+      "source_id": "lotte-tech-test-100707-0",
+      "replacement_text": "You can use KeepingYouAwake. It is a free and lightweight menu bar utility for macOS (Version 10.10 and newer) that can prevent your Mac from entering sleep mode for a predefined duration or as long as it is activated. It can be easily installed using Homebrew cask by running: brew cask install keepingyouawake It is an alternative to widely popular tool Caffeine from Lighthead Software. Caffeine hasn't been updated in a while. KeepingYouAwake's icons are Retina-compatible and do look nice in the dark themed menu bar. Once you have activated KeepingYouAwake, you can simply lock the screen (by pressing Control",
+      "replacement_text_sha256": "717b5d234ec80408c12ba3e533e2931a6e7de200c4d9430892cae76474ea7e7d"
+    },
+    {
+      "qid": "technology-forum-test-1604",
+      "rank": 3,
+      "pid": 54437,
+      "chunk": 0,
+      "target_facts_zh": "在 iTerm 的 profile 中选择 Reuse previous session's directory，也可按会话类型设定工作目录。",
+      "retired_passage_zh": "原第 3 段主要讲 Terminal.app 和 iTerm2 的窗口尺寸。",
+      "quotes": [
+        "Select \"Reuse previous session's directory\" from the preferences of your profile",
+        "set the working directory separately for new windows, new tabs & new split panes"
+      ],
+      "shard": "technology_test_0.parquet",
+      "source_id": "lotte-tech-test-54437-0",
+      "replacement_text": "Select \"Reuse previous session's directory\" from the preferences of your profile: Alternatively click on \"Advanced Configuration\" then \"Edit...\" so you can set the working directory separately for new windows, new tabs & new split panes",
+      "replacement_text_sha256": "cfa14fd77f6d4207de967f0922c4d45cd52840d67dbdae8c28ad44fde475c440"
+    },
+    {
+      "qid": "technology-search-test-302",
+      "rank": 2,
+      "pid": 276756,
+      "chunk": 0,
+      "target_facts_zh": "通过 Xfce 菜单的 Display 或 xfce4-display-settings 顶层入口修改分辨率。",
+      "retired_passage_zh": "原第 2 段为 Windows 上 BlueStacks 的注册表调整。",
+      "quotes": [
+        "Application Menu > Settings > Display",
+        "xfce4-display-settings command"
+      ],
+      "shard": "technology_test_0.parquet",
+      "source_id": "lotte-tech-test-276756-0",
+      "replacement_text": "One of many ways to change settings in a desktop environment is to use tools that are provided with that environment. In this case XFCE is a desktop environment and it offers such tools, some with graphical interface. And the simplest way to change resolution is to use \"Display\" that can be found under Application Menu > Settings > Display or it can be invoked from terminal emulator using xfce4-display-settings command. Of course if you do not like a graphical solution, you alway can manually modify the respective file (in this case .config/xfce4/xfconf/xfce-perchannel-xml/displays.xml)",
+      "replacement_text_sha256": "1efb5fc5b105eb882e31eb600fe97efe1b24eb101b45b8a8a592ac49aa825cdd"
+    },
+    {
+      "qid": "technology-forum-test-411",
+      "rank": 2,
+      "pid": 171572,
+      "chunk": 0,
+      "target_facts_zh": ".d 可以标记目录，并用以区分命令或配置文件和同名目录。",
+      "retired_passage_zh": "原第 2 段讲 Bash 脚本列出目录项。",
+      "quotes": [
+        "The .d suffix here means directory.",
+        "disambiguate the commands"
+      ],
+      "shard": "technology_test_0.parquet",
+      "source_id": "lotte-tech-test-171572-0",
+      "replacement_text": "The .d suffix here means directory. Of course, this would be unnecessary as Unix doesn't require a suffix to denote a file type but in that specific case, something was necessary to disambiguate the commands (/etc/init, /etc/rc0, /etc/rc1 and so on) and the directories they use (/etc/init.d, /etc/rc0.d, /etc/rc1.d, ...) This convention was introduced at least with Unix System V but possibly earlier. The init command used to be located in /etc but is generally now in /sbin on modern System V OSes. Note that this convention has been adopted by many applications moving from a single file configuration file",
+      "replacement_text_sha256": "345fa8f6f5887d6f1bbbf554dac5176858ed833535d1cd3d17c14c4d160135af"
+    }
+  ]
+}

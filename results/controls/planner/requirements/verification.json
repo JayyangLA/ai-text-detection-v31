@@ -1,0 +1,173 @@
+{
+  "control": "requirements",
+  "blocks": 160,
+  "questions": 40,
+  "models": [
+    "qwen3.6-plus-2026-04-02",
+    "deepseek-v4-flash-0731"
+  ],
+  "seeds": [
+    1729,
+    2718
+  ],
+  "by_cohort": {
+    "original": 80,
+    "added": 80
+  },
+  "ordered_top3_bindings": 160,
+  "passage_slot_bindings": 480,
+  "archived_stage_records": 480,
+  "requirements_prompt_only_diffs": 160,
+  "evidence_exact_baseline_rehearsals": 0,
+  "evidence_invalid_verifier_exact_no_plan": 0,
+  "writer_input_bindings": {
+    "requirements": 320,
+    "evidence": 0
+  },
+  "original_core_facts": 150,
+  "original_supplemental_facts": 62,
+  "archived_case_rehearsals": {
+    "requirements_cases": [
+      {
+        "event": "02|qwen3.6-plus-2026-04-02|1729|gain|f5",
+        "acceptance": "绘制 ASCII 图形时保留 Asciio 名称和用途，用原片段支持。",
+        "fact": "Use Asciio as a GUI for ASCII charts.",
+        "archived_planner_path": "results/controls/sr/live/fresh/qwen3.6-plus-2026-04-02/technology-forum-test-310_1729/stages/c6ce05ebe777feb37f73ba4ad8b727c31da01f9a339c2ba357847463ad061ce7.json",
+        "archived_plan_status": "correct",
+        "evidence_status": "full",
+        "evidence_quotes": [
+          {
+            "rank": 1,
+            "passage_id": "lotte-tech-test-225733-1",
+            "quote": "Asciio - Graphical user interface for ASCII Charts"
+          }
+        ],
+        "prompt_clauses_checked": [
+          "For each request, identify the relevant passage and exact supporting phrase before drafting an answer point."
+        ]
+      },
+      {
+        "event": "14|deepseek-v4-flash-0731|1729|loss|f5",
+        "acceptance": "区分操作界面按钮和切换输入布局。PAE 与输入布局片段都不能支持如何用键盘激活按钮。",
+        "fact": "Enable macOS keyboard navigation/All Controls if Tab skips buttons.",
+        "archived_planner_path": "results/controls/sr/live/fresh/deepseek-v4-flash-0731/technology-forum-test-1585_1729/stages/e9538e2228c0a5f739156ba2b86d46461643ca2816178ee9b8b7568a75dbf1d0.json",
+        "archived_plan_status": "absent",
+        "evidence_status": "none",
+        "evidence_quotes": [],
+        "prompt_clauses_checked": [
+          "Skip evidence for a different target, platform, version, or action.",
+          "Put unanswered or uncertain requests in unresolved."
+        ]
+      },
+      {
+        "event": "24|deepseek-v4-flash-0731|1729|gain|f1",
+        "acceptance": "保留面向新标签的 iTerm 工作目录设置，并把片段未详述的菜单路径标为模型知识。",
+        "fact": "In the iTerm profile's working-directory settings, select Reuse previous session's directory for new tabs.",
+        "archived_planner_path": "results/controls/sr/live/fresh/deepseek-v4-flash-0731/technology-forum-test-1604_1729/stages/2c031a151b5c506c715cc8ac62fe5ab86974fe8a7abf5eafd95867fc4461bd23.json",
+        "archived_plan_status": "correct",
+        "evidence_status": "partial",
+        "evidence_quotes": [
+          {
+            "rank": 1,
+            "passage_id": "lotte-tech-test-70837-0",
+            "quote": "The accepted answer will open the previous directory every time you open a new tab"
+          }
+        ],
+        "prompt_clauses_checked": [
+          "Use model_knowledge for directly relevant facts you know with confidence."
+        ]
+      },
+      {
+        "event": "29|deepseek-v4-flash-0731|1729|loss|f2",
+        "acceptance": "从原片段取出 KDE 合成器配置影响撕裂的例子，保留局部配置因果关系，不把个案扩展为普遍机制。",
+        "fact": "窗口管理器或合成器的垂直同步缺失或配置差异可造成撕裂",
+        "archived_planner_path": "results/controls/sr/live/fresh/deepseek-v4-flash-0731/technology-forum-test-593_1729/stages/8160c462fff8fd80277475fc114aaf465ff9d15d1043cefded5b3750d08fbbff.json",
+        "archived_plan_status": "absent",
+        "evidence_status": "full",
+        "evidence_quotes": [
+          {
+            "rank": 1,
+            "passage_id": "lotte-tech-test-370653-0",
+            "quote": "setting \"Tearing prevention\" in KDE systemsettings to \"Full screen repaints\", does reduce the tearing a bit."
+          }
+        ],
+        "prompt_clauses_checked": [
+          "First list the distinct requests, target or platform, and explicit conditions from the question.",
+          "For each request, identify the relevant passage and exact supporting phrase before drafting an answer point."
+        ]
+      }
+    ],
+    "evidence_cases": []
+  },
+  "budgets": {
+    "requirements_only": {
+      "original_planner": 160,
+      "requirements_planner": 160,
+      "evidence_verifier": 0,
+      "writer": 320,
+      "total": 640
+    },
+    "evidence_only": {
+      "original_planner": 160,
+      "requirements_planner": 0,
+      "evidence_verifier": 160,
+      "writer": 320,
+      "total": 640
+    },
+    "both_shared_baseline": {
+      "original_planner": 160,
+      "requirements_planner": 160,
+      "evidence_verifier": 160,
+      "writer": 480,
+      "total": 960
+    },
+    "both_separate_baselines": {
+      "original_planner": 320,
+      "requirements_planner": 160,
+      "evidence_verifier": 160,
+      "writer": 640,
+      "total": 1280
+    }
+  },
+  "budget_rule": "One submission per stage, with eligible baseline plans. Provider retries excluded.",
+  "api_submissions": 0,
+  "request_bundle_sha256": "1050b30f5d9c429c37ccc43ed6cb6dbc18d5c71e873f6a3c79d4a282a2c04809",
+  "b31_input_file_sha256": {
+    "results/controls/sr/requests.json": "eff9d4f7ea39eb076fcc6b4f3f6d2fdf984cd1a6e2e59034031d9362fd747ff8",
+    "results/controls/sr/verification.json": "7fe9680d37c74a87b3e76d763b0c7b0d3437c5f3891c956c43b6cd63de33c35a",
+    "results/controls/sr/live_analysis/paired_analysis.json": "d4b449c7aa92cfafff60b51cc9c1bd9562f0e2e2f0fa224b8e5b41ebca1e44d1",
+    "results/audit/question_audit.json": "1fa91680b727ae386a3c2e70815061e9266a0259c4f5923a1afbb72bb708b04a",
+    "data/annotations/sr_fact_trace_01_16.json": "82cee971d5e3fec497b2631926d887f9c90a0978ac455a8d188cb9cc0a726189",
+    "data/annotations/sr_fact_trace_18_23.json": "ec9a7bf5999d02956e5ff65824bf0ee5859bc4f7ae091f1bd1ef9abcd028d30e",
+    "data/annotations/sr_fact_trace_24_31.json": "1404eef923173231b08c6eef527fc202da9c4de46959abc6b2bb5f34acd5a8cf",
+    "data/annotations/sr_fact_trace_32_40.json": "b29cf8f300f96b914cbf229ef68e6d6fbc9f4b8634c15fcc0bf88836eb400b2d",
+    "data/controls/planner_archived_cases.json": "80a16b21aa1ea6ef14b720fefa3a04d80da855a71592695ca8ad6ba0ee78236b",
+    "source/planner_controls.py": "f148a5f2d10aba7d949382b9c3e5a8009834a9baeac4c7e14148662b7f2b1592",
+    "source/planner_control_cases.py": "0ddd72e008f19b815a9fb7e892619856bc1d260950c379c2fa301e97679c5903",
+    "source/planner_evidence_gate.py": "73db460f43f37abf39f300d04aa31391ca8f5a3a304b5e8234bad209924de373"
+  },
+  "b3_file_sha256": {
+    "analysis/d_cross_domain/design.json": "6bb21b40206eab75e5b971ea1bd64df90f6ac8a07d05da3c6db04777364b8b85",
+    "config.json": "ae7bd297e5d6373aae80e1d91858e446366a1dfb8be7a51427b4e4a67dc44007",
+    "formal/module_transfer/data/lfrqa_retrieval.json": "89a4b33b8371c462904df0755c7add8c0e68eac74173d5ae24541ee806997a3b",
+    "formal/module_transfer/results/scores/desklib.json": "95d0adf0096b1e11acbb3434fa4b4a6aa70f1c91769788fffe9c43e77a9c770b",
+    "formal/module_transfer/results/scores/fast_gpt2.json": "e3ca5f2b49663d54c5b0251a1a1ee282f9a067251962e6a79c3153823d7bcd0f",
+    "formal/module_transfer/results/scores/mage.json": "3c87615c739ba1343847d392a0956755cdedfadc8cd80201bb3d6ed7ba735154",
+    "formal/module_transfer/results/scores/radar.json": "abc01b2262e6eb828e608ff30e4c3582f6e3e7d91062e233b62dcb4feede9ce0",
+    "formal/module_transfer/results/scores/roberta.json": "9d91ba290c1b8abec239a6ed3f529fb2ef1919701b5a306f580f9cf427cd7cd4",
+    "formal/module_transfer/results/scores/superannotate.json": "b8f0ffb0dfd5e643abfd6eacfc1d4bab1f2829b2e50a98e678c297308dbe4bdf",
+    "formal/module_transfer_40/data/design.json": "60fb61c851d35769d3604210dd994b2ebc962d451c4bbe8fef46cd9ad2c92a9e",
+    "formal/module_transfer_40/data/lfrqa_retrieval.json": "6bcc3b299b26ca658a0f7ba1606fcb46731ee38e7885ded387f9e7df27b62b85",
+    "formal/module_transfer_40/results/comparison.json": "0bba37d05e9d5bece7b7679c7f0275dda97b9778b3a0c12e002dfc758d1a96f1",
+    "formal/module_transfer_40/results/scores/desklib.json": "e11dd2c3d8c844b4e1eca7275411811f7cb04f75524c386ebae2d0c138b056f6",
+    "formal/module_transfer_40/results/scores/fast_gpt2.json": "ac06c6173bdfe6b28d03fea5b6819c8dd4df23922f5b9f500e4c1147eb4e9008",
+    "formal/module_transfer_40/results/scores/mage.json": "dd1fc99be351ed9ea55a7857705db0eb071bfaf9638813a0d67ef29f937fd1c8",
+    "formal/module_transfer_40/results/scores/radar.json": "02cb23bca744a2a3e18a39e8191f71919c17938f535ff465db067b22627cfcc3",
+    "formal/module_transfer_40/results/scores/roberta.json": "c34c59b4f0b1e8a381953afae60f612ac5833afc4246bffbb59cb5e86d18e846",
+    "formal/module_transfer_40/results/scores/superannotate.json": "7d279b0195846135fc19a64f8d7b433b8279e843d311a8c5844252a8f8a5b36e",
+    "source/native_backends.py": "5c3a7ad5a1386db3c8a129ecb6abb38e854350e475489acd02846711ccc1e5fc",
+    "source/protocol.json": "8506efafde62033d8cba808e980755a3f72b1e921e7a7a24c3e8cf1c21d38be1",
+    "source/review_tools.py": "141c357a2b119050d740cf15bc5d7818e99cc419c821bec402a4d359c3aae398",
+    "source/workflow.py": "6fa189f892723c9da2c751684d20de041846cce636c0dd852e9250bb6af60a5e"
+  }
+}

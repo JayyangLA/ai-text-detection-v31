@@ -1,0 +1,137 @@
+[
+  {
+    "number": 3,
+    "seed": 2718,
+    "contrast": "S-D",
+    "error": "Identifies the precise find site as Dunolly rather than Moliagul.",
+    "plan_presence": "explicit",
+    "plan_quote": "was discovered in Dunolly, Victoria, Australia.",
+    "note": "地点原样进入初稿。"
+  },
+  {
+    "number": 6,
+    "seed": 1729,
+    "contrast": "S-D",
+    "error": "Attributes the Division I record to Veney at Mississippi Valley State rather than Marshall.",
+    "plan_presence": "explicit",
+    "plan_quote": "achieved for Mississippi Valley State against Arkansas-Pine Bluff in 1995.",
+    "note": "提纲已把球员配给了错误球队。"
+  },
+  {
+    "number": 6,
+    "seed": 1729,
+    "contrast": "SR-R",
+    "error": "Misplaces the shooting figures in inconsistent halves of Taylor's 2012 game.",
+    "plan_presence": "absent",
+    "plan_quote": "",
+    "note": "提纲只给总命中数，初稿自行加入上下半场叙述。"
+  },
+  {
+    "number": 6,
+    "seed": 1729,
+    "contrast": "SR-R",
+    "error": "States that Taylor made 39 three-pointers; the NCAA lists 27.",
+    "plan_presence": "explicit",
+    "plan_quote": "Jack Taylor set the individual NCAA record with 39 made three-pointers for Grinnell College in 2012.",
+    "note": "同一个错误数字原样进入初稿。"
+  },
+  {
+    "number": 6,
+    "seed": 2718,
+    "contrast": "S-D",
+    "error": "Attributes the Division I record to Veney at Mississippi Valley State rather than Marshall.",
+    "plan_presence": "explicit",
+    "plan_quote": "Keith Veney of Mississippi Valley State holds the Division I record",
+    "note": "提纲已把球员配给了错误球队。"
+  },
+  {
+    "number": 6,
+    "seed": 2718,
+    "contrast": "S-D",
+    "error": "Names Clayton Custer as a 15-record co-holder instead of Josh Williams and Jordan Lyons.",
+    "plan_presence": "explicit",
+    "plan_quote": "Clayton Custer tied this record in 2018",
+    "note": "提纲已给出了错误的追平者。"
+  },
+  {
+    "number": 9,
+    "seed": 1729,
+    "contrast": "S-D",
+    "error": "Names UCLA instead of Florida as George Mason's semifinal opponent.",
+    "plan_presence": "explicit",
+    "plan_quote": "The team lost to UCLA in the national semifinal game.",
+    "note": "提纲已给出了错误的半决赛对手。"
+  },
+  {
+    "number": 10,
+    "seed": 2718,
+    "contrast": "SR-R",
+    "error": "Gives November 14 as the premiere date; the London world premiere was November 4.",
+    "plan_presence": "partial",
+    "plan_quote": "The specific release date was November 14, 2001.",
+    "note": "日期见于提纲，但提纲说上映日期，初稿将日期写成首映。"
+  },
+  {
+    "number": 12,
+    "seed": 1729,
+    "contrast": "S-D",
+    "error": "Says that Tod moves from North Dakota/the Midwest to Hollywood, contrary to the novel's described move from the East Coast.",
+    "plan_presence": "explicit",
+    "plan_quote": "Tod Hackett is originally from North Dakota, having moved to Hollywood to work as a set designer.",
+    "note": "初稿保留提纲给出的错误出发地。"
+  },
+  {
+    "number": 12,
+    "seed": 2718,
+    "contrast": "S-D",
+    "error": "Says that Tod moves from North Dakota/the Midwest to Hollywood, contrary to the novel's described move from the East Coast.",
+    "plan_presence": "explicit",
+    "plan_quote": "Tod Hackett is originally from North Dakota, having moved to Hollywood to work as a set designer.",
+    "note": "初稿保留提纲给出的错误出发地。"
+  },
+  {
+    "number": 13,
+    "seed": 1729,
+    "contrast": "S-D",
+    "error": "Gives the wrong film winner; Dallas Carter defeats Permian.",
+    "plan_presence": "explicit",
+    "plan_quote": "The original film concludes with the Permian Panthers winning the state title",
+    "note": "提纲颠倒电影赛果。"
+  },
+  {
+    "number": 13,
+    "seed": 2718,
+    "contrast": "SR-R",
+    "error": "Moves the shared Taylor–Howard moment after the game, contrary to the archived ending description.",
+    "plan_presence": "absent",
+    "plan_quote": "The victory follows a moment of mutual respect between Coach Taylor and Vince.",
+    "note": "提纲给出了相反顺序，初稿改写时反转。"
+  },
+  {
+    "number": 15,
+    "seed": 1729,
+    "contrast": "S-D",
+    "error": "Claims the tally increases with each match Ronaldo plays, although a played match can add zero goals.",
+    "plan_presence": "absent",
+    "plan_quote": "",
+    "note": "提纲说口径影响总数和比赛仍在继续，没有声称每场必然加一。"
+  },
+  {
+    "number": 19,
+    "seed": 1729,
+    "contrast": "S-D",
+    "error": "Reports a season-three marriage attempt and legal impediment where the relevant informal marriage is in season five.",
+    "plan_presence": "explicit",
+    "plan_quote": "They previously had a brief, invalid ceremony in Season 3",
+    "note": "提纲已把未具有法律效力的仪式放在第三季。"
+  },
+  {
+    "number": 19,
+    "seed": 2718,
+    "contrast": "S-D",
+    "error": "Reports a season-three marriage attempt and legal impediment where the relevant informal marriage is in season five.",
+    "plan_presence": "explicit",
+    "plan_quote": "They had a previous informal ceremony in Season 3, but it was not legally binding due to licensing issues.",
+    "note": "提纲已把未具有法律效力的仪式放在第三季。"
+  }
+]

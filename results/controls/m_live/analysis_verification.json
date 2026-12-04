@@ -1,0 +1,65 @@
+{
+  "answers": 138,
+  "pairs": 69,
+  "individual_scores": 828,
+  "score_pairs": 414,
+  "full_output_sha256": "872fd84783fc573dada1d0b57dab51ac6efc32c5a2c6b52ed88f08fb7f331f45",
+  "canonical_output_sha256": "14831eb0d903e4d19a34b40089e9f9dbd4c9375d285a0f3e8f2d41be183f7f03",
+  "canonical_answers_rechecked": 114,
+  "canonical_pair_quality_and_identity_match": true,
+  "canonical_score_drift": {
+    "fast_gpt2": {
+      "count": 0,
+      "max_abs_raw_delta": 0.0,
+      "alarm_disagreements": 0
+    },
+    "desklib": {
+      "count": 0,
+      "max_abs_raw_delta": 0.0,
+      "alarm_disagreements": 0
+    },
+    "roberta": {
+      "count": 0,
+      "max_abs_raw_delta": 0.0,
+      "alarm_disagreements": 0
+    },
+    "superannotate": {
+      "count": 0,
+      "max_abs_raw_delta": 0.0,
+      "alarm_disagreements": 0
+    },
+    "radar": {
+      "count": 0,
+      "max_abs_raw_delta": 0.0,
+      "alarm_disagreements": 0
+    },
+    "mage": {
+      "count": 0,
+      "max_abs_raw_delta": 0.0,
+      "alarm_disagreements": 0
+    }
+  },
+  "max_anchor_absolute_delta": 0.0,
+  "canonical_fresh_recheck": {
+    "snapshot": "results/controls/m_live/paired_analysis_incomplete.json",
+    "snapshot_sha256": "14831eb0d903e4d19a34b40089e9f9dbd4c9375d285a0f3e8f2d41be183f7f03",
+    "answers": 114,
+    "scores": 684,
+    "tolerance": 1e-05,
+    "alarm_disagreements": 0,
+    "nonzero_raw_score_differences": [
+      {
+        "qid": "technology-forum-test-328",
+        "number": "40",
+        "model": "deepseek-v4-flash-0731",
+        "seed": 1729,
+        "arm": "empty_feedback",
+        "detector": "mage",
+        "retained_raw_score": 0.9788766503334045,
+        "full_rescored_raw_score": 0.9788764715194702,
+        "absolute_delta": 1.7881393432617188e-07,
+        "threshold": 0.9999866485595703
+      }
+    ]
+  }
+}

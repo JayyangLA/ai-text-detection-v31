@@ -1,0 +1,108 @@
+{
+  "artifacts": {
+    "config_sha256": "ae7bd297e5d6373aae80e1d91858e446366a1dfb8be7a51427b4e4a67dc44007",
+    "scorer_sha256": "5c3a7ad5a1386db3c8a129ecb6abb38e854350e475489acd02846711ccc1e5fc",
+    "comparison_sha256": "0bba37d05e9d5bece7b7679c7f0275dda97b9778b3a0c12e002dfc758d1a96f1",
+    "mage_scorer_sha256": "1b8e300bd71ab1328b875bdb9c6bf16468241a51908c9db0a622b16a363849d4"
+  },
+  "anchor_tolerance": 1e-05,
+  "detector_anchors": {
+    "fast_gpt2": [
+      {
+        "anchor": "B3_ASQA_D_anchor",
+        "primary_sha256": "d11ee97e652cef2addd3cd25bf8335321a56cf33462d135214e5229041a46d5b",
+        "archived": -0.8845823299853315,
+        "reproduced": -0.8845823299853315,
+        "absolute_delta": 0.0
+      },
+      {
+        "anchor": "B3_LFRQA_R_anchor",
+        "primary_sha256": "b755be3af702ab5447a23ec6c000863425634a3a953236019dbc6d62d49d39e1",
+        "archived": 0.26666302071105774,
+        "reproduced": 0.26666302071105774,
+        "absolute_delta": 0.0
+      }
+    ],
+    "desklib": [
+      {
+        "anchor": "B3_ASQA_D_anchor",
+        "primary_sha256": "d11ee97e652cef2addd3cd25bf8335321a56cf33462d135214e5229041a46d5b",
+        "archived": 8.080182075500488,
+        "reproduced": 8.080182075500488,
+        "absolute_delta": 0.0
+      },
+      {
+        "anchor": "B3_LFRQA_R_anchor",
+        "primary_sha256": "b755be3af702ab5447a23ec6c000863425634a3a953236019dbc6d62d49d39e1",
+        "archived": 9.90241527557373,
+        "reproduced": 9.90241527557373,
+        "absolute_delta": 0.0
+      }
+    ],
+    "roberta": [
+      {
+        "anchor": "B3_ASQA_D_anchor",
+        "primary_sha256": "d11ee97e652cef2addd3cd25bf8335321a56cf33462d135214e5229041a46d5b",
+        "archived": -4.056208610534668,
+        "reproduced": -4.056208610534668,
+        "absolute_delta": 0.0
+      },
+      {
+        "anchor": "B3_LFRQA_R_anchor",
+        "primary_sha256": "b755be3af702ab5447a23ec6c000863425634a3a953236019dbc6d62d49d39e1",
+        "archived": -8.68091106414795,
+        "reproduced": -8.68091106414795,
+        "absolute_delta": 0.0
+      }
+    ],
+    "superannotate": [
+      {
+        "anchor": "B3_ASQA_D_anchor",
+        "primary_sha256": "d11ee97e652cef2addd3cd25bf8335321a56cf33462d135214e5229041a46d5b",
+        "archived": 0.7181578874588013,
+        "reproduced": 0.7181578874588013,
+        "absolute_delta": 0.0
+      },
+      {
+        "anchor": "B3_LFRQA_R_anchor",
+        "primary_sha256": "b755be3af702ab5447a23ec6c000863425634a3a953236019dbc6d62d49d39e1",
+        "archived": 0.7275533676147461,
+        "reproduced": 0.7275533676147461,
+        "absolute_delta": 0.0
+      }
+    ],
+    "radar": [
+      {
+        "anchor": "B3_ASQA_D_anchor",
+        "primary_sha256": "d11ee97e652cef2addd3cd25bf8335321a56cf33462d135214e5229041a46d5b",
+        "archived": 0.9789865612983704,
+        "reproduced": 0.9789865612983704,
+        "absolute_delta": 0.0
+      },
+      {
+        "anchor": "B3_LFRQA_R_anchor",
+        "primary_sha256": "b755be3af702ab5447a23ec6c000863425634a3a953236019dbc6d62d49d39e1",
+        "archived": 0.8133353590965271,
+        "reproduced": 0.8133353590965271,
+        "absolute_delta": 0.0
+      }
+    ],
+    "mage": [
+      {
+        "anchor": "B3_ASQA_D_anchor",
+        "primary_sha256": "d11ee97e652cef2addd3cd25bf8335321a56cf33462d135214e5229041a46d5b",
+        "archived": 0.9999610185623169,
+        "reproduced": 0.9999610185623169,
+        "absolute_delta": 0.0
+      },
+      {
+        "anchor": "B3_LFRQA_R_anchor",
+        "primary_sha256": "b755be3af702ab5447a23ec6c000863425634a3a953236019dbc6d62d49d39e1",
+        "archived": 0.9999810457229614,
+        "reproduced": 0.9999810457229614,
+        "absolute_delta": 0.0
+      }
+    ]
+  },
+  "mage_weights_sha256": "faa61e5c1947367058280e5317b32fbf7b6335e7f4c12c34b4f34c83ad56b359"
+}

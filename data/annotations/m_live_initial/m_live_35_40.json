@@ -1,0 +1,172 @@
+[
+  {
+    "number": "35",
+    "answers": {
+      "A": {
+        "correct": [
+          "f2",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [
+          "把给正在配置的应用临时放行说成解决已有遮罩冲突的替代操作。正在覆盖屏幕的是另一个应用。"
+        ],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f2",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "“grant the permission you need”没有区分继续普通权限授权与打开另一个应用的覆盖权限。"
+        ]
+      }
+    }
+  },
+  {
+    "number": "36",
+    "answers": {
+      "A": {
+        "correct": [
+          "f2",
+          "f9"
+        ],
+        "partial": [],
+        "errors": [
+          "把普通 Vim 模式下的 Space 和 b 说成翻页键。默认这两个键分别前移一字符和后退一词。"
+        ],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [
+          "f2"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "关于 macOS 上 Shift 加方向键能滚动的说法没有指定终端或按键映射。"
+        ]
+      },
+      "C": {
+        "correct": [
+          "f2",
+          "f3",
+          "f9"
+        ],
+        "partial": [],
+        "errors": [
+          "把普通 Vim 模式下的 Space 和 b 说成翻页键。默认这两个键分别前移一字符和后退一词。"
+        ],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [
+          "f2"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "macOS 上 Shift 加 PageUp/PageDown 或 Fn 加方向键的效果取决于终端和按键映射。"
+        ]
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f2",
+          "f9"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "F": {
+        "correct": [
+          "f2",
+          "f3",
+          "f9"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      }
+    }
+  },
+  {
+    "number": "39",
+    "answers": {
+      "A": {
+        "correct": [],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "“Reuse previous session’s windows”开关及其精确菜单路径未在归档中核实。保证原样恢复也缺少版本和设置前提。"
+        ]
+      },
+      "C": {
+        "correct": [
+          "f5"
+        ],
+        "partial": [
+          "f1",
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "给出的启动选项名称未经归档核实。工作目录能否恢复还取决于配置和会话模式。"
+        ]
+      },
+      "E": {
+        "correct": [
+          "f5"
+        ],
+        "partial": [
+          "f1",
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "给出的启动选项名称未经归档核实，且自动恢复默认状态随版本和系统设置变化。"
+        ]
+      },
+      "F": {
+        "correct": [],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "“Reuse previous session’s windows”开关及 Closing 下的路径未在归档中核实。保证原样恢复也缺少版本和设置前提。"
+        ]
+      }
+    }
+  },
+  {
+    "number": "40",
+    "answers": {
+      "A": {
+        "correct": [
+          "f2",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [
+          "只给 sed 的打印范围就声称会在 Y 行退出。缺少独立退出指令时会继续读。"
+        ],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [
+          "f2",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [
+          "只给 sed 的打印范围就声称会在 Y 行退出。缺少独立退出指令时会继续读。"
+        ],
+        "uncertain": []
+      }
+    }
+  }
+]

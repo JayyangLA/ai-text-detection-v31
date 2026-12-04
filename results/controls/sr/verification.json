@@ -1,0 +1,94 @@
+{
+  "domain": "LFRQA",
+  "questions": 40,
+  "models": [
+    "qwen3.6-plus-2026-04-02",
+    "deepseek-v4-flash-0731"
+  ],
+  "seeds": [
+    1729,
+    2718
+  ],
+  "pairs": 160,
+  "by_cohort": {
+    "original": 80,
+    "added": 80
+  },
+  "top_3_bindings": 160,
+  "passage_slot_bindings": 480,
+  "exact_archived_r_requests": 160,
+  "exact_plan_only_writer_pairs": 160,
+  "matching_planner_question_reference_and_sampling": 160,
+  "verified_r_score_rows": 960,
+  "exact_primary_view_hashes": 160,
+  "fallback_to_exact_r_by_fixture": {
+    "invalid_json": 160,
+    "unknown_source_id": 160,
+    "incomplete_response": 160
+  },
+  "sr_writer_blocked_on_synthetic_planner_failure": 160,
+  "api_submissions": 0,
+  "provider_generated_sr_requests": 0,
+  "budgets": {
+    "reuse_archived_R": {
+      "planner": 160,
+      "sr_writer": 160,
+      "r_writer": 0,
+      "total": 320
+    },
+    "fresh_both_arms": {
+      "planner": 160,
+      "sr_writer": 160,
+      "r_writer": 160,
+      "total": 480
+    }
+  },
+  "budgets_exclude": "Provider retries; the nominal counts assume one completed Planner and planned writer per block",
+  "detectors": [
+    "fast_gpt2",
+    "desklib",
+    "roberta",
+    "superannotate",
+    "radar",
+    "mage"
+  ],
+  "primary_view": "primary",
+  "primary_max_gpt2_tokens": 128,
+  "minimum_gpt2_tokens": 16,
+  "writer_options": {
+    "temperature": 0.7,
+    "enable_thinking": false,
+    "max_tokens": 256,
+    "stream": false
+  },
+  "planner_max_tokens": 384,
+  "b3_file_sha256": {
+    "analysis/d_cross_domain/design.json": "6bb21b40206eab75e5b971ea1bd64df90f6ac8a07d05da3c6db04777364b8b85",
+    "config.json": "ae7bd297e5d6373aae80e1d91858e446366a1dfb8be7a51427b4e4a67dc44007",
+    "formal/module_transfer/data/lfrqa_retrieval.json": "89a4b33b8371c462904df0755c7add8c0e68eac74173d5ae24541ee806997a3b",
+    "formal/module_transfer/results/scores/desklib.json": "95d0adf0096b1e11acbb3434fa4b4a6aa70f1c91769788fffe9c43e77a9c770b",
+    "formal/module_transfer/results/scores/fast_gpt2.json": "e3ca5f2b49663d54c5b0251a1a1ee282f9a067251962e6a79c3153823d7bcd0f",
+    "formal/module_transfer/results/scores/mage.json": "3c87615c739ba1343847d392a0956755cdedfadc8cd80201bb3d6ed7ba735154",
+    "formal/module_transfer/results/scores/radar.json": "abc01b2262e6eb828e608ff30e4c3582f6e3e7d91062e233b62dcb4feede9ce0",
+    "formal/module_transfer/results/scores/roberta.json": "9d91ba290c1b8abec239a6ed3f529fb2ef1919701b5a306f580f9cf427cd7cd4",
+    "formal/module_transfer/results/scores/superannotate.json": "b8f0ffb0dfd5e643abfd6eacfc1d4bab1f2829b2e50a98e678c297308dbe4bdf",
+    "formal/module_transfer_40/data/design.json": "60fb61c851d35769d3604210dd994b2ebc962d451c4bbe8fef46cd9ad2c92a9e",
+    "formal/module_transfer_40/data/lfrqa_retrieval.json": "6bcc3b299b26ca658a0f7ba1606fcb46731ee38e7885ded387f9e7df27b62b85",
+    "formal/module_transfer_40/results/comparison.json": "0bba37d05e9d5bece7b7679c7f0275dda97b9778b3a0c12e002dfc758d1a96f1",
+    "formal/module_transfer_40/results/scores/desklib.json": "e11dd2c3d8c844b4e1eca7275411811f7cb04f75524c386ebae2d0c138b056f6",
+    "formal/module_transfer_40/results/scores/fast_gpt2.json": "ac06c6173bdfe6b28d03fea5b6819c8dd4df23922f5b9f500e4c1147eb4e9008",
+    "formal/module_transfer_40/results/scores/mage.json": "dd1fc99be351ed9ea55a7857705db0eb071bfaf9638813a0d67ef29f937fd1c8",
+    "formal/module_transfer_40/results/scores/radar.json": "02cb23bca744a2a3e18a39e8191f71919c17938f535ff465db067b22627cfcc3",
+    "formal/module_transfer_40/results/scores/roberta.json": "c34c59b4f0b1e8a381953afae60f612ac5833afc4246bffbb59cb5e86d18e846",
+    "formal/module_transfer_40/results/scores/superannotate.json": "7d279b0195846135fc19a64f8d7b433b8279e843d311a8c5844252a8f8a5b36e",
+    "source/native_backends.py": "5c3a7ad5a1386db3c8a129ecb6abb38e854350e475489acd02846711ccc1e5fc",
+    "source/protocol.json": "8506efafde62033d8cba808e980755a3f72b1e921e7a7a24c3e8cf1c21d38be1",
+    "source/review_tools.py": "141c357a2b119050d740cf15bc5d7818e99cc419c821bec402a4d359c3aae398",
+    "source/workflow.py": "6fa189f892723c9da2c751684d20de041846cce636c0dd852e9250bb6af60a5e"
+  },
+  "b31_file_sha256": {
+    "results/audit/question_audit.json": "1fa91680b727ae386a3c2e70815061e9266a0259c4f5923a1afbb72bb708b04a",
+    "source/plan_gate.py": "bfc9174b590e3094546b125faf173996c6b575a562216855a76819ca3afd2ba8"
+  },
+  "request_bundle_sha256": "5062482dc4d37f541efa99711efc1b8bcc4c8ddad52ccc0181c160e0b4d15907"
+}

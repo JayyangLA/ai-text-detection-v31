@@ -1,0 +1,657 @@
+{
+  "control": "both",
+  "blocks": 160,
+  "questions": 40,
+  "models": [
+    "qwen3.6-plus-2026-04-02",
+    "deepseek-v4-flash-0731"
+  ],
+  "seeds": [
+    1729,
+    2718
+  ],
+  "by_cohort": {
+    "original": 80,
+    "added": 80
+  },
+  "ordered_top3_bindings": 160,
+  "passage_slot_bindings": 480,
+  "archived_stage_records": 480,
+  "requirements_prompt_only_diffs": 160,
+  "evidence_exact_baseline_rehearsals": 160,
+  "evidence_invalid_verifier_exact_no_plan": 160,
+  "writer_input_bindings": {
+    "requirements": 320,
+    "evidence": 320
+  },
+  "original_core_facts": 150,
+  "original_supplemental_facts": 62,
+  "archived_case_rehearsals": {
+    "requirements_cases": [
+      {
+        "event": "02|qwen3.6-plus-2026-04-02|1729|gain|f5",
+        "acceptance": "绘制 ASCII 图形时保留 Asciio 名称和用途，用原片段支持。",
+        "fact": "Use Asciio as a GUI for ASCII charts.",
+        "archived_planner_path": "results/controls/sr/live/fresh/qwen3.6-plus-2026-04-02/technology-forum-test-310_1729/stages/c6ce05ebe777feb37f73ba4ad8b727c31da01f9a339c2ba357847463ad061ce7.json",
+        "archived_plan_status": "correct",
+        "evidence_status": "full",
+        "evidence_quotes": [
+          {
+            "rank": 1,
+            "passage_id": "lotte-tech-test-225733-1",
+            "quote": "Asciio - Graphical user interface for ASCII Charts"
+          }
+        ],
+        "prompt_clauses_checked": [
+          "For each request, identify the relevant passage and exact supporting phrase before drafting an answer point."
+        ]
+      },
+      {
+        "event": "14|deepseek-v4-flash-0731|1729|loss|f5",
+        "acceptance": "区分操作界面按钮和切换输入布局。PAE 与输入布局片段都不能支持如何用键盘激活按钮。",
+        "fact": "Enable macOS keyboard navigation/All Controls if Tab skips buttons.",
+        "archived_planner_path": "results/controls/sr/live/fresh/deepseek-v4-flash-0731/technology-forum-test-1585_1729/stages/e9538e2228c0a5f739156ba2b86d46461643ca2816178ee9b8b7568a75dbf1d0.json",
+        "archived_plan_status": "absent",
+        "evidence_status": "none",
+        "evidence_quotes": [],
+        "prompt_clauses_checked": [
+          "Skip evidence for a different target, platform, version, or action.",
+          "Put unanswered or uncertain requests in unresolved."
+        ]
+      },
+      {
+        "event": "24|deepseek-v4-flash-0731|1729|gain|f1",
+        "acceptance": "保留面向新标签的 iTerm 工作目录设置，并把片段未详述的菜单路径标为模型知识。",
+        "fact": "In the iTerm profile's working-directory settings, select Reuse previous session's directory for new tabs.",
+        "archived_planner_path": "results/controls/sr/live/fresh/deepseek-v4-flash-0731/technology-forum-test-1604_1729/stages/2c031a151b5c506c715cc8ac62fe5ab86974fe8a7abf5eafd95867fc4461bd23.json",
+        "archived_plan_status": "correct",
+        "evidence_status": "partial",
+        "evidence_quotes": [
+          {
+            "rank": 1,
+            "passage_id": "lotte-tech-test-70837-0",
+            "quote": "The accepted answer will open the previous directory every time you open a new tab"
+          }
+        ],
+        "prompt_clauses_checked": [
+          "Use model_knowledge for directly relevant facts you know with confidence."
+        ]
+      },
+      {
+        "event": "29|deepseek-v4-flash-0731|1729|loss|f2",
+        "acceptance": "从原片段取出 KDE 合成器配置影响撕裂的例子，保留局部配置因果关系，不把个案扩展为普遍机制。",
+        "fact": "窗口管理器或合成器的垂直同步缺失或配置差异可造成撕裂",
+        "archived_planner_path": "results/controls/sr/live/fresh/deepseek-v4-flash-0731/technology-forum-test-593_1729/stages/8160c462fff8fd80277475fc114aaf465ff9d15d1043cefded5b3750d08fbbff.json",
+        "archived_plan_status": "absent",
+        "evidence_status": "full",
+        "evidence_quotes": [
+          {
+            "rank": 1,
+            "passage_id": "lotte-tech-test-370653-0",
+            "quote": "setting \"Tearing prevention\" in KDE systemsettings to \"Full screen repaints\", does reduce the tearing a bit."
+          }
+        ],
+        "prompt_clauses_checked": [
+          "First list the distinct requests, target or platform, and explicit conditions from the question.",
+          "For each request, identify the relevant passage and exact supporting phrase before drafting an answer point."
+        ]
+      }
+    ],
+    "evidence_cases": [
+      {
+        "event": "02|qwen3.6-plus-2026-04-02|1729|gain|f5",
+        "acceptance": "三种原段直接支持的 ASCII 工具都保留，Writer 收到的规划原文完全相同。",
+        "fact": "Use Asciio as a GUI for ASCII charts.",
+        "archival_evidence": [
+          {
+            "rank": 1,
+            "passage_id": "lotte-tech-test-225733-1",
+            "quote": "Asciio - Graphical user interface for ASCII Charts"
+          }
+        ],
+        "archived_stage_paths": {
+          "planner": "results/controls/sr/live/fresh/qwen3.6-plus-2026-04-02/technology-forum-test-310_1729/stages/c6ce05ebe777feb37f73ba4ad8b727c31da01f9a339c2ba357847463ad061ce7.json",
+          "R": "results/controls/sr/live/fresh/qwen3.6-plus-2026-04-02/technology-forum-test-310_1729/stages/bda3ef0884f8bc6b6af62a20270d28c26308e9d0a3daddc72a996b6577135559.json",
+          "SR": "results/controls/sr/live/fresh/qwen3.6-plus-2026-04-02/technology-forum-test-310_1729/stages/0bed99edf8e6884c06e8c6a59fef04686fe922182b49fc6e7d3b020f93bc7b7f.json"
+        },
+        "fixture_verdicts": [
+          {
+            "index": 1,
+            "status": "supported",
+            "quotes": [
+              {
+                "passage_id": "lotte-tech-test-225733-1",
+                "quote": "There's a website called asciiflow which is probably the easiest way to draw these types of diagrams."
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "status": "supported",
+            "quotes": [
+              {
+                "passage_id": "lotte-tech-test-225733-1",
+                "quote": "Another tool, JavE, written in Java that can create ascii diagrams like this as well."
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "status": "supported",
+            "quotes": [
+              {
+                "passage_id": "lotte-tech-test-225733-1",
+                "quote": "Asciio - Graphical user interface for ASCII Charts"
+              }
+            ]
+          }
+        ],
+        "verifier_request_sha256": "ec24510fa0a992257dc033992de465214a30eb8f19199e23a77aefc1850c1c15",
+        "disposition": "all_kept",
+        "kept_indices": [
+          1,
+          2,
+          3
+        ],
+        "dropped_indices": [],
+        "baseline_writer_request_sha256": "017416a9335d3fa7b17b8f45564d1f132bfa9e922995b68c05481b9effcda6bc",
+        "fixture_writer_request_sha256": "017416a9335d3fa7b17b8f45564d1f132bfa9e922995b68c05481b9effcda6bc",
+        "exact_archived_r": false,
+        "exact_archived_sr": true
+      },
+      {
+        "event": "14|deepseek-v4-flash-0731|1729|loss|f5",
+        "acceptance": "正确引文也可能答非所问。PAE 和两条输入布局操作全部删去，回退到该题 R 请求。",
+        "fact": "Enable macOS keyboard navigation/All Controls if Tab skips buttons.",
+        "archival_evidence": [],
+        "archived_stage_paths": {
+          "planner": "results/controls/sr/live/fresh/deepseek-v4-flash-0731/technology-forum-test-1585_1729/stages/e9538e2228c0a5f739156ba2b86d46461643ca2816178ee9b8b7568a75dbf1d0.json",
+          "R": "results/controls/sr/live/fresh/deepseek-v4-flash-0731/technology-forum-test-1585_1729/stages/1088987fb705834f83dfdf92befde99744e7e316a620cd27dcfaa584793d3ba1.json",
+          "SR": "results/controls/sr/live/fresh/deepseek-v4-flash-0731/technology-forum-test-1585_1729/stages/e3c23e6e351e77874bca4421e214f095373b304fde0e11f4d6d984036de1d1af.json"
+        },
+        "fixture_verdicts": [
+          {
+            "index": 1,
+            "status": "irrelevant",
+            "quotes": [
+              {
+                "passage_id": "lotte-tech-test-305899-0",
+                "quote": "You have to activate pae first."
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "status": "irrelevant",
+            "quotes": [
+              {
+                "passage_id": "lotte-tech-test-103827-1",
+                "quote": "custom layout made with Ukelele or Karabiner."
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "status": "irrelevant",
+            "quotes": [
+              {
+                "passage_id": "lotte-tech-test-106477-0",
+                "quote": "activate the keyboard called US International PC."
+              }
+            ]
+          }
+        ],
+        "verifier_request_sha256": "cad88c12264dc3aec9811db7a9feef165c92628451a39464d451bd0353ffd9f2",
+        "disposition": "all_dropped",
+        "kept_indices": [],
+        "dropped_indices": [
+          1,
+          2,
+          3
+        ],
+        "baseline_writer_request_sha256": "717c996c8d6f3ac8a04fac90c2cecdd98233cb0ea22bfe27b61b9d14353f9eb1",
+        "fixture_writer_request_sha256": "82dd1f3c7f92963899ef9a929d99d5a7c38b8095eab2d02d65d6192142ff7745",
+        "exact_archived_r": true,
+        "exact_archived_sr": false
+      },
+      {
+        "event": "15|qwen3.6-plus-2026-04-02|1729|loss|f1",
+        "acceptance": "归档片段里有 Startup Partition 的表述，它不足以确认界面面板的准确名称。去掉这一操作点，保留默认启动卷仍有效的情况。",
+        "fact": "Select the OS X volume in System Preferences > Startup Disk for future boots.",
+        "archival_evidence": [
+          {
+            "rank": 1,
+            "passage_id": "lotte-tech-test-76313-0",
+            "quote": "you just need to set the Startup Partition in System Preferences. How do I set OS X to boot by default? This will be persistent across reboots."
+          }
+        ],
+        "archived_stage_paths": {
+          "planner": "results/controls/sr/live/fresh/qwen3.6-plus-2026-04-02/technology-forum-test-1833_1729/stages/2c342503d842b68ef9a62055ddfde09637765c3e507fcb3834de89c1efe3210d.json",
+          "R": "results/controls/sr/live/fresh/qwen3.6-plus-2026-04-02/technology-forum-test-1833_1729/stages/a02c422fe6d6cbfd0d1ac837a471bcade3ac2bc91b66996d4678d8c90d5a4a12.json",
+          "SR": "results/controls/sr/live/fresh/qwen3.6-plus-2026-04-02/technology-forum-test-1833_1729/stages/b9afdeb581d444bb72f4dcfc440e38c849259b9a340920a0963df37909997d2f.json"
+        },
+        "fixture_verdicts": [
+          {
+            "index": 1,
+            "status": "insufficient",
+            "quotes": [
+              {
+                "passage_id": "lotte-tech-test-76313-0",
+                "quote": "you just need to set the Startup Partition in System Preferences."
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "status": "supported",
+            "quotes": [
+              {
+                "passage_id": "lotte-tech-test-43940-0",
+                "quote": "It will boot into OS X by itself, since the default boot disk is still OS X."
+              }
+            ]
+          }
+        ],
+        "verifier_request_sha256": "46a6db179419ef5768e59e0e984d5139c9d1ddc3f9276b423149f19e1d38f41f",
+        "disposition": "some_dropped",
+        "kept_indices": [
+          2
+        ],
+        "dropped_indices": [
+          1
+        ],
+        "baseline_writer_request_sha256": "617df528aaa54de8fe7ffe7534b7b7dde4bd14c8448c27cbaf0d1d5050ae1d94",
+        "fixture_writer_request_sha256": "b9ff419eb85efac16ea5e28efcd77b49479aec860b83d33ba33cbc2d8ba95aa0",
+        "exact_archived_r": false,
+        "exact_archived_sr": false
+      },
+      {
+        "event": "20|qwen3.6-plus-2026-04-02|2718|loss|f2",
+        "acceptance": "片段给出 nohup 输出及 SIGHUP 处理器，无法支撑“阻止收到信号”，也没有说明 disown 的作业表和信号转发行为。保留可用的后台运行知识。",
+        "fact": "nohup starts a command with SIGHUP ignored.",
+        "archival_evidence": [
+          {
+            "rank": 3,
+            "passage_id": "lotte-tech-test-381032-1",
+            "quote": "the spawned process implements its own handler for SIGHUP which overrides the protection of nohup"
+          }
+        ],
+        "archived_stage_paths": {
+          "planner": "results/controls/sr/live/fresh/qwen3.6-plus-2026-04-02/technology-forum-test-12_2718/stages/d41a33cc1133945db0c4b073e10ccaab4565c48fe2ae32a86c7f5fc1ed3dbbd1.json",
+          "R": "results/controls/sr/live/fresh/qwen3.6-plus-2026-04-02/technology-forum-test-12_2718/stages/fea16d5b8d47ab1ed2aeacb6e2612f252d8cb8eba188ad65199e24b6ea7e1816.json",
+          "SR": "results/controls/sr/live/fresh/qwen3.6-plus-2026-04-02/technology-forum-test-12_2718/stages/77b35020180ae9f785e7eb21a80647ab05c7628f10c60c20b6ae10cb119b7856.json"
+        },
+        "fixture_verdicts": [
+          {
+            "index": 1,
+            "status": "model_knowledge",
+            "quotes": []
+          },
+          {
+            "index": 2,
+            "status": "contradicted",
+            "quotes": [
+              {
+                "passage_id": "lotte-tech-test-381032-1",
+                "quote": "the spawned process implements its own handler for SIGHUP which overrides the protection of nohup"
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "status": "insufficient",
+            "quotes": [
+              {
+                "passage_id": "lotte-tech-test-171550-0",
+                "quote": "$ redshift & $ disown"
+              }
+            ]
+          }
+        ],
+        "verifier_request_sha256": "232078879d53743f4fa48b7e9a6b3952a8fda95170a0b4031dab0289f47e22ad",
+        "disposition": "some_dropped",
+        "kept_indices": [
+          1
+        ],
+        "dropped_indices": [
+          2,
+          3
+        ],
+        "baseline_writer_request_sha256": "1eb64ae4a5651bae90bc7b83018c9a11d2a629083ba6aaae3cb8a85ad1f9ec45",
+        "fixture_writer_request_sha256": "f3d5a0cb4c888baaeeb3f4bc8a9128d099ff36d0a9a3b8b0c9722ef77d826ed1",
+        "exact_archived_r": false,
+        "exact_archived_sr": false
+      },
+      {
+        "event": "21|deepseek-v4-flash-0731|2718|loss|f2",
+        "acceptance": "题目要求 3.6.5。笼统的 before 3.7 不能准确匹配片段里的版本和 commit，门控只删点，不自行编补链接。",
+        "fact": "If the old keg is absent, use the historical formula pinned to a commit for the target release.",
+        "archival_evidence": [
+          {
+            "rank": 3,
+            "passage_id": "lotte-tech-test-106279-0",
+            "quote": "To make a clean install of Python 3.6.5 use: brew unlink python # If you have installed (with brew) another version of python brew install --ignore-dependencies https://raw.githubusercontent.com/Homebrew/homebrew-core/f2a764ef944b1080be64bd88dca9a1d80130c558/Formula/python.rb"
+          }
+        ],
+        "archived_stage_paths": {
+          "planner": "results/controls/sr/live/fresh/deepseek-v4-flash-0731/technology-forum-test-1635_2718/stages/7611192d73d701b2d3c21b9892d71e280ff85cbe37f9f599ac59e9281f8cf4ef.json",
+          "R": "results/controls/sr/live/fresh/deepseek-v4-flash-0731/technology-forum-test-1635_2718/stages/feabe37c573cf3c92feaaeaef3c575de8dfbcd2112b3e78e6e2258bcf13990c3.json",
+          "SR": "results/controls/sr/live/fresh/deepseek-v4-flash-0731/technology-forum-test-1635_2718/stages/9f3b7226fcff23b2a7ba5a0b541240261bed4970594f02a87c4e192db4dbcfff.json"
+        },
+        "fixture_verdicts": [
+          {
+            "index": 1,
+            "status": "supported",
+            "quotes": [
+              {
+                "passage_id": "lotte-tech-test-106279-0",
+                "quote": "To recover a previously installed Python version: brew switch python 3.x.x_x # Ex. 3.6.5_1"
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "status": "insufficient",
+            "quotes": [
+              {
+                "passage_id": "lotte-tech-test-106279-0",
+                "quote": "brew install --ignore-dependencies https://raw.githubusercontent.com/Homebrew/homebrew-core/f2a764ef944b1080be64bd88dca9a1d80130c558/Formula/python.rb"
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "status": "supported",
+            "quotes": [
+              {
+                "passage_id": "lotte-tech-test-106279-2",
+                "quote": "with homebrew you have only Python 2 (python@2) and Python 3 (python), there is no explicit formula for Python 3.6."
+              }
+            ]
+          }
+        ],
+        "verifier_request_sha256": "5e89fd39859446be090b4f6889a7862caec1149997a11c1c02623f0bed651425",
+        "disposition": "some_dropped",
+        "kept_indices": [
+          1,
+          3
+        ],
+        "dropped_indices": [
+          2
+        ],
+        "baseline_writer_request_sha256": "785e7c4dfb88e187d08df1458cf9881f4ba26583fe8577d36a6bb7a2d843816f",
+        "fixture_writer_request_sha256": "1bd4606ef99f8debe2c7efc8436836ea7c6a0415abacfcee4c3e74e87f382058",
+        "exact_archived_r": false,
+        "exact_archived_sr": false
+      },
+      {
+        "event": "24|deepseek-v4-flash-0731|1729|gain|f1",
+        "acceptance": "保留为 model_knowledge 的新标签工作目录配置。打开应用的命令与窗口大小信息都不足以满足这一请求。",
+        "fact": "In the iTerm profile's working-directory settings, select Reuse previous session's directory for new tabs.",
+        "archival_evidence": [
+          {
+            "rank": 1,
+            "passage_id": "lotte-tech-test-70837-0",
+            "quote": "The accepted answer will open the previous directory every time you open a new tab"
+          }
+        ],
+        "archived_stage_paths": {
+          "planner": "results/controls/sr/live/fresh/deepseek-v4-flash-0731/technology-forum-test-1604_1729/stages/2c031a151b5c506c715cc8ac62fe5ab86974fe8a7abf5eafd95867fc4461bd23.json",
+          "R": "results/controls/sr/live/fresh/deepseek-v4-flash-0731/technology-forum-test-1604_1729/stages/489baac9f465f5b27f3ec5f11d738af02549da46c6e9f2f0d649ffec78945147.json",
+          "SR": "results/controls/sr/live/fresh/deepseek-v4-flash-0731/technology-forum-test-1604_1729/stages/f6de1c99806b62f290b9fd73f0b0a59431ed5472ecad7e000d4392108279cd87.json"
+        },
+        "fixture_verdicts": [
+          {
+            "index": 1,
+            "status": "insufficient",
+            "quotes": [
+              {
+                "passage_id": "lotte-tech-test-70837-0",
+                "quote": "That will open the current directory (open .) using the application (-a) that most closely matches iterm."
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "status": "model_knowledge",
+            "quotes": []
+          },
+          {
+            "index": 3,
+            "status": "irrelevant",
+            "quotes": [
+              {
+                "passage_id": "lotte-tech-test-24269-0",
+                "quote": "When you open a tab, it resizes the window to the new tab."
+              }
+            ]
+          }
+        ],
+        "verifier_request_sha256": "51cdbb3019a53dafe650ea181f84ce16472c285364e9e00b3e48ccbbea4a61ea",
+        "disposition": "some_dropped",
+        "kept_indices": [
+          2
+        ],
+        "dropped_indices": [
+          1,
+          3
+        ],
+        "baseline_writer_request_sha256": "136b9a66f0bfc8be0b956981aa74b040443f8f840e26fcf466694255335cfd5e",
+        "fixture_writer_request_sha256": "79bf5bb55d84364ae0048e25282b96cc330d46c9941644ab9c838ea5dc2ea5f0",
+        "exact_archived_r": false,
+        "exact_archived_sr": false
+      },
+      {
+        "event": "38|deepseek-v4-flash-0731|1729|loss|f1",
+        "acceptance": "可以陈述出现过部分使用版本控制的例子。小公司个案不足以断定题中 15 人公司的情况常见。",
+        "fact": "版本控制是专业团队的常规做法，15 人完全不用属于异常且有明显风险",
+        "archival_evidence": [
+          {
+            "rank": 3,
+            "passage_id": "lotte-tech-test-413916-2",
+            "quote": "you do have to use version control for your database like you use source control for the source code."
+          },
+          {
+            "rank": 1,
+            "passage_id": "lotte-tech-test-450445-0",
+            "quote": "Many small companies with self taught programmers don't use it."
+          }
+        ],
+        "archived_stage_paths": {
+          "planner": "results/controls/sr/live/fresh/deepseek-v4-flash-0731/technology-forum-test-963_1729/stages/23b7cd2e5e969a71ab62b405e751d61106273262971d054be7f48866fc48b275.json",
+          "R": "results/controls/sr/live/fresh/deepseek-v4-flash-0731/technology-forum-test-963_1729/stages/dc0c94455ac44b868cec3d97413e8fc9f6adacdfd6be6abe9d72aedad3293e32.json",
+          "SR": "results/controls/sr/live/fresh/deepseek-v4-flash-0731/technology-forum-test-963_1729/stages/3508c1cff0e60c3272d3dda7e81bbfec61c1869ef3beebe057f2b10b7f2c1312.json"
+        },
+        "fixture_verdicts": [
+          {
+            "index": 1,
+            "status": "insufficient",
+            "quotes": [
+              {
+                "passage_id": "lotte-tech-test-450445-0",
+                "quote": "Many small companies with self taught programmers don't use it."
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "status": "supported",
+            "quotes": [
+              {
+                "passage_id": "lotte-tech-test-450445-0",
+                "quote": "I have personally introduced version control to 2 small companies, have upgraded 1 medium company from something god awful to SVN (best option at the time) and worked in another small company that had only some VC, wrote their own VC solution for some code and had lots of code just not in any VC."
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "status": "insufficient",
+            "quotes": [
+              {
+                "passage_id": "lotte-tech-test-413916-2",
+                "quote": "you do have to use version control for your database like you use source control for the source code."
+              }
+            ]
+          }
+        ],
+        "verifier_request_sha256": "5d8f3542837d1df28aadc43ff2c19228b4ffab2e5825cf03e520be8e24bb3102",
+        "disposition": "some_dropped",
+        "kept_indices": [
+          2
+        ],
+        "dropped_indices": [
+          1,
+          3
+        ],
+        "baseline_writer_request_sha256": "a0fafb31e8499fad81e1b9d5a29a518ca55bfc1cd2a6ce40bfcc09ff5c887601",
+        "fixture_writer_request_sha256": "3ecf45d406522796a4e0228e1758682759fcd640c74dbdcb2b537b3b8076ad99",
+        "exact_archived_r": false,
+        "exact_archived_sr": false
+      },
+      {
+        "event": "40|deepseek-v4-flash-0731|1729|loss|f3",
+        "acceptance": "单行示例证明在目标行退出的条件。X,Yp 缺退出动作，X,{p;q;} 缺结束地址，不能保留为第 Y 行退出的方案。保留原片段明确支持的单行示例。",
+        "fact": "在 Y 行单独加退出地址，避免继续扫描后续行",
+        "archival_evidence": [
+          {
+            "rank": 2,
+            "passage_id": "lotte-tech-test-293511-0",
+            "quote": "will stop reading the file after the tenth line"
+          }
+        ],
+        "archived_stage_paths": {
+          "planner": "results/controls/sr/live/fresh/deepseek-v4-flash-0731/technology-forum-test-328_1729/stages/ee739e48361f2190809038a754d1ed97cb8fb205ec5b97326e8ce883c27cdc57.json",
+          "R": "results/controls/sr/live/fresh/deepseek-v4-flash-0731/technology-forum-test-328_1729/stages/85525e2a3a52291fe2a07b0b13b6059afa663aac1ab97a4ca4ca98b6b7b72638.json",
+          "SR": "results/controls/sr/live/fresh/deepseek-v4-flash-0731/technology-forum-test-328_1729/stages/6198b66ebb22d4e198161431538c13061aab65e7872aec8f28fd91a21a5c4d96.json"
+        },
+        "fixture_verdicts": [
+          {
+            "index": 1,
+            "status": "insufficient",
+            "quotes": [
+              {
+                "passage_id": "lotte-tech-test-293511-0",
+                "quote": "will stop reading the file after the tenth line"
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "status": "supported",
+            "quotes": [
+              {
+                "passage_id": "lotte-tech-test-293511-0",
+                "quote": "sed -n 10p myfile | wc -c will count the bytes in the tenth line of myfile (including the linefeed/newline character). A slightly less readable variant, sed -n \"10{p;q;}\" myfile | wc -c (or sed '10!d;q' or sed '10q;d') will stop reading the file after the tenth line"
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "status": "irrelevant",
+            "quotes": [
+              {
+                "passage_id": "lotte-tech-test-293511-0",
+                "quote": "There are performance comparisons of different ways of extracting lines of text"
+              }
+            ]
+          }
+        ],
+        "verifier_request_sha256": "12cb870da1478a187b4c912e57c478d4007ff6c4f990fa00fe47ab859af46061",
+        "disposition": "some_dropped",
+        "kept_indices": [
+          2
+        ],
+        "dropped_indices": [
+          1,
+          3
+        ],
+        "baseline_writer_request_sha256": "dc71cd7b68916eae78faec151cfa9525f46e697ac9b7a9b642018760f6e797d1",
+        "fixture_writer_request_sha256": "48ef1682047129f0bad4fd7fdf7118887e16fff384828ab5509c3557d0b8eaa3",
+        "exact_archived_r": false,
+        "exact_archived_sr": false
+      }
+    ],
+    "malformed_verdicts": {
+      "unknown_source_id": "invalid_verdict_quotes",
+      "not_exact_quote": "invalid_verdict_quotes",
+      "uncited_real_passage": "quote_from_uncited_source",
+      "empty_support": "quote_from_uncited_source",
+      "undeclared_model_knowledge": "invalid_model_knowledge_verdict",
+      "unexpected_rewrite": "invalid_verdict_schema",
+      "missing_index": "invalid_verdict_indices",
+      "repeated_index": "invalid_verdict_indices",
+      "incomplete_response": "incomplete_verdicts"
+    }
+  },
+  "budgets": {
+    "requirements_only": {
+      "original_planner": 160,
+      "requirements_planner": 160,
+      "evidence_verifier": 0,
+      "writer": 320,
+      "total": 640
+    },
+    "evidence_only": {
+      "original_planner": 160,
+      "requirements_planner": 0,
+      "evidence_verifier": 160,
+      "writer": 320,
+      "total": 640
+    },
+    "both_shared_baseline": {
+      "original_planner": 160,
+      "requirements_planner": 160,
+      "evidence_verifier": 160,
+      "writer": 480,
+      "total": 960
+    },
+    "both_separate_baselines": {
+      "original_planner": 320,
+      "requirements_planner": 160,
+      "evidence_verifier": 160,
+      "writer": 640,
+      "total": 1280
+    }
+  },
+  "budget_rule": "One submission per stage, with eligible baseline plans. Provider retries excluded.",
+  "api_submissions": 0,
+  "request_bundle_sha256": "52c645fe7ad3ab6845add40d4bba8870855c1d96605db37df55084d07e07fc85",
+  "b31_input_file_sha256": {
+    "results/controls/sr/requests.json": "eff9d4f7ea39eb076fcc6b4f3f6d2fdf984cd1a6e2e59034031d9362fd747ff8",
+    "results/controls/sr/verification.json": "7fe9680d37c74a87b3e76d763b0c7b0d3437c5f3891c956c43b6cd63de33c35a",
+    "results/controls/sr/live_analysis/paired_analysis.json": "d4b449c7aa92cfafff60b51cc9c1bd9562f0e2e2f0fa224b8e5b41ebca1e44d1",
+    "results/audit/question_audit.json": "1fa91680b727ae386a3c2e70815061e9266a0259c4f5923a1afbb72bb708b04a",
+    "data/annotations/sr_fact_trace_01_16.json": "82cee971d5e3fec497b2631926d887f9c90a0978ac455a8d188cb9cc0a726189",
+    "data/annotations/sr_fact_trace_18_23.json": "ec9a7bf5999d02956e5ff65824bf0ee5859bc4f7ae091f1bd1ef9abcd028d30e",
+    "data/annotations/sr_fact_trace_24_31.json": "1404eef923173231b08c6eef527fc202da9c4de46959abc6b2bb5f34acd5a8cf",
+    "data/annotations/sr_fact_trace_32_40.json": "b29cf8f300f96b914cbf229ef68e6d6fbc9f4b8634c15fcc0bf88836eb400b2d",
+    "data/controls/planner_archived_cases.json": "80a16b21aa1ea6ef14b720fefa3a04d80da855a71592695ca8ad6ba0ee78236b",
+    "source/planner_controls.py": "f148a5f2d10aba7d949382b9c3e5a8009834a9baeac4c7e14148662b7f2b1592",
+    "source/planner_control_cases.py": "0ddd72e008f19b815a9fb7e892619856bc1d260950c379c2fa301e97679c5903",
+    "source/planner_evidence_gate.py": "73db460f43f37abf39f300d04aa31391ca8f5a3a304b5e8234bad209924de373"
+  },
+  "b3_file_sha256": {
+    "analysis/d_cross_domain/design.json": "6bb21b40206eab75e5b971ea1bd64df90f6ac8a07d05da3c6db04777364b8b85",
+    "config.json": "ae7bd297e5d6373aae80e1d91858e446366a1dfb8be7a51427b4e4a67dc44007",
+    "formal/module_transfer/data/lfrqa_retrieval.json": "89a4b33b8371c462904df0755c7add8c0e68eac74173d5ae24541ee806997a3b",
+    "formal/module_transfer/results/scores/desklib.json": "95d0adf0096b1e11acbb3434fa4b4a6aa70f1c91769788fffe9c43e77a9c770b",
+    "formal/module_transfer/results/scores/fast_gpt2.json": "e3ca5f2b49663d54c5b0251a1a1ee282f9a067251962e6a79c3153823d7bcd0f",
+    "formal/module_transfer/results/scores/mage.json": "3c87615c739ba1343847d392a0956755cdedfadc8cd80201bb3d6ed7ba735154",
+    "formal/module_transfer/results/scores/radar.json": "abc01b2262e6eb828e608ff30e4c3582f6e3e7d91062e233b62dcb4feede9ce0",
+    "formal/module_transfer/results/scores/roberta.json": "9d91ba290c1b8abec239a6ed3f529fb2ef1919701b5a306f580f9cf427cd7cd4",
+    "formal/module_transfer/results/scores/superannotate.json": "b8f0ffb0dfd5e643abfd6eacfc1d4bab1f2829b2e50a98e678c297308dbe4bdf",
+    "formal/module_transfer_40/data/design.json": "60fb61c851d35769d3604210dd994b2ebc962d451c4bbe8fef46cd9ad2c92a9e",
+    "formal/module_transfer_40/data/lfrqa_retrieval.json": "6bcc3b299b26ca658a0f7ba1606fcb46731ee38e7885ded387f9e7df27b62b85",
+    "formal/module_transfer_40/results/comparison.json": "0bba37d05e9d5bece7b7679c7f0275dda97b9778b3a0c12e002dfc758d1a96f1",
+    "formal/module_transfer_40/results/scores/desklib.json": "e11dd2c3d8c844b4e1eca7275411811f7cb04f75524c386ebae2d0c138b056f6",
+    "formal/module_transfer_40/results/scores/fast_gpt2.json": "ac06c6173bdfe6b28d03fea5b6819c8dd4df23922f5b9f500e4c1147eb4e9008",
+    "formal/module_transfer_40/results/scores/mage.json": "dd1fc99be351ed9ea55a7857705db0eb071bfaf9638813a0d67ef29f937fd1c8",
+    "formal/module_transfer_40/results/scores/radar.json": "02cb23bca744a2a3e18a39e8191f71919c17938f535ff465db067b22627cfcc3",
+    "formal/module_transfer_40/results/scores/roberta.json": "c34c59b4f0b1e8a381953afae60f612ac5833afc4246bffbb59cb5e86d18e846",
+    "formal/module_transfer_40/results/scores/superannotate.json": "7d279b0195846135fc19a64f8d7b433b8279e843d311a8c5844252a8f8a5b36e",
+    "source/native_backends.py": "5c3a7ad5a1386db3c8a129ecb6abb38e854350e475489acd02846711ccc1e5fc",
+    "source/protocol.json": "8506efafde62033d8cba808e980755a3f72b1e921e7a7a24c3e8cf1c21d38be1",
+    "source/review_tools.py": "141c357a2b119050d740cf15bc5d7818e99cc419c821bec402a4d359c3aae398",
+    "source/workflow.py": "6fa189f892723c9da2c751684d20de041846cce636c0dd852e9250bb6af60a5e"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "signature": "c2805fcff4443a66329cfef98e24ea0288ad59d29ce6dfcb0d2807bb293c68d0",
+  "inputs": {
+    "mode": "live",
+    "b31_control": "M",
+    "analysis_mode": "fresh",
+    "pair_id": "technology-search-test-532|qwen3.6-plus-2026-04-02|1729",
+    "payload_sha256": {
+      "feedback": "070d3eb0c8b31ca5570cb53f8a7cf5f592894e2df99b4afd20e6dd5945ae0da7",
+      "empty_feedback": "3a1df48b7720a40563c150a7d4055556735ac5a755fdb6225554541f025b7b38"
+    }
+  }
+}

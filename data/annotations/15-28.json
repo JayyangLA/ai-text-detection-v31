@@ -1,0 +1,2165 @@
+[
+  {
+    "number": "15",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "Select the OS X volume in System Preferences > Startup Disk for future boots.",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "you just need to set the Startup Partition in System Preferences. How do I set OS X to boot by default? This will be persistent across reboots.",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f2",
+        "claim": "In the Intel Mac startup picker, hold Control while selecting the macOS volume to save it as the default.",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "Holding Option alone lets an Intel Mac choose a startup volume for a single boot.",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "you can boot into OS X by holding down the Option key and selecting your OS X partition",
+            "extent": "partial"
+          }
+        ],
+        "kind": "supplement"
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Applies the Intel Option-key startup method without specifying hardware."
+        ]
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "errors": []
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "errors": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "errors": [
+          "Treats the Startup Disk settings as required for a persistent selection, overlooking the Option-then-Control startup picker alternative."
+        ]
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "errors": []
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "errors": []
+      },
+      "G": {
+        "correct": [
+          "f1"
+        ],
+        "errors": []
+      },
+      "H": {
+        "correct": [
+          "f2"
+        ],
+        "errors": []
+      },
+      "I": {
+        "correct": [
+          "f2"
+        ],
+        "errors": []
+      },
+      "J": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Startup Utility in Recovery mode is hardware- and version-dependent."
+        ]
+      },
+      "K": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "errors": [
+          "Treats the Startup Disk settings as required for a persistent selection, overlooking the Option-then-Control startup picker alternative."
+        ]
+      },
+      "L": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "errors": [
+          "Treats the Startup Disk settings as required for a persistent selection, overlooking the Option-then-Control startup picker alternative."
+        ]
+      }
+    }
+  },
+  {
+    "number": "16",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "A .swp here is the temporary swap file Vim creates while editing a file.",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "vim will create a .swp file named after the current file being edited",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f2",
+        "claim": "An existing swap file lets Vim warn that another edit may already be in progress, including on shared storage.",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "The swap file stores edit state including unsaved buffer changes.",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "This file should contain a snapshot of the file MyPrecious.java just before the vim process was killed.",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f4",
+        "claim": "Use the swap file to recover unsaved edits after the editor or system crashes.",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "This file should contain a snapshot of the file MyPrecious.java just before the vim process was killed.",
+            "extent": "partial"
+          }
+        ]
+      },
+      {
+        "id": "f5",
+        "claim": "By default the swap file can be kept in the same directory as the edited file.",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "Unless you have set up vim to specifically put these .swp files in some other directory, they should reside in the same directory as the edited file",
+            "extent": "full"
+          }
+        ],
+        "kind": "supplement"
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "errors": []
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "errors": []
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "errors": [],
+        "partial": [
+          "f2"
+        ]
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "errors": [],
+        "uncertain": [
+          "A snapshot of every change right up to interruption is not guaranteed by periodic swaps."
+        ]
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4"
+        ],
+        "errors": []
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4"
+        ],
+        "errors": [
+          "Says Vim automatically deletes the swap file once the document is saved, confusing saving with a normal close of the buffer/editor."
+        ]
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Deleting a swap file from an inactive edit may still discard edits the user wants to recover."
+        ]
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4"
+        ],
+        "errors": [
+          "Claims the file prevents multiple edits, although Vim's warning can be overridden."
+        ],
+        "partial": [
+          "f2"
+        ],
+        "uncertain": [
+          "Deleting a swap file from an inactive edit may still discard edits the user wants to recover."
+        ]
+      },
+      "I": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "errors": []
+      },
+      "J": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "errors": []
+      },
+      "K": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "errors": []
+      },
+      "L": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4"
+        ],
+        "errors": []
+      }
+    },
+    "notes": "Reference names macros and undo history as examples; the coverage rubric scores the unsaved buffer/edit state, without assuming the swap file preserves those two features."
+  },
+  {
+    "number": "17",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "OSPF can run over a multipoint Metro Ethernet service providing usable Layer 2 connectivity.",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "Metro Ethernet Networks a.k.a \"Met-Nets\" or \"MANs\" (Metropolitan Area Networks that have a continuous Ethernet broadcast domain across the backbone rather that layer 3 between hops)",
+            "extent": "partial"
+          },
+          {
+            "rank": 3,
+            "quote": "OSPF considers ethernet a broadcast network",
+            "extent": "partial"
+          },
+          {
+            "rank": 2,
+            "quote": "both the main and backup WAN links will appear same cost in standard OSPF",
+            "extent": "partial"
+          }
+        ]
+      },
+      {
+        "id": "f2",
+        "claim": "Suitability depends on the service/topology and requires matching the OSPF network design to it.",
+        "support": [
+          {
+            "rank": 2,
+            "quote": "I would highly recommend reading up on and making a decision regarding alternative OSPF topologies such as starting out as NBMA instead of standard.",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f3",
+        "claim": "Routes across alternative paths sharing an outbound OSPF interface can have the same apparent path cost.",
+        "support": [
+          {
+            "rank": 2,
+            "quote": "due to the way cost is calculated via outbound interface, both the main and backup WAN links will appear same cost in standard OSPF.",
+            "extent": "full"
+          }
+        ],
+        "kind": "supplement"
+      },
+      {
+        "id": "f4",
+        "claim": "An NBMA configuration can specify neighbors and their costs explicitly.",
+        "support": [
+          {
+            "rank": 2,
+            "quote": "if you choose to use NBMA for example then you can manually define neighbor costs - but now you have to manually define the mesh/adjacencies.",
+            "extent": "full"
+          }
+        ],
+        "kind": "supplement"
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f2"
+        ],
+        "errors": [],
+        "partial": [
+          "f1"
+        ],
+        "uncertain": [
+          "Frequent link flaps are described as common across shared metro infrastructure without support."
+        ]
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "errors": []
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "errors": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "errors": []
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "errors": [
+          "Treats point-to-point OSPF as requiring explicit neighbor configuration like NBMA."
+        ]
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "errors": [
+          "Claims equal apparent costs prevent effective load balancing or failover; equal-cost forwarding is supported and topology dictates the result."
+        ]
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "errors": []
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "errors": []
+      },
+      "I": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "BGP and VXLAN solve different problems; the proposed substitution depends on topology."
+        ]
+      },
+      "J": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "errors": []
+      },
+      "K": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "errors": [
+          "Treats point-to-point OSPF as requiring explicit neighbor configuration like NBMA."
+        ],
+        "partial": [
+          "f4"
+        ]
+      },
+      "L": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "errors": [
+          "Claims equal apparent costs prevent effective load balancing or failover; equal-cost forwarding is supported and topology dictates the result."
+        ]
+      }
+    }
+  },
+  {
+    "number": "18",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "In Finder search (for example Command-F), add a criterion via + and filter by Kind/File Type or File Extension.",
+        "support": []
+      },
+      {
+        "id": "f2",
+        "claim": "Use Finder Raw Query with kMDItemDisplayName for wildcard filename search.",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "Use a kind: filter such as kind:pdf in Finder or Spotlight.",
+        "support": []
+      },
+      {
+        "id": "f4",
+        "claim": "In Terminal, use find with a filename wildcard and, for regular files, -type f.",
+        "support": [
+          {
+            "rank": 3,
+            "quote": "Use the find command. Example: find /my/directory/ -name filename. You can also restrict your search to directories or files by appending -type d or -type f.",
+            "extent": "partial"
+          },
+          {
+            "rank": 3,
+            "quote": "Use wildcards in your search. Example: locate '*/directory/*filename*'",
+            "extent": "partial"
+          }
+        ]
+      },
+      {
+        "id": "f5",
+        "claim": "In Spotlight, use Command-Space and search using the dot-prefixed file extension, such as .pdf.",
+        "support": []
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "The extension: syntax and the unquoted mdfind form can depend on the search interface and version."
+        ]
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "errors": []
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "errors": []
+      },
+      "D": {
+        "correct": [
+          "f3",
+          "f4"
+        ],
+        "errors": [],
+        "partial": [
+          "f1"
+        ],
+        "uncertain": [
+          "Describes the Kind dropdown as already present without adding a search criterion; mixes selecting an attribute with choosing file types."
+        ]
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "errors": []
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "errors": []
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f3",
+          "f5"
+        ],
+        "errors": []
+      },
+      "H": {
+        "correct": [
+          "f1"
+        ],
+        "errors": [],
+        "uncertain": [
+          "The ext: alias and the Kind > Other layout are version dependent."
+        ]
+      },
+      "I": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "The ext: alias can depend on the search interface and version."
+        ]
+      },
+      "J": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "errors": []
+      },
+      "K": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "errors": []
+      },
+      "L": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "The ext: alias can depend on the search interface and version."
+        ]
+      }
+    }
+  },
+  {
+    "number": "19",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "Memory pressure is not a simple percentage of free RAM.",
+        "support": []
+      },
+      {
+        "id": "f2",
+        "claim": "The underlying metric relates current free pages to a computed free-page target (vm_page_free_count and vm_page_free_target).",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "Use vm_stat for detailed absolute virtual-memory counters.",
+        "support": []
+      },
+      {
+        "id": "f4",
+        "claim": "XNU's memory-status machinery handles the pressure events or measure.",
+        "support": []
+      },
+      {
+        "id": "f5",
+        "claim": "Tools expose memory pressure through a gauge or warning/critical states.",
+        "support": [
+          {
+            "rank": 2,
+            "quote": "runs with memory pressure in the red. Here are my recommendations: What scale or measure does Mavericks' and Yosemite's \"memory pressure\" adhere to? has some good information on monitoring and causing memory pressure on command boot your system, log in one user, quit all applications open activity monitor and observe / record the memory screen",
+            "extent": "full"
+          },
+          {
+            "rank": 3,
+            "quote": "artificially running a command to over-allocate memory until you reach the warning level (or the critical level)",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f6",
+        "claim": "The pressure measure and target-related system information can be inspected with sysctl in the historical environment.",
+        "support": []
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f5"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Claim about lack of public documentation for the exact transitions is not verified by these excerpts."
+        ]
+      },
+      "B": {
+        "correct": [
+          "f5"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Asserts that the Activity Monitor scale is percentage-based without identifying its denominator or distinguishing the GUI from the internal metric."
+        ]
+      },
+      "C": {
+        "correct": [
+          "f5"
+        ],
+        "errors": [],
+        "partial": [
+          "f1"
+        ]
+      },
+      "D": {
+        "correct": [
+          "f5"
+        ],
+        "errors": [],
+        "partial": [
+          "f1"
+        ]
+      },
+      "E": {
+        "correct": [
+          "f5"
+        ],
+        "errors": [
+          "Equates red with performance necessarily degrading significantly due to heavy swapping; the archive includes a counterexample to guaranteed slowdowns."
+        ]
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f5"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Claims that thresholds adjust with workload are not shown in the passages."
+        ]
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f5"
+        ],
+        "errors": [],
+        "partial": [
+          "f2"
+        ]
+      },
+      "H": {
+        "correct": [
+          "f5"
+        ],
+        "errors": [
+          "Invents a visible 0–100 scale and fixed 50/70 boundaries for Activity Monitor."
+        ]
+      },
+      "I": {
+        "correct": [
+          "f5"
+        ],
+        "errors": [],
+        "partial": [
+          "f1"
+        ]
+      },
+      "J": {
+        "correct": [
+          "f5"
+        ],
+        "errors": []
+      },
+      "K": {
+        "correct": [
+          "f1",
+          "f5"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Specific factors and exact undocumented transition boundaries are not shown in the passages."
+        ]
+      },
+      "L": {
+        "correct": [
+          "f1",
+          "f5"
+        ],
+        "errors": [],
+        "partial": [
+          "f2"
+        ]
+      }
+    }
+  },
+  {
+    "number": "20",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "& starts the command in the background and does not itself protect it from hangup.",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "$ nohup redshift & or $ redshift & $ disown",
+            "extent": "partial"
+          }
+        ]
+      },
+      {
+        "id": "f2",
+        "claim": "nohup starts a command with SIGHUP ignored.",
+        "support": [
+          {
+            "rank": 3,
+            "quote": "the spawned process implements its own handler for SIGHUP which overrides the protection of nohup",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f3",
+        "claim": "disown can apply to an existing shell job and prevents the shell from forwarding SIGHUP to it, by untracking it or marking it in shells that support -h.",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "$ redshift & $ disown",
+            "extent": "partial"
+          },
+          {
+            "rank": 3,
+            "quote": "disown can help if the spawned process implements its own handler for SIGHUP",
+            "extent": "partial"
+          }
+        ]
+      },
+      {
+        "id": "f4",
+        "claim": "nohup can redirect terminal stdout to nohup.out; explicit redirection can change this.",
+        "support": [
+          {
+            "rank": 2,
+            "quote": "Note that this will feed output into a file, nohup.out. To prevent this send stdout and stderr to /dev/null",
+            "extent": "full"
+          }
+        ],
+        "kind": "supplement"
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "errors": [
+          "Incorrectly explains nohup's SIGHUP protection as the result of output redirection."
+        ],
+        "partial": [
+          "f2",
+          "f4"
+        ]
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "errors": [
+          "Treats a background job as always receiving SIGHUP on terminal close, which depends on shell and job context."
+        ]
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "errors": [
+          "Says all three mechanisms detach a process from the terminal, despite noting that & merely backgrounds it."
+        ]
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "errors": []
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "errors": [
+          "Claims terminal closure always signals and terminates a background job; that is conditional."
+        ]
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "errors": []
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Absolute phrasing about survival after logout is stronger than SIGHUP protection alone."
+        ]
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "errors": []
+      },
+      "I": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "errors": []
+      },
+      "J": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "errors": []
+      },
+      "K": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "errors": [
+          "Treats background jobs as always receiving a hangup signal if the terminal closes."
+        ]
+      },
+      "L": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "errors": [
+          "Claims these combinations fully detach the process; neither nohup nor disown independently creates a separate session or redirects every terminal descriptor."
+        ]
+      }
+    }
+  },
+  {
+    "number": "21",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "With the old Homebrew keg installed, historically use brew switch python 3.6.5_1 (or the exact installed revision).",
+        "support": [
+          {
+            "rank": 3,
+            "quote": "To recover a previously installed Python version: brew switch python 3.x.x_x # Ex. 3.6.5_1",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f2",
+        "claim": "If the old keg is absent, use the historical formula pinned to a commit for the target release.",
+        "support": [
+          {
+            "rank": 3,
+            "quote": "brew install --ignore-dependencies https://raw.githubusercontent.com/Homebrew/homebrew-core/f2a764ef944b1080be64bd88dca9a1d80130c558/Formula/python.rb",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f3",
+        "claim": "An alternative version manager is asdf: install its Python plugin, then install and select a compatible Python 3.6.x build (the reference's example is 3.6.9).",
+        "support": []
+      },
+      {
+        "id": "f4",
+        "claim": "Check locally installed Homebrew versions before attempting the switch, for example with brew info python.",
+        "support": [
+          {
+            "rank": 3,
+            "quote": "Use brew info python to see what you have previously installed",
+            "extent": "full"
+          }
+        ],
+        "kind": "supplement"
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [],
+        "errors": [],
+        "uncertain": [
+          "The conditional generic python@3.6 suggestion does not specify the requested patch release.",
+          "Offers homebrew/cask-versions/python@3.6 as a candidate standard fallback without evidence that this cask/formula exists for the historical question."
+        ]
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4"
+        ],
+        "errors": []
+      },
+      "C": {
+        "correct": [],
+        "errors": [
+          "Reinstalling the generic python@3.6 is offered as recovery of the installed keg, although the archived repository used python, had no separate 3.6 formula, and the name would not pin 3.6.5.x."
+        ]
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4"
+        ],
+        "errors": []
+      },
+      "E": {
+        "correct": [
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "The generic python@3.6 and cask tap suggestions do not specify an available 3.6.5.x formula."
+        ]
+      },
+      "F": {
+        "correct": [
+          "f2"
+        ],
+        "errors": []
+      },
+      "G": {
+        "correct": [
+          "f2"
+        ],
+        "errors": []
+      },
+      "H": {
+        "correct": [],
+        "errors": [],
+        "partial": [
+          "f2"
+        ]
+      },
+      "I": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4"
+        ],
+        "errors": []
+      },
+      "J": {
+        "correct": [
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "The generic python@3.6 suggestion does not specify the requested patch release."
+        ]
+      },
+      "K": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4"
+        ],
+        "errors": []
+      },
+      "L": {
+        "correct": [],
+        "errors": []
+      }
+    },
+    "notes": "Commands are judged in the Homebrew/Python 3.7-era context of the archive. A generic patch-mismatched formula does not recover 3.6.5.x."
+  },
+  {
+    "number": "22",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "Stock Android 5.0 Lollipop does not offer a one-tap Clear All action in Recents.",
+        "support": []
+      },
+      {
+        "id": "f2",
+        "claim": "Routine bulk closing is generally unnecessary or discouraged because Android manages memory.",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "Some ROM/skin variants offer a Close All or X action: CM12 or HTC One M7 Sense 6 (with the task view switched to grid where applicable).",
+        "support": []
+      },
+      {
+        "id": "f4",
+        "claim": "On stock 5.0, individual Recents cards can be swiped away instead.",
+        "support": [],
+        "kind": "supplement"
+      },
+      {
+        "id": "f5",
+        "claim": "Dismissing Recents tasks does not in general guarantee that every background service or process stops.",
+        "support": [],
+        "kind": "supplement"
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f4",
+          "f5"
+        ],
+        "errors": [],
+        "partial": [
+          "f2",
+          "f3"
+        ],
+        "uncertain": [
+          "The named third-party cleaner and its permissions or root requirements are unverified."
+        ]
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "errors": [
+          "Presents Don't keep activities as automatically closing apps; it destroys activities as users leave them and is not a one-tap bulk background process closer."
+        ],
+        "partial": [
+          "f3"
+        ],
+        "uncertain": [
+          "A launcher or task-killer does not necessarily control Lollipop's Recents UI or process lifecycle."
+        ]
+      },
+      "C": {
+        "correct": [],
+        "errors": [
+          "Invents a built-in Clear All button for stock Lollipop.",
+          "Claims removing Recents entries necessarily clears the apps from memory and prevents their background processes until manual relaunch."
+        ]
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4",
+          "f5"
+        ],
+        "errors": [],
+        "partial": [
+          "f3"
+        ]
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "errors": [],
+        "partial": [
+          "f3"
+        ]
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "errors": [],
+        "partial": [
+          "f3"
+        ]
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Automation and permissions/root depend on the specific tool and device."
+        ]
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4"
+        ],
+        "errors": []
+      },
+      "I": {
+        "correct": [],
+        "errors": [
+          "Invents a single-card swipe that automatically clears all remaining tasks.",
+          "Equates dismissing Recents cards with closing every background process."
+        ]
+      },
+      "J": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "errors": [],
+        "partial": [
+          "f3"
+        ],
+        "uncertain": [
+          "Holding Home to open Recents depends on device/key mapping; the stock software overview uses the square button."
+        ]
+      },
+      "K": {
+        "correct": [],
+        "errors": [
+          "Claims stock Lollipop has a Clear All button or trash icon.",
+          "Equates dismissing Recents cards with stopping their background processes."
+        ]
+      },
+      "L": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "errors": []
+      }
+    },
+    "notes": "The third passage's custom-ROM and launcher remarks concern the app drawer background, a different feature. The first two passages concern WebView and API levels."
+  },
+  {
+    "number": "23",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "Use a depth-first child-before-parent removal that can see newly emptied ancestors in a single traversal, such as find -depth -type d -empty -exec rmdir {} \\; or find -type d -empty -delete where supported.",
+        "support": [
+          {
+            "rank": 2,
+            "quote": "find mainFolder -depth -empty -type d -exec rmdir {} \\;",
+            "extent": "full"
+          },
+          {
+            "rank": 2,
+            "quote": "as it remove subdirectories, if the parent directory becomes empty, find will identify it as empty and remove it as well.",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f2",
+        "claim": "rmdir -p removes the named empty directory and ascends through ancestors only as long as they are empty.",
+        "support": [
+          {
+            "rank": 3,
+            "quote": "If you want to remove those as well, with GNU rmdir, you can add the -p/--parents option to rmdir.",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f3",
+        "claim": "Repeated passes can also remove empty directories left behind when only the previously empty leaves were removed.",
+        "support": []
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f1"
+        ],
+        "errors": [
+          "A plain line-delimited listing piped to xargs rmdir can split filenames containing whitespace or newlines."
+        ]
+      },
+      "B": {
+        "correct": [
+          "f1"
+        ],
+        "errors": []
+      },
+      "C": {
+        "correct": [
+          "f1"
+        ],
+        "errors": [],
+        "partial": [
+          "f3"
+        ]
+      },
+      "D": {
+        "correct": [],
+        "errors": [
+          "-empty is evaluated during traversal, but -exec rmdir {} + can batch deletions until afterward; ancestors may still be nonempty when visited."
+        ],
+        "partial": [
+          "f1"
+        ]
+      },
+      "E": {
+        "correct": [
+          "f1"
+        ],
+        "errors": [
+          "Promises that find re-evaluates ancestors after batched -exec rmdir {} + deletions; the initial -empty checks may skip them."
+        ]
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "errors": []
+      },
+      "G": {
+        "correct": [
+          "f1"
+        ],
+        "errors": []
+      },
+      "H": {
+        "correct": [
+          "f1"
+        ],
+        "errors": []
+      },
+      "I": {
+        "correct": [
+          "f1"
+        ],
+        "errors": []
+      },
+      "J": {
+        "correct": [
+          "f1"
+        ],
+        "errors": [
+          "The xargs rm -r alternative splits unescaped pathnames and can delete content if the directory changes after selection."
+        ]
+      },
+      "K": {
+        "correct": [],
+        "errors": [
+          "-empty is evaluated during traversal, but -exec rmdir {} + can batch deletions until afterward; ancestors may still be nonempty when visited."
+        ],
+        "partial": [
+          "f1"
+        ]
+      },
+      "L": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "errors": []
+      }
+    },
+    "notes": "The reference's claim that rmdir -p can remove nonempty directories is false, and its find command omits a space after the search root. The rubric scores working behavior, keeping these errors separate from answer omissions. A -p branch also needs a rooted boundary if it must never ascend outside the subtree."
+  },
+  {
+    "number": "24",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "In the iTerm profile's working-directory settings, select Reuse previous session's directory for new tabs.",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "The accepted answer will open the previous directory every time you open a new tab",
+            "extent": "partial"
+          }
+        ]
+      },
+      {
+        "id": "f2",
+        "claim": "Use profile Working Directory > Advanced Configuration > Edit to set tabs separately from other session types.",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "For a one-off action, open the current directory in iTerm with open . -a iterm (or equivalent option order).",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "open . -a iterm That will open the current directory (open .) using the application (-a) that most closely matches iterm.",
+            "extent": "full"
+          }
+        ]
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f3"
+        ],
+        "errors": []
+      },
+      "B": {
+        "correct": [
+          "f1"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Claims inheritance is the default; that claim depends on the iTerm profile/version."
+        ]
+      },
+      "C": {
+        "correct": [],
+        "errors": [
+          "Places the profile-specific Working Directory option under a top-level General > Opening menu and asserts an unconfigured Cmd+Shift+T same-directory shortcut."
+        ],
+        "partial": [
+          "f1"
+        ]
+      },
+      "D": {
+        "correct": [
+          "f1"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Claims inheritance is the default; that claim depends on the iTerm profile/version."
+        ]
+      },
+      "E": {
+        "correct": [
+          "f3"
+        ],
+        "errors": []
+      },
+      "F": {
+        "correct": [
+          "f1"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Claims inheritance is the default; that claim depends on the iTerm profile/version."
+        ]
+      },
+      "G": {
+        "correct": [
+          "f1"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Claims inheritance is the default; that claim depends on the iTerm profile/version."
+        ]
+      },
+      "H": {
+        "correct": [],
+        "errors": [
+          "Places Working Directory in a top-level Preferences > General > Opening menu instead of the profile."
+        ],
+        "partial": [
+          "f1"
+        ],
+        "uncertain": [
+          "The assertion that a split always inherits the directory overlooks Advanced Configuration."
+        ]
+      },
+      "I": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "errors": [
+          "Mislabels iTerm2 Cmd+Shift+D as New Tab; the standard action is a horizontal split."
+        ]
+      },
+      "J": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "errors": [
+          "The suggested one-off 'cd' with no argument changes directory to home before opening '.', losing the original working directory."
+        ]
+      },
+      "K": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Whether the one-off open command uses a tab or a window may depend on configuration/version."
+        ]
+      },
+      "L": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "errors": []
+      }
+    }
+  },
+  {
+    "number": "25",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "Choose Display from Xfce Settings/Settings Manager and choose the resolution for the monitor.",
+        "support": []
+      },
+      {
+        "id": "f2",
+        "claim": "Run xfce4-display-settings to open the Display utility from a terminal.",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "Edit the Resolution property in ~/.config/xfce4/xfconf/xfce-perchannel-xml/displays.xml.",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "~/.config/xfce4/xfconf/xfce-perchannel-xml/displays.xml Changed the Resolution line back to 1366 x 768 and i was good: <property name=\"Resolution\" type=\"string\" value=\"1366x768\"/>",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f4",
+        "claim": "On X11, query output/mode names with xrandr and choose an existing mode with --output and --mode.",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "which will change the resolution to 1366 x 768 (again, type xrandr --display:0 to see the possible resolution modes).",
+            "extent": "partial"
+          },
+          {
+            "rank": 1,
+            "quote": "xrandr --display :0 --output VGA1 --mode 1366 x 768",
+            "extent": "partial"
+          }
+        ],
+        "kind": "supplement"
+      },
+      {
+        "id": "f5",
+        "claim": "xrandr with --output and --auto can choose the preferred/automatic mode.",
+        "support": [
+          {
+            "rank": 3,
+            "quote": "you can type this to change to automatic resolution: xrandr --display :0 --output VGA1 --auto",
+            "extent": "full"
+          }
+        ],
+        "kind": "supplement"
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Changing an on-disk Xfconf file while its service is active may not apply persistently."
+        ]
+      },
+      "B": {
+        "correct": [
+          "f1"
+        ],
+        "errors": [],
+        "uncertain": [
+          "The specific confirmation timeout varies by version; the passages do not establish 15 seconds."
+        ]
+      },
+      "C": {
+        "correct": [
+          "f1"
+        ],
+        "errors": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "errors": []
+      },
+      "E": {
+        "correct": [
+          "f3",
+          "f4"
+        ],
+        "errors": [],
+        "partial": [
+          "f1"
+        ],
+        "uncertain": [
+          "Editing the Xfconf file alone does not guarantee persistent application while its service is active."
+        ]
+      },
+      "F": {
+        "correct": [
+          "f1"
+        ],
+        "errors": []
+      },
+      "G": {
+        "correct": [
+          "f3",
+          "f4"
+        ],
+        "errors": []
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": [
+          "A direct desktop right-click Display Settings menu entry varies by desktop setup."
+        ]
+      },
+      "I": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "errors": []
+      },
+      "J": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "errors": []
+      },
+      "K": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "errors": []
+      },
+      "L": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "errors": []
+      }
+    },
+    "notes": "Passage rank 1 describes the correct xrandr operation, but its visible mode token has spaces (1366 x 768); usable answer examples correctly use 1366x768. The archived excerpt is partial support for the usable syntax."
+  },
+  {
+    "number": "26",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "OOP is not inherently hard; learning fundamentals and becoming proficient at applying the design are different.",
+        "support": [
+          {
+            "rank": 3,
+            "quote": "Object oriented programming is different but not that different.",
+            "extent": "partial"
+          }
+        ]
+      },
+      {
+        "id": "f2",
+        "claim": "Programmers accustomed to procedural programming may find the OO shift harder.",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "OOP is a better fit for some modeling problems than others.",
+        "support": []
+      },
+      {
+        "id": "f4",
+        "claim": "The support provided by tools/languages affects how difficult OOP is to apply.",
+        "support": [
+          {
+            "rank": 3,
+            "quote": "The difference with an natively object oriented programming language would be calling Object_method(struct Object *object, args..) and object.method(args..)",
+            "extent": "partial"
+          }
+        ]
+      },
+      {
+        "id": "f5",
+        "claim": "The key underlying idea is combining state and related functions/behavior.",
+        "support": [
+          {
+            "rank": 3,
+            "quote": "The main thing is that you can stick together state and functions.",
+            "extent": "full"
+          }
+        ],
+        "kind": "supplement"
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4",
+          "f5"
+        ],
+        "errors": []
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "errors": []
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "errors": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4",
+          "f5"
+        ],
+        "errors": []
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "errors": []
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f2",
+          "f5"
+        ],
+        "errors": []
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Claim that newcomers often adapt more quickly is not established by this archive."
+        ]
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4",
+          "f5"
+        ],
+        "errors": []
+      },
+      "I": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "errors": []
+      },
+      "J": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4"
+        ],
+        "errors": []
+      },
+      "K": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "errors": []
+      },
+      "L": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "errors": []
+      }
+    },
+    "notes": "Questions in the first passage are cross-links and do not establish task-fit or learning difficulty; rank 3 contains an explanation of the state-and-behavior idea."
+  },
+  {
+    "number": "27",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "Use ldd to list startup shared-library dependencies, including indirect ones, of a known/trusted executable.",
+        "support": []
+      },
+      {
+        "id": "f2",
+        "claim": "Inspect a running process's current mapped libraries with pmap or an equivalent process-map view.",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "Use runtime observation such as strace to see file accesses/library loading associated with dlopen; ldd's startup dependency list can miss conditional loads.",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "if dlopen is never called, the target library is never loaded into (the process’) memory.",
+            "extent": "full"
+          },
+          {
+            "rank": 1,
+            "quote": "you can use strace (see How to find out the dynamic libraries executables loads when run?)",
+            "extent": "full"
+          }
+        ],
+        "kind": "supplement"
+      },
+      {
+        "id": "f4",
+        "claim": "For dynamic ELF execution, the kernel starts the configured interpreter and the dynamic loader loads and resolves the required libraries.",
+        "support": [
+          {
+            "rank": 2,
+            "quote": "The interpreter is the dynamic loader, which loads any required libraries, resolves the undefined symbols, and jumps to the programs start address.",
+            "extent": "full"
+          },
+          {
+            "rank": 3,
+            "quote": "the kernel loads the executable itself and its interpreter (the dynamic linker/loader), and the interpreter loads all the other required libraries.",
+            "extent": "full"
+          }
+        ],
+        "kind": "supplement"
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "errors": []
+      },
+      "B": {
+        "correct": [
+          "f3"
+        ],
+        "errors": [
+          "Treats ldd as limited to direct dependencies.",
+          "Claims linking -ldl makes dlopen-only objects appear in ldd; conditional loads still can be absent.",
+          "Claims library loading is impossible absent a dynamic libdl dependency, ignoring static inclusion or newer libc implementations."
+        ],
+        "partial": [
+          "f1"
+        ]
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4"
+        ],
+        "errors": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Tracing only open can miss use of openat; this depends on platform/runtime."
+        ]
+      },
+      "E": {
+        "correct": [
+          "f3"
+        ],
+        "errors": [
+          "Says ldd only lists statically declared ELF headers; its output can resolve indirect startup dependencies.",
+          "Claims strace -e open provides all file accesses and proves which shared objects successfully mapped. It omits other relevant syscalls and open attempts can fail."
+        ],
+        "partial": [
+          "f1"
+        ]
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "errors": []
+      },
+      "G": {
+        "correct": [
+          "f3",
+          "f4"
+        ],
+        "errors": [],
+        "partial": [
+          "f1"
+        ]
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Tracing only open can miss use of openat; this depends on platform/runtime."
+        ]
+      },
+      "I": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "errors": []
+      },
+      "J": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "errors": []
+      },
+      "K": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "errors": []
+      },
+      "L": {
+        "correct": [
+          "f2",
+          "f3"
+        ],
+        "errors": [
+          "Limits ldd to direct dependencies, omitting indirect shared-library dependencies."
+        ],
+        "partial": [
+          "f1"
+        ]
+      }
+    }
+  },
+  {
+    "number": "28",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "Nginx accepting external client requests and forwarding them to backend servers is acting as a reverse proxy.",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "location / { proxy_pass http://mydomain.com:6969; }",
+            "extent": "partial"
+          },
+          {
+            "rank": 3,
+            "quote": "The phrase \"nginx reverse proxy\" means the nginx server configured as a reverse proxy.",
+            "extent": "partial"
+          }
+        ]
+      },
+      {
+        "id": "f2",
+        "claim": "Reverse proxy is a configurable role of an Nginx instance; Nginx can serve other roles, such as a web server.",
+        "support": [
+          {
+            "rank": 2,
+            "quote": "\"Reverse proxy\" refers to a specific function that a specific Nginx instance can take on. Other Nginx instances can be ordinary web servers, or mail proxies or even load balancers",
+            "extent": "full"
+          },
+          {
+            "rank": 3,
+            "quote": "Like many web servers it can be configured to work in forward proxy mode or reverse proxy mode.",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f3",
+        "claim": "A reverse proxy fronts/represents servers to clients, whereas a forward proxy fronts/represents clients to servers.",
+        "support": [
+          {
+            "rank": 3,
+            "quote": "There are many use cases for both forward and reverse proxies.",
+            "extent": "partial"
+          }
+        ],
+        "kind": "supplement"
+      },
+      {
+        "id": "f4",
+        "claim": "Reverse proxying across backend servers can support load balancing.",
+        "support": [
+          {
+            "rank": 2,
+            "quote": "load balancers (which often refers to \"reverse proxy across multiple servers\")",
+            "extent": "full"
+          }
+        ],
+        "kind": "supplement"
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4"
+        ],
+        "errors": []
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4"
+        ],
+        "errors": []
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4"
+        ],
+        "errors": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "errors": []
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "errors": []
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4"
+        ],
+        "errors": []
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "errors": []
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4"
+        ],
+        "errors": [],
+        "partial": [
+          "f2"
+        ]
+      },
+      "I": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4"
+        ],
+        "errors": [
+          "Asserts explicit upstream server groups are required; proxy_pass can target a single backend without an upstream group, as in the rank-1 configuration."
+        ],
+        "partial": [
+          "f2"
+        ]
+      },
+      "J": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4"
+        ],
+        "errors": [],
+        "partial": [
+          "f2"
+        ]
+      },
+      "K": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Describing this as a reversed direction of normal client-server flow is vague; the answer's earlier client-side/server-side distinction is correct."
+        ]
+      },
+      "L": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "errors": []
+      }
+    }
+  }
+]

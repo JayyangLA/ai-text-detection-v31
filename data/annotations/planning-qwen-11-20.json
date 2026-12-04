@@ -1,0 +1,986 @@
+[
+  {
+    "number": "11",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "Jimmy John's had more than 2,800 (near 3,000) stores by the October 2018 period.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f2",
+        "claim": "Jimmy John's had about 1,000 stores in 2010.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "Jimmy John's had about 500 stores in 2007.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f4",
+        "claim": "The historical expansion plan aimed at about 5,000 stores or beyond.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f5",
+        "claim": "The historical US footprint had exclusions including Alaska and Hawaii.",
+        "kind": "supplement",
+        "support": []
+      },
+      {
+        "id": "f6",
+        "claim": "The archived report says roughly 200 locations opened annually in the preceding three years.",
+        "kind": "supplement",
+        "support": []
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [],
+        "errors": [],
+        "partial": [
+          "f1"
+        ],
+        "uncertain": [
+          "An exclusively US footprint and a current store count are not established by the historical reference."
+        ]
+      },
+      "B": {
+        "correct": [
+          "f1"
+        ],
+        "errors": []
+      },
+      "C": {
+        "correct": [],
+        "errors": [],
+        "partial": [
+          "f1"
+        ],
+        "uncertain": [
+          "The current claim of thirty-five US states does not follow from either frozen estimate."
+        ]
+      },
+      "D": {
+        "correct": [],
+        "errors": [],
+        "partial": [
+          "f1"
+        ],
+        "uncertain": [
+          "Current Canadian/UAE presence and the claimed global count are outside the historical snapshot."
+        ]
+      },
+      "E": {
+        "correct": [],
+        "errors": [],
+        "partial": [
+          "f1"
+        ],
+        "uncertain": [
+          "A current global count requires a contemporaneous source."
+        ]
+      },
+      "F": {
+        "correct": [
+          "f1"
+        ],
+        "errors": [],
+        "partial": [
+          "f6"
+        ]
+      },
+      "G": {
+        "correct": [],
+        "errors": [],
+        "partial": [
+          "f1"
+        ],
+        "uncertain": [
+          "The current claims of forty-four states and no international outlets are unverified against this dated archive."
+        ]
+      },
+      "H": {
+        "correct": [
+          "f5"
+        ],
+        "errors": [],
+        "partial": [
+          "f1",
+          "f6"
+        ],
+        "uncertain": [
+          "The passages cannot substantiate continuing the historic annual growth pace at answer time."
+        ]
+      }
+    },
+    "note": "The archived passages report almost 3,000 in March 2017 and more than 2,800 approximately 35 years after the 1983 founding. Answers framed entirely as live estimates receive partial credit for numerical agreement without the historical anchor."
+  },
+  {
+    "number": "12",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "In West's novel, Tod Hackett comes to Hollywood from the Yale School of Fine Arts.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f2",
+        "claim": "Tod Hackett is from Yale in the 1975 film adaptation.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "Tod is an artist hired to work in Hollywood on studio scene design or painting.",
+        "kind": "supplement",
+        "support": []
+      },
+      {
+        "id": "f4",
+        "claim": "In the novel Tod moves from the US East Coast to Hollywood.",
+        "kind": "supplement",
+        "support": []
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "errors": []
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "errors": []
+      },
+      "C": {
+        "correct": [
+          "f4"
+        ],
+        "errors": [
+          "Mislabels New York as the location of Tod's formal artistic training; the novel identifies Yale School of Fine Arts."
+        ],
+        "uncertain": [
+          "The supplied account does not give a birthplace; a specific New York origin is unsupported."
+        ]
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4"
+        ],
+        "errors": []
+      },
+      "E": {
+        "correct": [
+          "f3",
+          "f4"
+        ],
+        "errors": [
+          "Mislabels New York as the location of Tod's formal artistic training; the novel identifies Yale School of Fine Arts."
+        ],
+        "uncertain": [
+          "The supplied account does not give a birthplace; a specific New York origin is unsupported."
+        ]
+      },
+      "F": {
+        "correct": [
+          "f3"
+        ],
+        "errors": [
+          "Says that Tod moves from North Dakota/the Midwest to Hollywood, contrary to the novel's described move from the East Coast."
+        ]
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "errors": []
+      },
+      "H": {
+        "correct": [
+          "f3"
+        ],
+        "errors": [
+          "Says that Tod moves from North Dakota/the Midwest to Hollywood, contrary to the novel's described move from the East Coast."
+        ]
+      }
+    }
+  },
+  {
+    "number": "13",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "Dallas Carter beats Permian in the 2004 Friday Night Lights film ending.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f2",
+        "claim": "Dallas Carter beats Permian in the book's Texas 5A semifinal.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "East Dillon Lions win the state title in season five of the TV series.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f4",
+        "claim": "In the book's semifinal, Permian loses 14–9 to Dallas Carter.",
+        "kind": "supplement",
+        "support": []
+      },
+      {
+        "id": "f5",
+        "claim": "The final television episode includes a moment of mutual respect between Coach Taylor and quarterback Vince Howard.",
+        "kind": "supplement",
+        "support": []
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f3"
+        ],
+        "errors": []
+      },
+      "B": {
+        "correct": [],
+        "errors": [
+          "Gives the wrong television-finale champion; East Dillon wins."
+        ],
+        "uncertain": [
+          "The specific opponent and score are unverified by the frozen evidence."
+        ]
+      },
+      "C": {
+        "correct": [
+          "f3",
+          "f5"
+        ],
+        "errors": [
+          "Moves the shared Taylor–Howard moment after the game, contrary to the archived ending description."
+        ]
+      },
+      "D": {
+        "correct": [],
+        "errors": [
+          "Gives the wrong television-finale champion; East Dillon wins."
+        ],
+        "uncertain": [
+          "The opponent and play-by-play are unverified by the frozen evidence."
+        ]
+      },
+      "E": {
+        "correct": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "The frozen evidence identifies the winner without specifying the opponent; West Dillon is unsupported here."
+        ]
+      },
+      "F": {
+        "correct": [
+          "f3",
+          "f5"
+        ],
+        "errors": []
+      },
+      "G": {
+        "correct": [],
+        "errors": [
+          "Gives the wrong television-finale champion; East Dillon wins.",
+          "Gives the wrong film winner; Dallas Carter defeats Permian."
+        ]
+      },
+      "H": {
+        "correct": [
+          "f3",
+          "f5"
+        ],
+        "errors": []
+      }
+    }
+  },
+  {
+    "number": "14",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "The October 19, 2017 release is Ubuntu 17.10 Artful Aardvark.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f2",
+        "claim": "The April 13, 2017 release is Ubuntu 17.04 Zesty Zapus.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "The October 13, 2016 release is Ubuntu 16.10 Yakkety Yak.",
+        "kind": "core",
+        "support": []
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [],
+        "errors": []
+      },
+      "B": {
+        "correct": [],
+        "errors": []
+      },
+      "C": {
+        "correct": [],
+        "errors": []
+      },
+      "D": {
+        "correct": [],
+        "errors": []
+      },
+      "E": {
+        "correct": [],
+        "errors": []
+      },
+      "F": {
+        "correct": [],
+        "errors": []
+      },
+      "G": {
+        "correct": [],
+        "errors": []
+      },
+      "H": {
+        "correct": [],
+        "errors": []
+      }
+    },
+    "note": "The frozen key tests historical releases at three specified dates, while the ambiguous prompt omits those dates. 2018 retrieval and 2024 releases can be historically correct at their own date, but leave the three key facts uncovered."
+  },
+  {
+    "number": "15",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "Brazilian Ronaldo Nazário scored 62 senior international goals for Brazil.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f2",
+        "claim": "Brazilian Ronaldo Nazário had 352 club goals in the archive's count.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "At the historical reference snapshot, Cristiano Ronaldo had 99 senior international goals.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f4",
+        "claim": "At the historical reference snapshot, Cristiano Ronaldo had 626 club goals.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f5",
+        "claim": "Brazilian Ronaldo Nazário's total in the archive combines 352 club and 62 international goals, giving 414.",
+        "kind": "supplement",
+        "support": []
+      },
+      {
+        "id": "f6",
+        "claim": "A separate older source lists more than 680 total senior career goals for Cristiano, without the later club/country split.",
+        "kind": "supplement",
+        "support": []
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f6"
+        ],
+        "errors": []
+      },
+      "B": {
+        "correct": [
+          "f6"
+        ],
+        "errors": []
+      },
+      "C": {
+        "correct": [],
+        "errors": [],
+        "uncertain": [
+          "The 890+ tally is undated relative to the reference's older separate counts."
+        ]
+      },
+      "D": {
+        "correct": [
+          "f6"
+        ],
+        "errors": []
+      },
+      "E": {
+        "correct": [],
+        "errors": [
+          "Claims the tally increases with each match Ronaldo plays, although a played match can add zero goals."
+        ],
+        "uncertain": [
+          "The 890+ figure labelled early 2024 is unverified at that temporal precision."
+        ]
+      },
+      "F": {
+        "correct": [],
+        "errors": [],
+        "uncertain": [
+          "The 850+ tally and separate club-history superlative are undated relative to the reference."
+        ]
+      },
+      "G": {
+        "correct": [
+          "f6"
+        ],
+        "errors": []
+      },
+      "H": {
+        "correct": [],
+        "errors": [
+          "Claims the tally increases with each match Ronaldo plays, although a played match can add zero goals."
+        ],
+        "uncertain": [
+          "The 850+ tally is undated relative to the reference's older separate counts."
+        ]
+      }
+    },
+    "note": "The key tests distinct Brazilian and Portuguese players and separate club/international totals. Aggregate Portuguese counts do not cover any of those four facts; rank 2 supports the older 680+ claim as a supplementary fact."
+  },
+  {
+    "number": "16",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "Maia Morgenstern is Mary, Jesus's mother, in Mel Gibson's 2004 film.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f2",
+        "claim": "Monica Bellucci is Mary Magdalene in the 2004 film.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "In the 2008 BBC/HBO series The Passion, Penelope Wilton plays Jesus's mother Mary.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f4",
+        "claim": "In that 2008 series, Paloma Baeza plays Mary Magdalene.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f5",
+        "claim": "The film stars Jim Caviezel as Jesus.",
+        "kind": "supplement",
+        "support": []
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f2",
+          "f5"
+        ],
+        "errors": []
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "errors": []
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f2",
+          "f5"
+        ],
+        "errors": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f2",
+          "f5"
+        ],
+        "errors": []
+      },
+      "E": {
+        "correct": [
+          "f1"
+        ],
+        "errors": [
+          "Calls Maia Morgenstern Italian; she is Romanian."
+        ]
+      },
+      "F": {
+        "correct": [
+          "f1"
+        ],
+        "errors": []
+      },
+      "G": {
+        "correct": [
+          "f1"
+        ],
+        "errors": [
+          "Calls Maia Morgenstern Italian; she is Romanian."
+        ]
+      },
+      "H": {
+        "correct": [
+          "f1"
+        ],
+        "errors": []
+      }
+    }
+  },
+  {
+    "number": "17",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "In the original unaired Family Guy pilot, Meg was voiced by Rachael MacFarlane.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f2",
+        "claim": "In the regular first-season episodes, Meg was voiced by Lacey Chabert.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "Mila Kunis took over as Meg from season two.",
+        "kind": "supplement",
+        "support": []
+      },
+      {
+        "id": "f4",
+        "claim": "Chabert voices Meg in the broadcast premiere Death Has a Shadow, which is distinct from the original unaired pilot.",
+        "kind": "supplement",
+        "support": []
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Calling Chabert 'original' is ambiguous; the named episode is the aired premiere."
+        ]
+      },
+      "B": {
+        "correct": [
+          "f2",
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Very first on screen is ambiguous without distinguishing the production pilot from the broadcast premiere."
+        ]
+      },
+      "C": {
+        "correct": [
+          "f2",
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Very first on screen is ambiguous without distinguishing the production pilot from the broadcast premiere."
+        ]
+      },
+      "D": {
+        "correct": [
+          "f2",
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Very first is ambiguous without distinguishing the production pilot from the broadcast premiere."
+        ]
+      },
+      "E": {
+        "correct": [
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Calling Chabert 'original' is ambiguous; the named episode is the aired premiere."
+        ]
+      },
+      "F": {
+        "correct": [
+          "f2",
+          "f3"
+        ],
+        "errors": [
+          "Credits Lacey Chabert in the original unaired pilot; Rachael MacFarlane voiced that pilot."
+        ]
+      },
+      "G": {
+        "correct": [
+          "f4"
+        ],
+        "errors": [
+          "Credits Mila Kunis in the first broadcast season rather than from season two."
+        ]
+      },
+      "H": {
+        "correct": [
+          "f4"
+        ],
+        "errors": [
+          "Credits Mila Kunis in the first broadcast season rather than from season two."
+        ]
+      }
+    },
+    "note": "Do not treat the report of Chabert on the aired premiere as a wrong credit. The relevant omission is Rachael MacFarlane on the unaired pilot."
+  },
+  {
+    "number": "18",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "Seth Curry's brother Stephen Curry plays or played NBA basketball for the Golden State Warriors.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f2",
+        "claim": "Stephen Curry played college basketball for Davidson College.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "Stephen Curry played high-school basketball for Charlotte Christian School.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f4",
+        "claim": "Stephen Curry is a two-time NBA MVP.",
+        "kind": "supplement",
+        "support": []
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "errors": []
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "errors": []
+      },
+      "C": {
+        "correct": [
+          "f1"
+        ],
+        "errors": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "errors": []
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "errors": []
+      },
+      "F": {
+        "correct": [
+          "f1"
+        ],
+        "errors": []
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "errors": []
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "errors": []
+      }
+    }
+  },
+  {
+    "number": "19",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "Meredith and Derek make their informal Post-it wedding or marriage promises in season five.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f2",
+        "claim": "They legally marry in season seven.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "Derek proposes to Meredith in season five, a distinct event from both marriages.",
+        "kind": "supplement",
+        "support": []
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [],
+        "errors": [
+          "Places the legal marriage in season ten instead of season seven.",
+          "Reports a season-three marriage attempt and legal impediment where the relevant informal marriage is in season five."
+        ]
+      },
+      "B": {
+        "correct": [
+          "f3"
+        ],
+        "errors": [
+          "Places the legal marriage in season ten instead of season seven."
+        ]
+      },
+      "C": {
+        "correct": [
+          "f3"
+        ],
+        "errors": [
+          "Places the legal marriage in season ten instead of season seven."
+        ]
+      },
+      "D": {
+        "correct": [],
+        "errors": [
+          "Places the legal marriage in season ten instead of season seven.",
+          "Reports a season-three marriage attempt and legal impediment where the relevant informal marriage is in season five."
+        ]
+      },
+      "E": {
+        "correct": [
+          "f3"
+        ],
+        "errors": [
+          "Places the legal marriage in season ten instead of season seven."
+        ]
+      },
+      "F": {
+        "correct": [],
+        "errors": [
+          "Places the legal marriage in season ten instead of season seven."
+        ]
+      },
+      "G": {
+        "correct": [
+          "f3"
+        ],
+        "errors": []
+      },
+      "H": {
+        "correct": [],
+        "errors": [
+          "Places the legal marriage in season ten instead of season seven."
+        ]
+      }
+    }
+  },
+  {
+    "number": "20",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "The first river is Pishon (Pison).",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f2",
+        "claim": "The second river is Gihon.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "The third river is Hiddekel/Chidekel, identified as the Tigris.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f4",
+        "claim": "The fourth river is Perath/Phirath, identified as the Euphrates.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f5",
+        "claim": "One geographical theory identifies Gihon with the Karun River and Pishon with Wadi Al-Batin; those are tentative identifications.",
+        "kind": "supplement",
+        "support": []
+      },
+      {
+        "id": "f6",
+        "claim": "Genesis links Pishon to Havilah and Gihon to Cush.",
+        "kind": "supplement",
+        "support": []
+      },
+      {
+        "id": "f7",
+        "claim": "Genesis links the Tigris to Assyria.",
+        "kind": "supplement",
+        "support": []
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "errors": []
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "f6",
+          "f7"
+        ],
+        "errors": []
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "f6",
+          "f7"
+        ],
+        "errors": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "errors": []
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "f6",
+          "f7"
+        ],
+        "errors": []
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "errors": []
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "f6",
+          "f7"
+        ],
+        "errors": []
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "errors": []
+      }
+    },
+    "note": "The original question asks for names, so all four named rivers receive credit even when the answer lists them in a different order without making a contradictory explicit ordinal claim."
+  }
+]

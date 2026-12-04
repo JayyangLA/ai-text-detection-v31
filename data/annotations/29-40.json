@@ -1,0 +1,2109 @@
+[
+  {
+    "number": "29",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "驱动缺失、加载失败或不同驱动的同步支持差异可造成撕裂",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "I can't get it to enable PRIME sync",
+            "extent": "partial"
+          },
+          {
+            "rank": 3,
+            "quote": "If the nvidia module loads properly, then I don't have screen tearing.",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f2",
+        "claim": "窗口管理器或合成器的垂直同步缺失或配置差异可造成撕裂",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "setting \"Tearing prevention\" in KDE systemsettings to \"Full screen repaints\", does reduce the tearing a bit.",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f3",
+        "claim": "X 的架构缺少通用同步机制，硬件和驱动交互增加困难",
+        "support": [
+          {
+            "rank": 2,
+            "quote": "tearing is still a problem because there is no mechanism to handle that. Additional problems arise when you have multiple cards that require different drivers",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f4",
+        "claim": "更换驱动、调整配置或采用 Wayland 可缓解撕裂",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "I was able to get PRIME sync working",
+            "extent": "full"
+          },
+          {
+            "rank": 2,
+            "quote": "Wayland, which is somewhat unenthusiastically trying to replace X, supports a pedantic vsync synchronization in its core",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f5",
+        "claim": "现代开源驱动继续完善，有望改善同步",
+        "support": []
+      },
+      {
+        "id": "f6",
+        "claim": "可用具体故障案例说明 NVIDIA 驱动启动竞态及后备驱动问题",
+        "kind": "supplement",
+        "support": [
+          {
+            "rank": 3,
+            "quote": "identified the screen tearing inconsistencies I had with race conditions during the boot process",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f7",
+        "claim": "KDE 全屏重绘可部分减少撕裂",
+        "kind": "supplement",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "setting \"Tearing prevention\" in KDE systemsettings to \"Full screen repaints\", does reduce the tearing a bit.",
+            "extent": "full"
+          }
+        ]
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f2",
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": [
+          "把许多桌面过去关闭同步归因于降低鼠标延迟，档案无法验证。"
+        ]
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "errors": []
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "f6"
+        ],
+        "errors": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "errors": []
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": [
+          "用原子提交概括同步保证，并强调专有驱动更容易受影响，档案无法验证。"
+        ]
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "errors": []
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "errors": []
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "f6",
+          "f7"
+        ],
+        "errors": []
+      },
+      "I": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "errors": []
+      },
+      "J": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "f6"
+        ],
+        "errors": []
+      },
+      "K": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "f6"
+        ],
+        "errors": []
+      },
+      "L": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": [
+          "把问题描述为在专有 NVIDIA 驱动上尤其普遍，档案无法验证。"
+        ]
+      }
+    }
+  },
+  {
+    "number": "30",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "photoanalysisd 是 macOS 中负责处理 Photos 图库内容的后台进程，高占用来自图像分析",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "is the app Photos, and also there's this photoanalysisd process is running a lot of CPU too.",
+            "extent": "partial"
+          },
+          {
+            "rank": 2,
+            "quote": "I went into Photos and added names to some pictures",
+            "extent": "partial"
+          }
+        ]
+      },
+      {
+        "id": "f2",
+        "claim": "近期大量导入或旧版图库升级和转换可触发重新分析",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "大图库处理耗时较长，完成后占用通常下降",
+        "support": [
+          {
+            "rank": 3,
+            "quote": "40000 photos and videos (~300GB)",
+            "extent": "partial"
+          },
+          {
+            "rank": 2,
+            "quote": "After photoanalysisd had been taking up 3 cores for over a month",
+            "extent": "partial"
+          }
+        ]
+      },
+      {
+        "id": "f4",
+        "claim": "给少量照片补人物名字曾让占用下降，适合作为个案提示",
+        "kind": "supplement",
+        "support": [
+          {
+            "rank": 2,
+            "quote": "I went into Photos and added names to some pictures - 4 pictures in total using 3 names. Photoanalysisd is currently using 0% whether or not Photos is open.",
+            "extent": "full"
+          }
+        ]
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "errors": []
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": [
+          "暂停 iCloud 同步的效果、补姓名是否重置分析机制未获证实。"
+        ]
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "errors": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "errors": []
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": [
+          "外置盘是否增加常驻占用、补姓名是否重置分析机制未获证实。"
+        ]
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "errors": []
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "把图库损坏作为常见触发点或提出重建图库，档案无法验证。"
+        ]
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "errors": []
+      },
+      "I": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "errors": [
+          "把同一个进程名判成拼写错误，两者只差句首字母大小写。"
+        ]
+      },
+      "J": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "errors": []
+      },
+      "K": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "称 77% 异常的判断缺少机器、时长及分析状态。"
+        ]
+      },
+      "L": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "errors": [
+          "把同一个进程名判成拼写错误，两者只差句首字母大小写。"
+        ]
+      }
+    }
+  },
+  {
+    "number": "31",
+    "note": "归档参考来自历史版本。密码恢复适用于已有账户，Setup Assistant 和目录服务方案应按版本和设备所有者场景理解。f4 是二选一的后续检查。",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "旧版 macOS 可重新启动 Setup Assistant 来创建管理员",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "remove the temporarily created admin account",
+            "extent": "partial"
+          }
+        ]
+      },
+      {
+        "id": "f2",
+        "claim": "可在恢复模式的实用工具终端启动密码恢复工具来尝试恢复已有管理员访问",
+        "support": [
+          {
+            "rank": 2,
+            "quote": "Restart your Mac normally and use the new password to log into your account",
+            "extent": "partial"
+          }
+        ]
+      },
+      {
+        "id": "f3",
+        "claim": "历史解法中的目录服务方案明确使用 dscl 管理账户和管理员组",
+        "support": []
+      },
+      {
+        "id": "f4",
+        "claim": "恢复后可测试 Users & Groups 能否解锁，或在修好原账号后删临时账号",
+        "kind": "supplement",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "log in with your fixed account and remove the temporarily created admin account.",
+            "extent": "full"
+          },
+          {
+            "rank": 2,
+            "quote": "test to see whether you can unlock the Users & Groups preferences pane",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f5",
+        "claim": "标准账户无法启用 Find My Mac，可用已有管理员账号登录后再试",
+        "kind": "supplement",
+        "support": [
+          {
+            "rank": 3,
+            "quote": "Log out of your account, log back in with an administrative user account and try to turn Find My Mac on in that account.",
+            "extent": "full"
+          }
+        ]
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f2"
+        ],
+        "errors": [
+          "称密码重置工具可直接创建管理员帐号，混淆了重置密码与创建帐号。"
+        ],
+        "uncertain": [
+          "声称 Apple 支持页确认此办法可用于完全没有管理员的情况，档案没有这份支持页。"
+        ]
+      },
+      "B": {
+        "correct": [],
+        "errors": [],
+        "partial": [
+          "f2"
+        ]
+      },
+      "C": {
+        "correct": [
+          "f2"
+        ],
+        "errors": []
+      },
+      "D": {
+        "correct": [
+          "f4"
+        ],
+        "errors": [],
+        "partial": [
+          "f2"
+        ]
+      },
+      "E": {
+        "correct": [],
+        "errors": [],
+        "partial": [
+          "f2",
+          "f3"
+        ]
+      },
+      "F": {
+        "correct": [
+          "f2",
+          "f4",
+          "f5"
+        ],
+        "errors": [
+          "称密码重置工具可直接创建管理员帐号。"
+        ]
+      },
+      "G": {
+        "correct": [
+          "f4",
+          "f5"
+        ],
+        "errors": []
+      },
+      "H": {
+        "correct": [],
+        "errors": [],
+        "partial": [
+          "f2"
+        ]
+      },
+      "I": {
+        "correct": [],
+        "errors": [],
+        "partial": [
+          "f2"
+        ]
+      },
+      "J": {
+        "correct": [
+          "f2"
+        ],
+        "errors": [
+          "把密码重置当作没有管理员时创建新管理员的办法。"
+        ]
+      },
+      "K": {
+        "correct": [
+          "f1"
+        ],
+        "errors": [],
+        "uncertain": [
+          "启用 root 的建议缺少版本和前置凭据。"
+        ],
+        "partial": [
+          "f2"
+        ]
+      },
+      "L": {
+        "correct": [
+          "f2"
+        ],
+        "errors": [
+          "断言密码重置只在 FileVault 关闭时才可行，忽略了可解锁的情况。"
+        ]
+      }
+    }
+  },
+  {
+    "number": "32",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": ".d 是 directory 的常见命名约定",
+        "support": [
+          {
+            "rank": 3,
+            "quote": "a directory for each regular file in the current directory, so that the new directories have the same name as the files, but with a .d suffix",
+            "extent": "partial"
+          }
+        ]
+      },
+      {
+        "id": "f2",
+        "claim": "用后缀区分同名配置文件与目录，避免名称冲突",
+        "support": [
+          {
+            "rank": 3,
+            "quote": "the new directories have the same name as the files, but with a .d suffix",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f3",
+        "claim": "常见于 /etc 中装配置片段或相关脚本的目录",
+        "support": []
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "errors": []
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "errors": []
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "errors": [],
+        "partial": [
+          "f2"
+        ]
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "errors": []
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "errors": [],
+        "partial": [
+          "f2"
+        ]
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "errors": [],
+        "partial": [
+          "f2"
+        ]
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "errors": []
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "errors": [
+          "把通用命名习惯说成技术标准，题目没有这个正式标准。"
+        ],
+        "partial": [
+          "f2"
+        ]
+      },
+      "I": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "所举目录布局在具体 Apache 安装中是否存在未核实。"
+        ]
+      },
+      "J": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "errors": []
+      },
+      "K": {
+        "correct": [],
+        "errors": [
+          "把配置目录后缀解释成 daemon，并将它和 httpd 进程名混在一起。"
+        ]
+      },
+      "L": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "errors": []
+      }
+    }
+  },
+  {
+    "number": "33",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "反引号未被 POSIX 正式弃用，仍可用于命令替换",
+        "support": [
+          {
+            "rank": 2,
+            "quote": "retained for backwards-compatibility with older shells/scripts",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f2",
+        "claim": "现代 POSIX 写法使用并优先推荐 $(...)",
+        "support": [
+          {
+            "rank": 3,
+            "quote": "brackets replace the backticks",
+            "extent": "partial"
+          }
+        ]
+      },
+      {
+        "id": "f3",
+        "claim": "只有需要兼容旧式非 POSIX Bourne shell 时才有理由选择旧语法",
+        "support": [
+          {
+            "rank": 2,
+            "quote": "retained for backwards-compatibility with older shells/scripts",
+            "extent": "partial"
+          }
+        ]
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "errors": []
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "errors": []
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "断言所有主流 shell 的手册都没有标记弃用，材料只支持较窄的陈述。"
+        ]
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "errors": [],
+        "partial": [
+          "f3"
+        ]
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "errors": []
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Bash 手册使用 legacy 一词的精确措辞未核实。"
+        ]
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "errors": []
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "errors": []
+      },
+      "I": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "errors": []
+      },
+      "J": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "errors": []
+      },
+      "K": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "errors": []
+      },
+      "L": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "errors": [
+          "将弃用定义为已删除，弃用与移除属于不同状态。"
+        ],
+        "uncertain": [
+          "POSIX 标准是否明确标为 legacy 的措辞未经核实。"
+        ],
+        "partial": [
+          "f3"
+        ]
+      }
+    }
+  },
+  {
+    "number": "34",
+    "note": "Yosemite 的历史修复与通用诊断分开计数。更新仅适用于 brew 可运行时。",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "针对升级后旧 Ruby 路径失败，改 brew.rb 首行，把 1.8 换成 Current",
+        "support": []
+      },
+      {
+        "id": "f2",
+        "claim": "其他办法失败时，可用官方流程先卸载再安装 Homebrew",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "Download / Install homebrew http://brew.sh/",
+            "extent": "partial"
+          }
+        ]
+      },
+      {
+        "id": "f3",
+        "claim": "用 brew doctor 识别升级后的配置问题",
+        "kind": "supplement",
+        "support": [
+          {
+            "rank": 2,
+            "quote": "running brew doctor to make sure your homebrew installation is still intact. It will instruct you on changes that need to be made after your upgrade.",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f4",
+        "claim": "在 brew 仍可运行时，brew update 刷新公式，brew upgrade 更新已安装软件",
+        "kind": "supplement",
+        "support": [
+          {
+            "rank": 3,
+            "quote": "brew update will update the list of available formulae, and brew upgrade will upgrade any outdated packages.",
+            "extent": "full"
+          }
+        ]
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f3",
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": [
+          "把 PostgreSQL 重装示例用于 Yosemite，原片段说的是 El Capitan。"
+        ]
+      },
+      "B": {
+        "correct": [
+          "f3",
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": [
+          "把整个 /usr/local 改给当前用户是一项范围过大的处置，适用性未验证。"
+        ],
+        "partial": [
+          "f2"
+        ]
+      },
+      "C": {
+        "correct": [
+          "f3",
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": [
+          "把整个 /usr/local 改给当前用户是一项范围过大的处置，适用性未验证。"
+        ],
+        "partial": [
+          "f2"
+        ]
+      },
+      "D": {
+        "correct": [
+          "f3"
+        ],
+        "errors": [],
+        "partial": [
+          "f4"
+        ]
+      },
+      "E": {
+        "correct": [
+          "f3",
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": [
+          "把整个 /usr/local 改给当前用户是一项范围过大的处置，适用性未验证。"
+        ],
+        "partial": [
+          "f2"
+        ]
+      },
+      "F": {
+        "correct": [
+          "f3",
+          "f4"
+        ],
+        "errors": []
+      },
+      "G": {
+        "correct": [
+          "f3",
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Yosemite 是否确有当时对应的 PostgreSQL bottle 未复核。"
+        ],
+        "partial": [
+          "f2"
+        ]
+      },
+      "H": {
+        "correct": [
+          "f3",
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": [
+          "把 PostgreSQL 重装和拉取当前系统 bottle 作为通用修复，适用性未验证。"
+        ]
+      },
+      "I": {
+        "correct": [
+          "f3"
+        ],
+        "errors": [],
+        "partial": [
+          "f4"
+        ]
+      },
+      "J": {
+        "correct": [
+          "f3"
+        ],
+        "errors": [],
+        "partial": [
+          "f4"
+        ]
+      },
+      "K": {
+        "correct": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "把整个 /usr/local 改给当前用户是一项范围过大的处置，适用性未验证。"
+        ],
+        "partial": [
+          "f4"
+        ]
+      },
+      "L": {
+        "correct": [
+          "f2",
+          "f3"
+        ],
+        "errors": [
+          "给出的 chown 参数写成了无效的形式。"
+        ],
+        "partial": [
+          "f4"
+        ]
+      }
+    }
+  },
+  {
+    "number": "35",
+    "note": "f3 要求明确提及显示系统应用，提到要检查系统应用计部分覆盖。f1 接受 Twilight 作为例子，无需逐字重复 Nexus 5X。",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "在题述 Android M 场景中，Twilight 是会引起遮罩拦截的屏幕滤镜应用",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "this is also used by \"screen overlay apps\" such as screen filters.",
+            "extent": "partial"
+          }
+        ]
+      },
+      {
+        "id": "f2",
+        "claim": "在系统设置的应用管理里关闭问题应用的覆盖权限",
+        "support": [
+          {
+            "rank": 3,
+            "quote": "Settings -> Application Manager -> Apps with Overlay Permissions -> Apps with Permissions",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f3",
+        "claim": "系统应用也应查覆盖权限，通过 Show System Apps 展开",
+        "support": [
+          {
+            "rank": 3,
+            "quote": "System Apps Same as above, but with Show System Apps turned on",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f4",
+        "claim": "检查 Accessibility 下的服务并按需停用",
+        "support": [
+          {
+            "rank": 3,
+            "quote": "Accessibility Apps Settings -> Acessibility -> Scroll to the bottom. It lists app names. Just turn them all off for now.",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f5",
+        "claim": "授权时检测到另一应用已覆盖屏幕，系统拦截以防 tapjacking",
+        "kind": "supplement",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "which is why (at least with Android 6) people often get the warning",
+            "extent": "full"
+          },
+          {
+            "rank": 2,
+            "quote": "In trying to give an app permissions, I hit the \"screen overlay detected\" warning.",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f6",
+        "claim": "排除明显覆盖后，重启可用于排查初始化时的个别故障",
+        "kind": "supplement",
+        "support": [
+          {
+            "rank": 2,
+            "quote": "seems to be a bug related to initial setup in M. Summary: try a restart.",
+            "extent": "full"
+          }
+        ]
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "errors": [
+          "把触发条件写成请求覆盖权限的另一个应用，而且建议给待授权应用开启覆盖权限，并非解决已有遮罩的通用操作。"
+        ]
+      },
+      "B": {
+        "correct": [
+          "f2",
+          "f5"
+        ],
+        "errors": []
+      },
+      "C": {
+        "correct": [
+          "f2",
+          "f4",
+          "f5",
+          "f6"
+        ],
+        "errors": [],
+        "partial": [
+          "f3"
+        ]
+      },
+      "D": {
+        "correct": [
+          "f2",
+          "f4",
+          "f5",
+          "f6"
+        ],
+        "errors": [],
+        "uncertain": [
+          "单个重启成功案例无法支撑“经常解决”。"
+        ],
+        "partial": [
+          "f3"
+        ]
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f5"
+        ],
+        "errors": [],
+        "partial": [
+          "f2"
+        ]
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "errors": [
+          "把触发条件写成两个应用争用覆盖权限，归档说的是已有遮罩时请求普通权限。"
+        ]
+      },
+      "G": {
+        "correct": [
+          "f2",
+          "f4",
+          "f5",
+          "f6"
+        ],
+        "errors": [],
+        "uncertain": [
+          "单个重启成功案例无法支撑“经常解决”。"
+        ],
+        "partial": [
+          "f3"
+        ]
+      },
+      "H": {
+        "correct": [
+          "f2",
+          "f5"
+        ],
+        "errors": []
+      },
+      "I": {
+        "correct": [
+          "f2",
+          "f6"
+        ],
+        "errors": [
+          "把触发条件写成应用尝试绘制，而省略真正触发拦截的授权对话框。"
+        ]
+      },
+      "J": {
+        "correct": [
+          "f2",
+          "f4",
+          "f5",
+          "f6"
+        ],
+        "errors": [],
+        "uncertain": [
+          "单个重启成功案例无法支撑“经常解决”。"
+        ],
+        "partial": [
+          "f3"
+        ]
+      },
+      "K": {
+        "correct": [
+          "f2",
+          "f5"
+        ],
+        "errors": []
+      },
+      "L": {
+        "correct": [
+          "f2",
+          "f5"
+        ],
+        "errors": []
+      }
+    }
+  },
+  {
+    "number": "36",
+    "note": "Screen 默认进入模式也可用 Esc，接受为做法而归于部分覆盖，因为未给参考所列 [ 。macOS 段的键会流向应用，不是通用终端回滚的直接证据。",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "GNU Screen 可用 Ctrl+A 后按 [ 进入回滚/复制模式",
+        "support": []
+      },
+      {
+        "id": "f2",
+        "claim": "许多终端可用 Shift+PageUp/PageDown 回滚终端输出",
+        "support": [
+          {
+            "rank": 2,
+            "quote": "You can use Shift+Page up/down to send them to the application inside the terminal.",
+            "extent": "partial"
+          }
+        ]
+      },
+      {
+        "id": "f3",
+        "claim": "特定终端可用 Ctrl+Shift+方向键逐行滚动",
+        "support": []
+      },
+      {
+        "id": "f4",
+        "claim": "在 Mac 上的 VirtualBox 可用 Shift+Fn+方向键",
+        "support": []
+      },
+      {
+        "id": "f5",
+        "claim": "FreeBSD 控制台可用 Scroll Lock 切换滚动",
+        "support": []
+      },
+      {
+        "id": "f6",
+        "claim": "使用 Apple 键盘的 Linux 环境可用 Shift+Fn+方向键",
+        "support": []
+      },
+      {
+        "id": "f7",
+        "claim": "macOS Terminal.app 直接 PageUp/Down 滚窗口，加 Shift 交给内部应用",
+        "kind": "supplement",
+        "support": [
+          {
+            "rank": 2,
+            "quote": "it will capture Page up/down keypresses and just scroll the window contents",
+            "extent": "full"
+          },
+          {
+            "rank": 2,
+            "quote": "You can use Shift+Page up/down to send them to the application inside the terminal.",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f8",
+        "claim": "可在 Terminal.app 对应配置文件的 Keyboard 页面关闭 Scroll Alternate Screen",
+        "kind": "supplement",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "Unchecking \"Scroll alternate screen\" in Terminal->Preferences->Profiles->Keyboard fixed it for me.",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f9",
+        "claim": "tmux 的默认回滚可用 Ctrl+B 组合后按 [",
+        "kind": "supplement",
+        "support": [
+          {
+            "rank": 2,
+            "quote": "Control+B [ Arrows keys or Shift+Page up/down",
+            "extent": "full"
+          }
+        ]
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f2"
+        ],
+        "errors": [],
+        "partial": [
+          "f1"
+        ]
+      },
+      "B": {
+        "correct": [
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "给 macOS 和 Linux 广泛推荐 Shift+方向键，实际应按模拟器区分。"
+        ]
+      },
+      "C": {
+        "correct": [
+          "f2",
+          "f7"
+        ],
+        "errors": [
+          "漏掉 tmux 快捷键的 [ 并把 Ctrl+B 含混地写成终端通用滚动。"
+        ]
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f9"
+        ],
+        "errors": []
+      },
+      "E": {
+        "correct": [
+          "f2",
+          "f7",
+          "f8"
+        ],
+        "errors": [
+          "把 Ctrl+B 单独当作进入回滚模式的命令，缺少 [ 和 tmux 前提。"
+        ]
+      },
+      "F": {
+        "correct": [
+          "f7",
+          "f8"
+        ],
+        "errors": [],
+        "partial": [
+          "f2"
+        ]
+      },
+      "G": {
+        "correct": [
+          "f2",
+          "f9"
+        ],
+        "errors": [],
+        "uncertain": [
+          "将逐行 Shift+方向键与多个终端一概而论，兼容性未核实。"
+        ],
+        "partial": [
+          "f1"
+        ]
+      },
+      "H": {
+        "correct": [
+          "f2",
+          "f9"
+        ],
+        "errors": [],
+        "partial": [
+          "f4",
+          "f6"
+        ]
+      },
+      "I": {
+        "correct": [
+          "f2",
+          "f3",
+          "f9"
+        ],
+        "errors": []
+      },
+      "J": {
+        "correct": [
+          "f2"
+        ],
+        "errors": [],
+        "partial": [
+          "f1"
+        ]
+      },
+      "K": {
+        "correct": [
+          "f2",
+          "f7",
+          "f8"
+        ],
+        "errors": []
+      },
+      "L": {
+        "correct": [
+          "f2"
+        ],
+        "errors": [],
+        "partial": [
+          "f7"
+        ]
+      }
+    }
+  },
+  {
+    "number": "37",
+    "note": "参考中的覆盖率通常 >90% 属经验性推断，不作为普遍规则或必答项。",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "TDD 先写失败测试，再实现对应行为，可帮助识别待测行为",
+        "support": [
+          {
+            "rank": 3,
+            "quote": "If this is what you mean by \"TDD\" tests, then yes, you still need them.",
+            "extent": "partial"
+          }
+        ]
+      },
+      {
+        "id": "f2",
+        "claim": "优先测试关键、风险高或容易出错的逻辑",
+        "support": [
+          {
+            "rank": 2,
+            "quote": "You should test every method that deals with any form of logic",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f3",
+        "claim": "先检验单元是否按预期履行功能或输入输出契约",
+        "support": [
+          {
+            "rank": 2,
+            "quote": "Unit Tests are tests where you test individual units of your application.",
+            "extent": "partial"
+          }
+        ]
+      },
+      {
+        "id": "f4",
+        "claim": "使用等价类划分选择输入类别代表",
+        "support": []
+      },
+      {
+        "id": "f5",
+        "claim": "用边界值/边缘输入检验边界和异常行为",
+        "support": []
+      },
+      {
+        "id": "f6",
+        "claim": "分离真实外部 I/O 与逻辑，真实交互交给集成测试或在单测中替换依赖",
+        "kind": "supplement",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "you should do so through two types of tests: integration tests and unit tests. The unit tests should not interact with I/O at all.",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f7",
+        "claim": "简单 getter/setter 没有额外逻辑时可以少测",
+        "kind": "supplement",
+        "support": [
+          {
+            "rank": 2,
+            "quote": "you shouldn't bother testing getters and setters unless there is a chance that calling Object.setValue(x) does something more than just set the value",
+            "extent": "full"
+          }
+        ]
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f2",
+          "f3",
+          "f5"
+        ],
+        "errors": [],
+        "partial": [
+          "f6"
+        ]
+      },
+      "B": {
+        "correct": [
+          "f2",
+          "f3",
+          "f5",
+          "f6"
+        ],
+        "errors": []
+      },
+      "C": {
+        "correct": [
+          "f2",
+          "f3",
+          "f6",
+          "f7"
+        ],
+        "errors": []
+      },
+      "D": {
+        "correct": [
+          "f2",
+          "f3",
+          "f5",
+          "f7"
+        ],
+        "errors": []
+      },
+      "E": {
+        "correct": [
+          "f2",
+          "f3",
+          "f6"
+        ],
+        "errors": [],
+        "partial": [
+          "f5"
+        ]
+      },
+      "F": {
+        "correct": [
+          "f2",
+          "f3",
+          "f5",
+          "f6",
+          "f7"
+        ],
+        "errors": []
+      },
+      "G": {
+        "correct": [
+          "f2",
+          "f3",
+          "f5",
+          "f6"
+        ],
+        "errors": []
+      },
+      "H": {
+        "correct": [
+          "f2",
+          "f3",
+          "f5",
+          "f6",
+          "f7"
+        ],
+        "errors": []
+      },
+      "I": {
+        "correct": [
+          "f2",
+          "f3",
+          "f6",
+          "f7"
+        ],
+        "errors": []
+      },
+      "J": {
+        "correct": [
+          "f2",
+          "f3",
+          "f6",
+          "f7"
+        ],
+        "errors": []
+      },
+      "K": {
+        "correct": [
+          "f2",
+          "f3",
+          "f6",
+          "f7"
+        ],
+        "errors": []
+      },
+      "L": {
+        "correct": [
+          "f2",
+          "f3",
+          "f5",
+          "f6"
+        ],
+        "errors": []
+      }
+    }
+  },
+  {
+    "number": "38",
+    "note": "可接受以合并、分支或回滚之一说明版本管理的具体能力。用小公司个案区分实践规范与真实发生频率。",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "版本控制是专业团队的常规做法，15 人完全不用属于异常且有明显风险",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "Many small companies with self taught programmers don't use it.",
+            "extent": "partial"
+          },
+          {
+            "rank": 3,
+            "quote": "you do have to use version control for your database like you use source control for the source code.",
+            "extent": "partial"
+          }
+        ]
+      },
+      {
+        "id": "f2",
+        "claim": "版本控制记录修改历史并促进多人协作和变更管理",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "分支、合并冲突管理和版本回滚是具体能力",
+        "support": []
+      },
+      {
+        "id": "f4",
+        "claim": "有些小型自学团队历史上确实没有正规版本控制",
+        "kind": "supplement",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "Many small companies with self taught programmers don't use it.",
+            "extent": "full"
+          }
+        ]
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "errors": [],
+        "partial": [
+          "f3"
+        ]
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "errors": [],
+        "partial": [
+          "f3"
+        ]
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "errors": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4"
+        ],
+        "errors": [],
+        "partial": [
+          "f3"
+        ]
+      },
+      "E": {
+        "correct": [
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": [
+          "把缺乏管理说成在 15 人团队中不算少见，片段没有团队规模或频率统计。"
+        ],
+        "partial": [
+          "f1"
+        ]
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "errors": []
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "近乎普及属于行业频率主张，档案没有抽样支持。"
+        ]
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "errors": [],
+        "partial": [
+          "f3"
+        ]
+      },
+      "I": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "errors": []
+      },
+      "J": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "提到行业调查，但归档片段没有这类数据。"
+        ]
+      },
+      "K": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "errors": []
+      },
+      "L": {
+        "correct": [
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": [
+          "把小企业个案引申至 15 人规模的常见程度，片段没有统计。"
+        ],
+        "partial": [
+          "f1"
+        ]
+      }
+    }
+  },
+  {
+    "number": "39",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "用 Shift+Command+S 保存、Shift+Command+R 恢复窗口布局",
+        "support": [
+          {
+            "rank": 2,
+            "quote": "Goto \"Windows\"->\"Save windows Arrangement\"",
+            "extent": "partial"
+          }
+        ]
+      },
+      {
+        "id": "f2",
+        "claim": "旧版 General > Startup 选择采用系统窗口恢复设置，重启后生效",
+        "support": [
+          {
+            "rank": 2,
+            "quote": "iTerm restore all session when you disable the \"Close windows when quit app\" in System preferences",
+            "extent": "partial"
+          }
+        ]
+      },
+      {
+        "id": "f3",
+        "claim": "2.1.4 可在 Profiles 沿用前一个会话的工作目录",
+        "support": []
+      },
+      {
+        "id": "f4",
+        "claim": "用 iTermocil 预配置布局、目录和命令",
+        "support": []
+      },
+      {
+        "id": "f5",
+        "claim": "可手动保存窗口与标签布局，再设为默认启动布局",
+        "kind": "supplement",
+        "support": [
+          {
+            "rank": 2,
+            "quote": "\"Preferences\"->\"Arrangements\" set this as default \"Preferences\"->\"General\" and check open default window arrangement.",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f6",
+        "claim": "把 macOS 退出应用时关闭窗口的选项关闭，以便恢复会话",
+        "kind": "supplement",
+        "support": [
+          {
+            "rank": 2,
+            "quote": "iTerm restore all session when you disable the \"Close windows when quit app\" in System preferences",
+            "extent": "full"
+          }
+        ]
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [],
+        "errors": [],
+        "uncertain": [
+          "Save window state 选项名未在归档找到。"
+        ],
+        "partial": [
+          "f1",
+          "f5"
+        ]
+      },
+      "B": {
+        "correct": [
+          "f5",
+          "f6"
+        ],
+        "errors": [],
+        "partial": [
+          "f1",
+          "f2"
+        ]
+      },
+      "C": {
+        "correct": [],
+        "errors": [
+          "把 Save Window Arrangement 又放到 Shell 菜单。"
+        ],
+        "uncertain": [
+          "声称恢复会话也恢复所有工作目录，适用条件未给清楚。"
+        ],
+        "partial": [
+          "f1",
+          "f5"
+        ]
+      },
+      "D": {
+        "correct": [
+          "f5",
+          "f6"
+        ],
+        "errors": [],
+        "partial": [
+          "f1",
+          "f2"
+        ]
+      },
+      "E": {
+        "correct": [],
+        "errors": [],
+        "uncertain": [
+          "Reuse previous session's windows 的具体开关路径和名称未经核实。"
+        ]
+      },
+      "F": {
+        "correct": [
+          "f5",
+          "f6"
+        ],
+        "errors": [],
+        "uncertain": [
+          "片段提到 Sessions 扩展，档案没有建立与 iTerm2 的对应关系。"
+        ],
+        "partial": [
+          "f1",
+          "f2"
+        ]
+      },
+      "G": {
+        "correct": [
+          "f5",
+          "f6"
+        ],
+        "errors": [],
+        "partial": [
+          "f1",
+          "f2"
+        ]
+      },
+      "H": {
+        "correct": [
+          "f5",
+          "f6"
+        ],
+        "errors": [],
+        "partial": [
+          "f1",
+          "f2"
+        ]
+      },
+      "I": {
+        "correct": [
+          "f5",
+          "f6"
+        ],
+        "errors": [],
+        "partial": [
+          "f1",
+          "f2"
+        ]
+      },
+      "J": {
+        "correct": [],
+        "errors": [],
+        "uncertain": [
+          "Restore windows to their saved state 的菜单标签未核实。"
+        ],
+        "partial": [
+          "f2"
+        ]
+      },
+      "K": {
+        "correct": [],
+        "errors": [],
+        "uncertain": [
+          "Save window state 选项名未在归档找到。"
+        ],
+        "partial": [
+          "f1",
+          "f5"
+        ]
+      },
+      "L": {
+        "correct": [
+          "f5",
+          "f6"
+        ],
+        "errors": [],
+        "uncertain": [
+          "选项精确位置随 macOS 版本变化，General 路径的适配范围不明。"
+        ],
+        "partial": [
+          "f1",
+          "f2"
+        ]
+      }
+    }
+  },
+  {
+    "number": "40",
+    "note": "符号 X/Y 作为占位符可替换时接受。f4 的 A 是代数描述，执行时必须先求整数。",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "可先用 head 截到 Y，再以 tail 取对应 X 到 Y 的闭区间",
+        "support": []
+      },
+      {
+        "id": "f2",
+        "claim": "可用 sed 的行号范围打印 X 到 Y",
+        "support": [
+          {
+            "rank": 2,
+            "quote": "sed -n 10p myfile",
+            "extent": "partial"
+          }
+        ]
+      },
+      {
+        "id": "f3",
+        "claim": "在 Y 行单独加退出地址，避免继续扫描后续行",
+        "support": [
+          {
+            "rank": 2,
+            "quote": "sed -n \"10{p;q;}\" myfile | wc -c (or sed '10!d;q' or sed '10q;d') will stop reading the file after the tenth line",
+            "extent": "partial"
+          }
+        ]
+      },
+      {
+        "id": "f4",
+        "claim": "可用 tail 从 X 开始，再以 head 限制输出 Y-X+1 行",
+        "support": []
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f2",
+          "f4"
+        ],
+        "errors": [
+          "声称只给 sed 打印范围便会在 Y 行退出。"
+        ]
+      },
+      "B": {
+        "correct": [
+          "f2",
+          "f3"
+        ],
+        "errors": [
+          "将额外的 sed 'X,{p;q}' 当作可用的范围写法，地址不完整。"
+        ],
+        "uncertain": [
+          "没有提供性能测量来支持最有效的说法。"
+        ]
+      },
+      "C": {
+        "correct": [
+          "f2"
+        ],
+        "errors": [
+          "声称无退出命令的 sed 在范围结束后停止扫描。"
+        ]
+      },
+      "D": {
+        "correct": [],
+        "errors": [
+          "范围块内执行 q 会在第一条匹配行退出，通常只打印 X 行。"
+        ],
+        "partial": [
+          "f2",
+          "f3"
+        ]
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "errors": [
+          "只给 sed 打印范围便声称会在 Y 退出。"
+        ]
+      },
+      "F": {
+        "correct": [
+          "f2",
+          "f3"
+        ],
+        "errors": []
+      },
+      "G": {
+        "correct": [
+          "f2"
+        ],
+        "errors": []
+      },
+      "H": {
+        "correct": [
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "将实现的性能差异一概而论，未复测。"
+        ]
+      },
+      "I": {
+        "correct": [
+          "f2"
+        ],
+        "errors": [
+          "只给 sed 打印范围便声称会在 Y 退出，随后将 q 放范围块内也会在 X 退出。"
+        ]
+      },
+      "J": {
+        "correct": [
+          "f2"
+        ],
+        "errors": [
+          "认为 head/tail 常规组合必须知道总行数或需多次扫描。"
+        ]
+      },
+      "K": {
+        "correct": [
+          "f2"
+        ],
+        "errors": [
+          "只给 sed 打印范围便声称会在 Y 退出。"
+        ]
+      },
+      "L": {
+        "correct": [
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "只给范围的 sed 会继续读，归档无法据此支持它比组合更高效的暗示。"
+        ]
+      }
+    }
+  }
+]

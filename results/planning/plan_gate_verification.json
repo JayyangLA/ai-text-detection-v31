@@ -1,0 +1,105 @@
+{
+  "archive_rows_checked": 440,
+  "by_archive": {
+    "ASQA original P": {
+      "total": 40,
+      "plan_used": 40,
+      "valid_outside_target_words": 25
+    },
+    "ASQA original RP": {
+      "total": 40,
+      "plan_used": 40,
+      "valid_outside_target_words": 31
+    },
+    "LFRQA original S": {
+      "total": 80,
+      "plan_used": 78,
+      "valid_outside_target_words": 38,
+      "invalid_plan_fallback": 2
+    },
+    "LFRQA added S": {
+      "total": 80,
+      "plan_used": 80,
+      "valid_outside_target_words": 35
+    },
+    "ASQA DeepSeek original S": {
+      "total": 40,
+      "plan_used": 40,
+      "valid_outside_target_words": 33
+    },
+    "ASQA added S": {
+      "total": 80,
+      "plan_used": 80,
+      "valid_outside_target_words": 64
+    },
+    "ASQA DeepSeek SR": {
+      "total": 80,
+      "plan_used": 80,
+      "valid_outside_target_words": 58
+    }
+  },
+  "invalid_forwarded": [
+    {
+      "cohort": "LFRQA original S",
+      "qid": "technology-forum-test-239",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 1729,
+      "condition": "S",
+      "validation": {
+        "parse_status": "invalid",
+        "errors": [
+          "invalid_json"
+        ],
+        "content_word_count": null,
+        "within_target_words": null,
+        "finish_reason": "stop",
+        "semantic_truth_verified": false,
+        "forward_raw": true
+      },
+      "raw_plan_forwarded_in_b3": true,
+      "b31_disposition": "invalid_plan_fallback",
+      "b3_output": "formal/module_transfer/results/generation/LFRQA/deepseek-v4-flash-0731/S/technology-forum-test-239_1729/output.json",
+      "b3_planner_stage": "formal/module_transfer/results/generation/LFRQA/deepseek-v4-flash-0731/S/technology-forum-test-239_1729/stages/3fe744b7bdff9d535a9235cabdbc8f49eaff36b737997232f7eda759f667fd62.json",
+      "b3_writer_stage": "formal/module_transfer/results/generation/LFRQA/deepseek-v4-flash-0731/S/technology-forum-test-239_1729/stages/8cb508c1bd33dfa20bfcbd9b39175212b8b8b877e07e830876395d2272081660.json",
+      "b3_validation": "formal/module_transfer/results/generation/LFRQA/deepseek-v4-flash-0731/S/technology-forum-test-239_1729/validations/3fe744b7bdff9d535a9235cabdbc8f49eaff36b737997232f7eda759f667fd62.plan.json",
+      "plan_sha256": "e42a16b6249c3383a7c6760648b4308c46108f45efb783cce886973077936514",
+      "retrieved_ids": [],
+      "b3_payload_sha256": "b36a4bb14b276589356adc278e0db3352c01a7d6ab96e7c8b24695b12797a51d",
+      "b31_payload_sha256": "cc7660e6b4c8eae18f1114780e19b06e433c052bde3fe8ce38713e0a6fba9d2b"
+    },
+    {
+      "cohort": "LFRQA original S",
+      "qid": "technology-forum-test-1833",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 2718,
+      "condition": "S",
+      "validation": {
+        "parse_status": "invalid",
+        "errors": [
+          "invalid_json"
+        ],
+        "content_word_count": null,
+        "within_target_words": null,
+        "finish_reason": "stop",
+        "semantic_truth_verified": false,
+        "forward_raw": true
+      },
+      "raw_plan_forwarded_in_b3": true,
+      "b31_disposition": "invalid_plan_fallback",
+      "b3_output": "formal/module_transfer/results/generation/LFRQA/deepseek-v4-flash-0731/S/technology-forum-test-1833_2718/output.json",
+      "b3_planner_stage": "formal/module_transfer/results/generation/LFRQA/deepseek-v4-flash-0731/S/technology-forum-test-1833_2718/stages/1bf6ed960567f9d64c9e1f3a27c10525b2b9c17327c580b5efb793faa14befbe.json",
+      "b3_writer_stage": "formal/module_transfer/results/generation/LFRQA/deepseek-v4-flash-0731/S/technology-forum-test-1833_2718/stages/70b196f9e6aaa52eb9b8404a69d6048ef3738c2041916bacd2ec14c385eb63fd.json",
+      "b3_validation": "formal/module_transfer/results/generation/LFRQA/deepseek-v4-flash-0731/S/technology-forum-test-1833_2718/validations/1bf6ed960567f9d64c9e1f3a27c10525b2b9c17327c580b5efb793faa14befbe.plan.json",
+      "plan_sha256": "4c4de84f7412c4e6d4c6e109e8f95ddbc8bcc8e43d427e414cd8746e1667e2a2",
+      "retrieved_ids": [],
+      "b3_payload_sha256": "0ee32a39c0157f273b6d70c4010c78f7cfa1e88dbda1a5f67a8163ce8afbb4fb",
+      "b31_payload_sha256": "499de898bef8e81b2e572e4bf035a875e5e6159ec6a9b46705c0979bb487887b"
+    }
+  ],
+  "synthetic_checks": [
+    "unknown_source_id",
+    "incomplete_response",
+    "planner_failed"
+  ],
+  "api_calls": 0
+}

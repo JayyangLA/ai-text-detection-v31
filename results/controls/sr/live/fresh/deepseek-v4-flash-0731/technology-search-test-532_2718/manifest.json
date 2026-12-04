@@ -1,0 +1,11 @@
+{
+  "signature": "7ef5b0b74730e8be90e739a4fc0b308a9f3bbbd9ffc044b4efd3a111a23a2603",
+  "inputs": {
+    "mode": "live",
+    "b31_control": "SR",
+    "analysis_mode": "fresh",
+    "pair_id": "technology-search-test-532|deepseek-v4-flash-0731|2718",
+    "r_writer_request_sha256": "b4661355a216ba1ee19850459230081f2814052a00f26f735f0eb9f6d810fa4f",
+    "sr_planner_request_sha256": "f31f8afd9afe5449f417a4b2ebf03445fef6bf537baea2757dddd5684d2829aa"
+  }
+}

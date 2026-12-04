@@ -1,0 +1,535 @@
+[
+  {
+    "number": "01",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f3",
+          "f6",
+          "f7"
+        ],
+        "errors": [
+          "Presents Control+Shift+Power as an unconditional lock shortcut; it sleeps the displays, and locking depends on password settings."
+        ],
+        "uncertain": [
+          "The claimed “lock screen” toggle in both named utilities was not verified."
+        ],
+        "partial": []
+      },
+      "B": {
+        "correct": [
+          "f7"
+        ],
+        "partial": [
+          "f1"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f3",
+          "f6",
+          "f7"
+        ],
+        "errors": [
+          "Presents bare caffeinate -u as an alternative for keeping the Mac awake; the default user-active assertion is only five seconds."
+        ],
+        "uncertain": [
+          "The cited lock-hotkey example and both tools’ support for assigning such a hotkey were not verified."
+        ],
+        "partial": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f6",
+          "f7"
+        ],
+        "uncertain": [
+          "The claimed Amphetamine “lock screen” toggle was not verified."
+        ],
+        "partial": [],
+        "errors": []
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f7"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f3",
+          "f6",
+          "f7"
+        ],
+        "errors": [
+          "Presents bare caffeinate -u as an equivalent wakefulness option; its default user-active assertion lasts only five seconds."
+        ],
+        "uncertain": [
+          "Hotkey locking through both of the named utilities was not verified."
+        ],
+        "partial": []
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f5"
+        ],
+        "errors": [
+          "Claims macOS lacks a built-in way to stay awake while locked, even though system sleep controls and normal screen locking can operate independently."
+        ],
+        "partial": [],
+        "uncertain": []
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f7"
+        ],
+        "uncertain": [
+          "The exact route to the prevent-system-sleep setting under Lock Screen or Displays varies; changing lock/display timing by itself does not manage system sleep."
+        ],
+        "partial": [],
+        "errors": []
+      }
+    }
+  },
+  {
+    "number": "03",
+    "answers": {
+      "A": {
+        "correct": [
+          "f4"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "The applicability of older iTunes versions or unspecified tools depends on the device, iOS version and earlier acquisition history."
+        ]
+      },
+      "B": {
+        "correct": [
+          "f4"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "The older-iTunes workaround depends on the device, iOS version and earlier acquisition history."
+        ]
+      }
+    }
+  },
+  {
+    "number": "04",
+    "answers": {
+      "A": {
+        "correct": [
+          "f6"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [
+          "f2",
+          "f6"
+        ],
+        "errors": [
+          "Treats one wildcard certificate as covering all internal subdomains, overlooking the single-label match limit and any separate domain names."
+        ],
+        "partial": [],
+        "uncertain": []
+      },
+      "C": {
+        "correct": [
+          "f6"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [
+          "f6"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "E": {
+        "correct": [
+          "f2",
+          "f6"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "F": {
+        "correct": [
+          "f6"
+        ],
+        "partial": [
+          "f1"
+        ],
+        "errors": [],
+        "uncertain": []
+      }
+    }
+  },
+  {
+    "number": "06",
+    "answers": {
+      "A": {
+        "correct": [
+          "f4",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [
+          "Says minimized windows must be clicked to restore them, but the app-window overview also lets you restore them with the keyboard."
+        ],
+        "uncertain": [
+          "Restarting Finder as a general fix for application switching is not established in the original material."
+        ]
+      },
+      "B": {
+        "correct": [
+          "f4"
+        ],
+        "partial": [
+          "f5"
+        ],
+        "errors": [
+          "Command-Option-H hides other applications; it does not unhide all windows."
+        ],
+        "uncertain": []
+      },
+      "C": {
+        "correct": [
+          "f4",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [
+          "Says restoring a minimized window requires an additional click, although keyboard restoration is available."
+        ],
+        "uncertain": [
+          "Restarting Finder as a general fix for application switching is not established in the original material."
+        ]
+      },
+      "D": {
+        "correct": [
+          "f4"
+        ],
+        "errors": [
+          "Treats hidden and minimized windows alike when switching back to an app, although activation can show a hidden app’s windows.",
+          "Command-Option-Tab is not the standard shortcut to cycle an application’s windows."
+        ],
+        "partial": [],
+        "uncertain": []
+      },
+      "E": {
+        "correct": [
+          "f4"
+        ],
+        "partial": [
+          "f7"
+        ],
+        "errors": [
+          "Claims ordinary Mission Control shows hidden and minimized windows; these states are not both shown there as normal windows."
+        ],
+        "uncertain": []
+      },
+      "F": {
+        "correct": [
+          "f4"
+        ],
+        "partial": [
+          "f5"
+        ],
+        "errors": [
+          "Claims Option-clicking an app’s Dock icon restores all minimized windows; this is not the standard behavior of that shortcut."
+        ],
+        "uncertain": []
+      }
+    }
+  },
+  {
+    "number": "07",
+    "answers": {
+      "A": {
+        "correct": [
+          "f4",
+          "f5"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "uncertain": [
+          "Native clipboard file-transfer support depends on client and server versions and policy; the categorical lack of support was not established."
+        ],
+        "errors": []
+      },
+      "B": {
+        "correct": [
+          "f4",
+          "f5"
+        ],
+        "partial": [
+          "f2",
+          "f3"
+        ],
+        "errors": [
+          "Requires both computers to be on the same network; Remote Desktop can also work across reachable networks or through a gateway."
+        ],
+        "uncertain": []
+      },
+      "C": {
+        "correct": [
+          "f4",
+          "f5"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "The categorical claim that native clipboard file transfer is unavailable depends on client and server versions and policy."
+        ]
+      },
+      "D": {
+        "correct": [
+          "f4",
+          "f5"
+        ],
+        "partial": [
+          "f2",
+          "f3"
+        ],
+        "uncertain": [
+          "The exact Mac settings tab and Windows-visible folder label are client-version dependent."
+        ],
+        "errors": []
+      },
+      "E": {
+        "correct": [
+          "f4",
+          "f5"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "F": {
+        "correct": [
+          "f4",
+          "f5"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Support for the claimed clipboard or drag-and-drop behavior and exact settings labels depends on the Remote Desktop client version."
+        ]
+      }
+    }
+  },
+  {
+    "number": "08",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "uncertain": [
+          "The default-repository claim is ambiguous because the proposed Xfce procedure may need EPEL, which this answer also mentions."
+        ],
+        "partial": [],
+        "errors": []
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f2",
+          "f6"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "uncertain": [
+          "The bare Xfce group install assumes a repository that provides the group; EPEL availability is not stated."
+        ],
+        "partial": [],
+        "errors": []
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      }
+    }
+  },
+  {
+    "number": "09",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1"
+        ],
+        "errors": [
+          "Suggests a superseded and revoked certificate remains valid until it expires; its validity dates do not restore trust after revocation."
+        ],
+        "partial": [],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f6"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      }
+    }
+  },
+  {
+    "number": "10",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1"
+        ],
+        "partial": [
+          "f5"
+        ],
+        "errors": [
+          "Claims chmod 000 on Spotlight.app only removes the icon and preserves Command-Space. Removing all access to the app bundle can prevent the Spotlight interface from running; it is not an icon-only change."
+        ],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f5"
+        ],
+        "uncertain": [
+          "Yosemite compatibility of Hidden Bar is not demonstrated."
+        ],
+        "partial": [],
+        "errors": []
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f5"
+        ],
+        "uncertain": [
+          "Yosemite compatibility of Hidden Bar is not demonstrated."
+        ],
+        "partial": [],
+        "errors": []
+      },
+      "E": {
+        "correct": [
+          "f1"
+        ],
+        "partial": [
+          "f3",
+          "f5"
+        ],
+        "uncertain": [
+          "Recommends Vanilla without establishing a Yosemite-compatible version."
+        ],
+        "errors": []
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f5"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "uncertain": [
+          "Recommends Vanilla without establishing a Yosemite-compatible version.",
+          "Offers Command-drag as an alternative but acknowledges it may not work in Yosemite."
+        ],
+        "errors": []
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f5"
+        ],
+        "errors": [
+          "Suggests HiddenMe as a Spotlight menu bar hider, but it hides desktop icons, a different function."
+        ],
+        "partial": [],
+        "uncertain": []
+      }
+    }
+  }
+]

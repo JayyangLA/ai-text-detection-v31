@@ -1,0 +1,256 @@
+[
+  {
+    "event_id": "24|deepseek-v4-flash-0731|1729|gain|f1",
+    "evidence_status": "partial",
+    "evidence_quotes": [
+      {
+        "rank": 1,
+        "quote": "The accepted answer will open the previous directory every time you open a new tab"
+      }
+    ],
+    "plan_status": "correct",
+    "plan_quotes": [
+      "configure iTerm's preferences to set the working directory for new tabs to 'Reuse previous session's directory' (under Profiles > General > Working Directory)"
+    ],
+    "r_quote": "but that applies to new windows, not tabs.",
+    "sr_quote": "Profiles > General > Working Directory, select “Reuse previous session’s directory.” This makes every new tab (Cmd+T) inherit the current folder.",
+    "conflicting_arm": "R",
+    "note": "第 1 段只提到已采纳解法会让新标签沿用目录，没给出设置路径。Planner 以 model_knowledge 补出准确的 profile 选项，SR 实际写入；R 提到了同一选项，却误排除了新标签。"
+  },
+  {
+    "event_id": "25|deepseek-v4-flash-0731|1729|loss|f1",
+    "evidence_status": "none",
+    "evidence_quotes": [],
+    "plan_status": "absent",
+    "plan_quotes": [
+      "Exact GUI steps in XFCE settings not provided"
+    ],
+    "r_quote": "In XFCE, you can change resolution via the graphical Settings > Display panel, selecting the desired mode for your monitor.",
+    "sr_quote": "The GUI settings may vary, but these methods work reliably.",
+    "conflicting_arm": null,
+    "note": "第 1、3 段给 xrandr 或配置文件，第 2 段讲 BlueStacks 分辨率。Planner 只在 unresolved 提到图形界面步骤缺失，SR 顺着列出的命令和文件作答，省掉 R 已交代的 Settings > Display。"
+  },
+  {
+    "event_id": "25|deepseek-v4-flash-0731|2718|loss|f1",
+    "evidence_status": "none",
+    "evidence_quotes": [],
+    "plan_status": "absent",
+    "plan_quotes": [],
+    "r_quote": "In XFCE, the simplest method is to open Settings Manager → Display, select your monitor, choose the desired resolution, and apply it.",
+    "sr_quote": "In XFCE, you can change resolution by opening the display settings app",
+    "conflicting_arm": null,
+    "note": "第 1、3 段给 xrandr 或配置文件，第 2 段讲 BlueStacks。Planner 没列图形界面做法，SR 仅提 display settings，缺少 XFCE 菜单路径和选择具体分辨率的操作。"
+  },
+  {
+    "event_id": "26|deepseek-v4-flash-0731|1729|gain|f4",
+    "evidence_status": "partial",
+    "evidence_quotes": [
+      {
+        "rank": 3,
+        "quote": "The difference with an natively object oriented programming language would be calling Object_method(struct Object *object, args..) and object.method(args..)"
+      }
+    ],
+    "plan_status": "partial",
+    "plan_quotes": [
+      "which can be implemented even in non-OOP languages like C.",
+      "factors like prior experience or language choice are not addressed."
+    ],
+    "r_quote": "some programmers prefer C’s simplicity.",
+    "sr_quote": "whether it feels hard depends on your background and the language you choose",
+    "conflicting_arm": null,
+    "note": "第 3 段用 C 与原生面向对象语言的调用方式举例，没有断言语言支持改变学习或应用难度。Planner 提到 C 可以实现 OOP，在 unresolved 留下语言选择因素。SR 补上了语言选择与难度的关系。"
+  },
+  {
+    "event_id": "26|qwen3.6-plus-2026-04-02|1729|gain|f1",
+    "evidence_status": "partial",
+    "evidence_quotes": [
+      {
+        "rank": 3,
+        "quote": "Object oriented programming is different but not that different."
+      }
+    ],
+    "plan_status": "partial",
+    "plan_quotes": [
+      "OOP is considered different but not fundamentally harder, primarily involving bundling state and functions.",
+      "Some resources describe OOP concepts as dense, suggesting a potential learning curve for design principles."
+    ],
+    "r_quote": "Object-oriented programming is not inherently hard, but it represents a distinct shift in thinking compared to procedural styles.",
+    "sr_quote": "While some learners may find the design principles dense or initially unnatural compared to procedural approaches, many resources describe it as manageable. The perceived difficulty often depends on individual background and familiarity with other paradigms. Ultimately, OOP presents a distinct mental model that requires adjustment, but it is not fundamentally harder to grasp once the basic concepts of objects and methods are understood.",
+    "conflicting_arm": null,
+    "note": "第 3 段只解释 OOP 的基本想法，第 2 段说一本书有点密集。Planner 分别列了“不根本更难”和“设计学习曲线”，没有把理解基础与应用设计明确分开。SR 把两条线索连起来。原盲评给 R 部分覆盖，此处沿用该边界。"
+  },
+  {
+    "event_id": "27|deepseek-v4-flash-0731|2718|loss|f1",
+    "evidence_status": "none",
+    "evidence_quotes": [],
+    "plan_status": "absent",
+    "plan_quotes": [
+      "Inspect ELF headers for the dynamic loader/interpreter, which loads required libraries."
+    ],
+    "r_quote": "On Linux, use `ldd` to list the shared libraries a dynamically linked executable depends on",
+    "sr_quote": "Alternatively, inspect the ELF headers to identify the dynamic loader/interpreter, which loads the required libraries listed in the binary's dynamic section.",
+    "conflicting_arm": null,
+    "note": "第 1 段写 dlopen 与 strace，第 2、3 段解释动态加载器，三段都没提 ldd 这一检查工具。Planner 只安排了追踪和 ELF 检查，SR 随之省掉 ldd。按冻结口径，R 的实际 ldd 用法仍计覆盖，后文把它显示的启动依赖叫静态依赖是另外的错误。"
+  },
+  {
+    "event_id": "29|deepseek-v4-flash-0731|1729|loss|f2",
+    "evidence_status": "full",
+    "evidence_quotes": [
+      {
+        "rank": 1,
+        "quote": "setting \"Tearing prevention\" in KDE systemsettings to \"Full screen repaints\", does reduce the tearing a bit."
+      }
+    ],
+    "plan_status": "absent",
+    "plan_quotes": [
+      "The X11 architecture lacks a built-in synchronization mechanism to prevent tearing, and widget toolkits have no standard way to handle it."
+    ],
+    "r_quote": "This forces compositors and drivers to handle frame synchronization inconsistently",
+    "sr_quote": "the X11 display server lacks a built-in synchronization mechanism to prevent it, leaving widget toolkits without a standard way to handle the issue.",
+    "conflicting_arm": null,
+    "note": "第 1 段报告 KDE 合成器调整重绘设置后撕裂减轻，提供配置影响的例子。Planner 列的是 X11 缺机制、应用工具包、显卡及驱动，没列窗口管理器或合成器的同步设置。SR 保留 X11 说明，但缺少相应的合成器层。"
+  },
+  {
+    "event_id": "29|deepseek-v4-flash-0731|2718|loss|f2",
+    "evidence_status": "full",
+    "evidence_quotes": [
+      {
+        "rank": 1,
+        "quote": "setting \"Tearing prevention\" in KDE systemsettings to \"Full screen repaints\", does reduce the tearing a bit."
+      }
+    ],
+    "plan_status": "absent",
+    "plan_quotes": [
+      "X11 lacks a built-in mechanism to handle tearing, especially for direct drawing primitives, so widget toolkits cannot prevent it."
+    ],
+    "r_quote": "compositors often use heuristics like “full screen repaints” to reduce, but not eliminate, tearing.",
+    "sr_quote": "This absence means widget toolkits and applications cannot reliably prevent tearing.",
+    "conflicting_arm": null,
+    "note": "第 1 段明确给 KDE 重绘设置减轻撕裂的例子。Planner 把同步问题放在 X11、工具包、驱动和 Wayland，没列合成器设置；SR 留下工具包和应用解释，未恢复合成器这一层。"
+  },
+  {
+    "event_id": "30|deepseek-v4-flash-0731|1729|loss|f2",
+    "evidence_status": "none",
+    "evidence_quotes": [],
+    "plan_status": "partial",
+    "plan_quotes": [
+      "especially after OS updates or when the library is on external/slow storage."
+    ],
+    "r_quote": "High CPU usage (77%) typically occurs after importing many photos, upgrading macOS, or when the library is large or stored on an external drive.",
+    "sr_quote": "especially after a macOS update, first-time setup, or when the library is on external or slow storage.",
+    "conflicting_arm": null,
+    "note": "第 1 段报告负载，第 2 段讲给照片加名字，第 3 段讲隐藏登录项与大图库，都没有说明导入或迁移是触发条件。Planner/SR 都只保留系统更新等相关场景，没写 R 中明确的大量导入或旧图库转换。"
+  },
+  {
+    "event_id": "30|deepseek-v4-flash-0731|2718|loss|f2",
+    "evidence_status": "none",
+    "evidence_quotes": [],
+    "plan_status": "partial",
+    "plan_quotes": [
+      "especially after system updates, library migrations, or when triggered by login items."
+    ],
+    "r_quote": "High CPU usage (77%) typically occurs after importing many photos, upgrading macOS, or rebuilding the analysis database",
+    "sr_quote": "when it’s processing a large or recently updated library, especially after a system upgrade or when the Photos app first opens.",
+    "conflicting_arm": null,
+    "note": "三段只有占用、人物标注和登录启动个案，没有导入或旧图库转换触发的材料。Planner 提到了 system updates 与 library migrations，但没有给出大量导入或旧版转换的确切范围。SR 把迁移写泛成 recently updated library，仍是部分覆盖。"
+  },
+  {
+    "event_id": "30|qwen3.6-plus-2026-04-02|1729|loss|f2",
+    "evidence_status": "none",
+    "evidence_quotes": [],
+    "plan_status": "absent",
+    "plan_quotes": [
+      "High CPU usage occurs during library indexing or facial recognition tasks, especially after restarts or with large libraries."
+    ],
+    "r_quote": "typically occurs when the system is actively indexing a large collection of new or unanalyzed photos.",
+    "sr_quote": "This intensive activity often occurs after system restarts, library updates, or when handling large collections of media.",
+    "conflicting_arm": null,
+    "note": "三段没有导入或旧图库转换案例。Planner 列重启和大型图库，未列这两个触发条件。R 的 large collection of new photos 已按冻结标注计为新照片大量加入，SR 的笼统 library updates 只计部分。"
+  },
+  {
+    "event_id": "30|qwen3.6-plus-2026-04-02|1729|loss|f3",
+    "evidence_status": "partial",
+    "evidence_quotes": [
+      {
+        "rank": 2,
+        "quote": "After photoanalysisd had been taking up 3 cores for over a month"
+      },
+      {
+        "rank": 2,
+        "quote": "Photoanalysisd is currently using 0% whether or not Photos is open."
+      },
+      {
+        "rank": 3,
+        "quote": "40000 photos and videos (~300GB)"
+      }
+    ],
+    "plan_status": "partial",
+    "plan_quotes": [
+      "High CPU usage occurs during library indexing or facial recognition tasks, especially after restarts or with large libraries.",
+      "Adding names to photos can sometimes resolve persistent high CPU usage by completing analysis tasks.",
+      "Specific duration for analysis completion varies by library size."
+    ],
+    "r_quote": "This intensive task can persist for hours or even days depending on library size. To mitigate this, ensure your Mac remains plugged in and awake to allow completion. Alternatively, manually tagging a few photos may sometimes trigger the process to finish its current batch and idle down significantly.",
+    "sr_quote": "While this usage is normal during initial analysis, it should decrease once the tasks complete.",
+    "conflicting_arm": null,
+    "note": "第 2 段是耗时后加人物名字的个案，第 3 段只显示大图库高负载。Planner 把大图库、高负载和命名后改善分散在不同点，耗时随图库规模变化只放在 unresolved。SR 保留完成后负载下降，未保留耗时与图库规模的关系。"
+  },
+  {
+    "event_id": "30|qwen3.6-plus-2026-04-02|2718|gain|f2",
+    "evidence_status": "none",
+    "evidence_quotes": [],
+    "plan_status": "absent",
+    "plan_quotes": [
+      "High CPU usage occurs during library indexing or face recognition tasks, often triggered by restarts or large libraries."
+    ],
+    "r_quote": "especially after a system update or library change.",
+    "sr_quote": "It typically consumes high CPU resources while performing intensive tasks such as face recognition, object detection, or indexing large collections of photos and videos. This activity often spikes after system restarts or when new media is added.",
+    "conflicting_arm": null,
+    "note": "三段及 Planner 没有列新媒体导入或旧图库转换。SR 自行补上新增媒体这一触发条件；原赋分将大图库语境下的 when new media is added 计作完整，R 只写笼统的 library change。"
+  },
+  {
+    "event_id": "30|qwen3.6-plus-2026-04-02|2718|loss|f3",
+    "evidence_status": "partial",
+    "evidence_quotes": [
+      {
+        "rank": 2,
+        "quote": "After photoanalysisd had been taking up 3 cores for over a month"
+      },
+      {
+        "rank": 2,
+        "quote": "Photoanalysisd is currently using 0% whether or not Photos is open."
+      },
+      {
+        "rank": 3,
+        "quote": "40000 photos and videos (~300GB)"
+      }
+    ],
+    "plan_status": "partial",
+    "plan_quotes": [
+      "High CPU usage occurs during library indexing or face recognition tasks, often triggered by restarts or large libraries.",
+      "Usage may drop after completing specific tasks like adding names to photos."
+    ],
+    "r_quote": "This intensive processing can persist for days depending on library size. To mitigate this, ensure your Mac is plugged in and allow the process to complete naturally, as interrupting it may cause repeated re-indexing and prolonged high resource consumption.",
+    "sr_quote": "Usage usually decreases automatically once the analysis completes",
+    "conflicting_arm": null,
+    "note": "第 2 段的人物命名个案不等同于任务正常结束，第 3 段也没有说明持续时间。Planner 提大图库和做特定任务后下降，缺耗时随规模变化的一半。SR 写了结束即下降，却未写大型库耗时更久。"
+  },
+  {
+    "event_id": "31|deepseek-v4-flash-0731|1729|loss|f2",
+    "evidence_status": "partial",
+    "evidence_quotes": [
+      {
+        "rank": 2,
+        "quote": "Restart your Mac normally and use the new password to log into your account"
+      }
+    ],
+    "plan_status": "absent",
+    "plan_quotes": [
+      "Specific recovery mode or Apple support instructions are not detailed in supplied passages."
+    ],
+    "r_quote": "From the Utilities menu, open Terminal and type `resetpassword` to reset the password of an existing admin account",
+    "sr_quote": "use `resetpassword` to create a temporary admin account.",
+    "conflicting_arm": "SR",
+    "note": "第 2 段交代改密后登录原账户，没给恢复模式的终端步骤。Planner 把恢复手段留在 unresolved，列出的临时账号方法需另有管理员。SR 加入命令却改成创建新管理员；R 给出了恢复已有账号这个用途，同时也有声称工具能创建账号的错误。"
+  }
+]

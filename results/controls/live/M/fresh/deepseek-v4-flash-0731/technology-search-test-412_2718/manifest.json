@@ -1,0 +1,13 @@
+{
+  "signature": "ef33cc33263ed29984882bc6b8866ab5052cbd717b09b79456c6f0d1bf7511c4",
+  "inputs": {
+    "mode": "live",
+    "b31_control": "M",
+    "analysis_mode": "fresh",
+    "pair_id": "technology-search-test-412|deepseek-v4-flash-0731|2718",
+    "payload_sha256": {
+      "feedback": "10e7c3a3fc22643f6c443e6bd6adaaea8316ba5ae07e7abedcf7269444812b92",
+      "empty_feedback": "a9e0f651f8ce6a6528e70b908c73351fb49185639c849c46323e7d0490c94fbf"
+    }
+  }
+}

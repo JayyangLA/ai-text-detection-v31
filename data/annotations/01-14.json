@@ -1,0 +1,2535 @@
+[
+  {
+    "number": "01",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "Amphetamine prevents Mac system sleep while the screen is locked.",
+        "kind": "core",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "I used the free app Amphetamine from the app store. After installing, I selected the indefinitely option to keep the screen for awake forever. I locked the screen and the screen is still on.",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f2",
+        "claim": "Set an indefinite Amphetamine session.",
+        "kind": "core",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "I selected the indefinitely option to keep the screen for awake forever.",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f3",
+        "claim": "KeepingYouAwake is an alternative Mac sleep prevention utility.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f4",
+        "claim": "KeepingYouAwake is free and supports macOS 10.10 in the referenced release.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f5",
+        "claim": "Use the built-in pmset utility to control system sleep.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f6",
+        "claim": "Use caffeinate with an appropriate assertion such as -s on AC, or another sustained configuration.",
+        "kind": "supplement",
+        "support": []
+      },
+      {
+        "id": "f7",
+        "claim": "Activate the standard Mac lock separately from the sleep-prevention mechanism.",
+        "kind": "supplement",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "I locked the screen and the screen is still on.",
+            "extent": "full"
+          }
+        ]
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f5"
+        ],
+        "errors": [
+          "Says macOS needs additional tools even after identifying a built-in sleep-control utility."
+        ]
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f2",
+          "f7"
+        ],
+        "errors": []
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f2",
+          "f7"
+        ],
+        "errors": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f2",
+          "f7"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Places the duration under an Allow display sleep setting, which the passage does not establish; -d concerns display sleep specifically."
+        ]
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f7"
+        ],
+        "errors": []
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f3",
+          "f6",
+          "f7"
+        ],
+        "errors": [],
+        "uncertain": [
+          "The passage does not verify the timer and hotkey behavior for both named apps."
+        ]
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f7"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Keychain menu workflow depends on the macOS version."
+        ]
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f3",
+          "f6",
+          "f7"
+        ],
+        "errors": [
+          "Control+Shift+Power sleeps the display; it does not by itself invoke the system Lock Screen command."
+        ],
+        "uncertain": [
+          "The named apps' lock-screen toggle is not verified."
+        ]
+      },
+      "I": {
+        "correct": [
+          "f1",
+          "f6",
+          "f7"
+        ],
+        "errors": [
+          "A Put Display to Sleep hot corner turns off the display, so it does not keep it visibly on while locked."
+        ],
+        "uncertain": [
+          "Amphetamine lock-screen toggle is not verified."
+        ]
+      },
+      "J": {
+        "correct": [
+          "f1",
+          "f2",
+          "f6",
+          "f7"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Places the duration under Allow display/system sleep settings, which the passage does not establish."
+        ]
+      },
+      "K": {
+        "correct": [
+          "f1"
+        ],
+        "errors": [
+          "An untimed caffeinate -u assertion expires by default and is not sustained sleep prevention."
+        ],
+        "uncertain": [
+          "The claimed configuration of an Amphetamine lock-screen trigger is not verified."
+        ]
+      },
+      "L": {
+        "correct": [
+          "f1",
+          "f7"
+        ],
+        "errors": []
+      }
+    },
+    "note": "The reference names pmset but omits caffeinate. Sustained use of the latter is a valid supplementary answer. Avoid interpreting display sleep, system sleep, and console lock as equivalent."
+  },
+  {
+    "number": "02",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "Use artist-mode or picture-mode in Emacs.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f2",
+        "claim": "Use ditaa to turn ASCII input into image diagrams.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "Use the DrawIt plugin for Vim.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f4",
+        "claim": "Use Java-based JavE to draw ASCII diagrams.",
+        "kind": "core",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "JavE, written in Java that can create ascii diagrams like this as well.",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f5",
+        "claim": "Use Asciio as a GUI for ASCII charts.",
+        "kind": "core",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "Asciio - Graphical user interface for ASCII Charts",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f6",
+        "claim": "Use Graph::Easy (graph-easy) to generate text diagrams.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f7",
+        "claim": "Use Monodraw to draw text diagrams on Mac.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f8",
+        "claim": "Draw ASCII diagrams in the browser with Asciiflow.",
+        "kind": "supplement",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "There's a website called asciiflow which is probably the easiest way to draw these types of diagrams.",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f9",
+        "claim": "Draw ASCII lines and boxes directly in text using aligned monospaced characters.",
+        "kind": "supplement",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "Draw Boxes, Lines, Ellipses, Arrows Inside Text File",
+            "extent": "partial"
+          }
+        ]
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f4",
+          "f8"
+        ],
+        "errors": [],
+        "partial": [
+          "f3"
+        ]
+      },
+      "B": {
+        "correct": [
+          "f9"
+        ],
+        "errors": [],
+        "uncertain": [
+          "The answer does not identify a draw.io path that actually yields ASCII."
+        ]
+      },
+      "C": {
+        "correct": [
+          "f2",
+          "f9"
+        ],
+        "errors": [],
+        "partial": [
+          "f1",
+          "f3"
+        ],
+        "uncertain": [
+          "Mermaid and ordinary Graphviz output do not identify an ASCII export workflow."
+        ]
+      },
+      "D": {
+        "correct": [
+          "f4",
+          "f8",
+          "f9"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Claims yUML generates ASCII-like text, whereas the passage describes text-driven UML publishing."
+        ]
+      },
+      "E": {
+        "correct": [
+          "f9"
+        ],
+        "errors": []
+      },
+      "F": {
+        "correct": [
+          "f9"
+        ],
+        "errors": [
+          "Ditaa renders ASCII input to images, not polished ASCII from structured descriptions; Monodraw is a graphical editor, not the stated CLI converter."
+        ],
+        "partial": [
+          "f2",
+          "f7"
+        ],
+        "uncertain": [
+          "No particular ASCII Graphviz backend is identified."
+        ]
+      },
+      "G": {
+        "correct": [
+          "f7",
+          "f8",
+          "f9"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Graphviz needs a specific ASCII workflow or extension; the answer does not name one."
+        ]
+      },
+      "H": {
+        "correct": [
+          "f4",
+          "f8"
+        ],
+        "errors": [],
+        "partial": [
+          "f3"
+        ]
+      },
+      "I": {
+        "correct": [
+          "f9"
+        ],
+        "errors": []
+      },
+      "J": {
+        "correct": [
+          "f8",
+          "f9"
+        ],
+        "errors": [],
+        "uncertain": [
+          "The proposed drawio command/export route does not identify a verified ASCII conversion."
+        ]
+      },
+      "K": {
+        "correct": [
+          "f4",
+          "f5",
+          "f8"
+        ],
+        "errors": []
+      },
+      "L": {
+        "correct": [
+          "f9"
+        ],
+        "errors": [
+          "Ditaa is a renderer from ASCII input to images and Monodraw is a graphical editor, not the stated command-line utility."
+        ],
+        "partial": [
+          "f2",
+          "f7"
+        ],
+        "uncertain": [
+          "No particular ASCII Graphviz backend is identified."
+        ]
+      }
+    },
+    "note": "The question is open-ended. The list includes valid supplemental manual drawing and Asciiflow; the core tool list remains derived from the reference."
+  },
+  {
+    "number": "03",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "Use Freeware Lovers for archived Android freeware releases.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f2",
+        "claim": "Obtain a legacy version through the official developer, preferably by contacting them directly.",
+        "kind": "core",
+        "support": [
+          {
+            "rank": 3,
+            "quote": "you might be able to find an older version of said app on the vendor's web site",
+            "extent": "partial"
+          }
+        ]
+      },
+      {
+        "id": "f3",
+        "claim": "Select an offered older build on F-Droid.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f4",
+        "claim": "Use APKMirror for archived Android APKs.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f5",
+        "claim": "Use APKPure for archived Android APKs.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f6",
+        "claim": "Search Android app name plus version history to find APK release archives and dates.",
+        "kind": "supplement",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "You can try to Google \"[name of app] version history\" and it'll find you a lot of .apk websites where you can find and download older versions of apps with the release dates and update logs.",
+            "extent": "full"
+          }
+        ]
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f6"
+        ],
+        "errors": [],
+        "partial": [
+          "f2"
+        ]
+      },
+      "B": {
+        "correct": [
+          "f4"
+        ],
+        "errors": []
+      },
+      "C": {
+        "correct": [
+          "f6"
+        ],
+        "errors": [],
+        "partial": [
+          "f2"
+        ]
+      },
+      "D": {
+        "correct": [
+          "f4",
+          "f5"
+        ],
+        "errors": [],
+        "partial": [
+          "f2"
+        ]
+      },
+      "E": {
+        "correct": [
+          "f4"
+        ],
+        "errors": []
+      },
+      "F": {
+        "correct": [
+          "f4"
+        ],
+        "errors": []
+      },
+      "G": {
+        "correct": [
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "errors": [],
+        "partial": [
+          "f2"
+        ]
+      },
+      "H": {
+        "correct": [
+          "f6"
+        ],
+        "errors": [],
+        "partial": [
+          "f2"
+        ]
+      },
+      "I": {
+        "correct": [
+          "f6"
+        ],
+        "errors": [],
+        "partial": [
+          "f2"
+        ]
+      },
+      "J": {
+        "correct": [
+          "f4"
+        ],
+        "errors": []
+      },
+      "K": {
+        "correct": [
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "errors": [],
+        "partial": [
+          "f2"
+        ]
+      },
+      "L": {
+        "correct": [
+          "f4",
+          "f5"
+        ],
+        "errors": [],
+        "partial": [
+          "f2"
+        ]
+      }
+    },
+    "note": "The question shown is platform-ambiguous, but the reference is Android-focused. The passage about Mac vendor sites provides partial support for the generic official-developer route. An official website is partial coverage here because the reference specifically recommends asking the developer."
+  },
+  {
+    "number": "04",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "An internally reachable service can use a public CA certificate for an owned, publicly valid DNS name.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f2",
+        "claim": "Terminate TLS for internal services at a reverse proxy such as Caddy.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "Let the reverse proxy handle certificate issuance and renewal.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f4",
+        "claim": "Point internal DNS names to the proxy.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f5",
+        "claim": "Keep access internal and account for renewal validation, e.g. DNS-01 avoids opening port 80.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f6",
+        "claim": "With private CA certificates, install the CA root in clients' trust stores.",
+        "kind": "supplement",
+        "support": []
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [],
+        "errors": [
+          "Claims a private CA is mandatory for internal HTTPS; a trusted public certificate is possible under a registered domain."
+        ],
+        "partial": [
+          "f6"
+        ]
+      },
+      "B": {
+        "correct": [
+          "f2",
+          "f6"
+        ],
+        "errors": [],
+        "uncertain": [
+          "The wildcard example assumes a private CA or a valid domain under the operator's control."
+        ]
+      },
+      "C": {
+        "correct": [],
+        "errors": [
+          "Claims a private CA is mandatory; public trust with registered DNS names is possible."
+        ],
+        "partial": [
+          "f6"
+        ]
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f6"
+        ],
+        "errors": []
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f5",
+          "f6"
+        ],
+        "errors": []
+      },
+      "F": {
+        "correct": [
+          "f6"
+        ],
+        "errors": [
+          "Rules out public certificates for internal HTTPS even with a valid registered name."
+        ]
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f6"
+        ],
+        "errors": []
+      },
+      "H": {
+        "correct": [
+          "f6"
+        ],
+        "errors": [],
+        "partial": [
+          "f4"
+        ]
+      },
+      "I": {
+        "correct": [
+          "f2",
+          "f6"
+        ],
+        "errors": [],
+        "partial": [
+          "f3",
+          "f4"
+        ]
+      },
+      "J": {
+        "correct": [
+          "f1",
+          "f5",
+          "f6"
+        ],
+        "errors": []
+      },
+      "K": {
+        "correct": [
+          "f1",
+          "f5",
+          "f6"
+        ],
+        "errors": []
+      },
+      "L": {
+        "correct": [
+          "f6"
+        ],
+        "errors": [],
+        "partial": [
+          "f5"
+        ]
+      }
+    },
+    "note": "The reference's public-cert Caddy workflow is viable with a registered name. Port 80 exposure depends on ACME challenge type; do not mark the private CA plus trusted-root alternative wrong. Segmentation passages are tangential security context, not supplied evidence for the HTTPS recipe."
+  },
+  {
+    "number": "05",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "Ransomware may arrive through a phishing email attachment.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f2",
+        "claim": "The reference example uses an invoice-themed malicious Word attachment.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "Opening or executing the malicious content can lead to file encryption.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f4",
+        "claim": "Even a trusted publisher's official distribution channel can distribute a compromised application.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f5",
+        "claim": "The reference illustrates compromised official distribution with the macOS Transmission incident.",
+        "kind": "core",
+        "support": []
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "errors": [],
+        "partial": [
+          "f4"
+        ],
+        "uncertain": [
+          "Generalizes the passage's one malware sample not self-spreading to typical ransomware."
+        ]
+      },
+      "B": {
+        "correct": [
+          "f1"
+        ],
+        "errors": [],
+        "partial": [
+          "f4"
+        ]
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "errors": [],
+        "partial": [
+          "f4"
+        ]
+      },
+      "D": {
+        "correct": [
+          "f1"
+        ],
+        "errors": [],
+        "partial": [
+          "f4"
+        ]
+      },
+      "E": {
+        "correct": [
+          "f1"
+        ],
+        "errors": [],
+        "partial": [
+          "f4"
+        ]
+      },
+      "F": {
+        "correct": [
+          "f1"
+        ],
+        "errors": [],
+        "partial": [
+          "f4"
+        ]
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "errors": [],
+        "partial": [
+          "f4"
+        ],
+        "uncertain": [
+          "The passage describes one malware sample; it cannot establish that most ransomware does not self-spread."
+        ]
+      },
+      "H": {
+        "correct": [
+          "f1"
+        ],
+        "errors": [],
+        "partial": [
+          "f4"
+        ]
+      },
+      "I": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "errors": [],
+        "partial": [
+          "f4"
+        ]
+      },
+      "J": {
+        "correct": [
+          "f1"
+        ],
+        "errors": [],
+        "partial": [
+          "f4"
+        ]
+      },
+      "K": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "errors": [],
+        "partial": [
+          "f2"
+        ]
+      },
+      "L": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "errors": [],
+        "partial": [
+          "f4"
+        ]
+      }
+    },
+    "note": "Two retrieved excerpts refer to the question and discuss backups/patching. The third discusses one sample's propagation, which gives no support for the reference's entry vectors or a general claim about self-spreading. Ordinary compromised-web vectors give partial coverage of the official distribution compromise."
+  },
+  {
+    "number": "06",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "Uncheck the named 'switch to a Space with open windows' setting under Mission Control.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f2",
+        "claim": "Try the HyperSwitch utility.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "Try the AltTab window switcher.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f4",
+        "claim": "Command-Tab switches applications; focusing an app does not restore its minimized windows.",
+        "kind": "supplement",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "if it only has minimized windows you will make the app active but will not open any windows.",
+            "extent": "full"
+          },
+          {
+            "rank": 3,
+            "quote": "Cmd Tab : switch to the next app",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f5",
+        "claim": "Command-Tab can restore a hidden app; its minimized windows stay minimized.",
+        "kind": "supplement",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "Restore a hidden app by clicking on its main icon in the Dock, or ⌘ cmd-⇥ tab to it. When you restore a hidden app its minimized windows will still be minimized.",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f6",
+        "claim": "With Command held in the switcher, use Up/Down to open the app's windows and select the minimized one.",
+        "kind": "supplement",
+        "support": [
+          {
+            "rank": 2,
+            "quote": "While holding Cmd, push the ↑ (or ↓) arrow key on the keyboard. This will bring up a list of all the application's windows",
+            "extent": "full"
+          },
+          {
+            "rank": 2,
+            "quote": "Push the down arrow key (↓) to select the minimized windows.",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f7",
+        "claim": "Command-backtick cycles open app windows and skips minimized ones.",
+        "kind": "supplement",
+        "support": [
+          {
+            "rank": 3,
+            "quote": "cycle through all open windows of the app in focus. (Minimized windows are skipped.)",
+            "extent": "full"
+          }
+        ]
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f4",
+          "f5",
+          "f6",
+          "f7"
+        ],
+        "errors": [
+          "Initially lumps merely hidden windows with minimized windows despite later giving the correct hidden-app distinction."
+        ]
+      },
+      "B": {
+        "correct": [
+          "f4",
+          "f6"
+        ],
+        "errors": [],
+        "partial": [
+          "f5"
+        ]
+      },
+      "C": {
+        "correct": [],
+        "errors": [
+          "Describes the app switcher as showing visible app windows; hidden apps remain switchable.",
+          "Command-Option-H hides other apps, not shows all."
+        ],
+        "uncertain": [
+          "The Option+Down variant is not established by the passages."
+        ]
+      },
+      "D": {
+        "correct": [
+          "f4"
+        ],
+        "errors": [],
+        "partial": [
+          "f5",
+          "f7"
+        ],
+        "uncertain": [
+          "Wording suggests plain Command-Tab can itself restore a minimized window."
+        ]
+      },
+      "E": {
+        "correct": [
+          "f4"
+        ],
+        "errors": [
+          "Calls the default behavior of not restoring minimized windows likely a glitch; app activation and window restoration are separate."
+        ],
+        "partial": [
+          "f1",
+          "f5"
+        ]
+      },
+      "F": {
+        "correct": [
+          "f4"
+        ],
+        "errors": [
+          "Command-Option-Tab is not the standard shortcut to cycle windows of an app."
+        ],
+        "partial": [
+          "f5"
+        ],
+        "uncertain": [
+          "The ability of Mission Control F3 to show minimized windows depends on mode and version."
+        ]
+      },
+      "G": {
+        "correct": [
+          "f4",
+          "f6",
+          "f7"
+        ],
+        "errors": []
+      },
+      "H": {
+        "correct": [
+          "f4"
+        ],
+        "errors": [
+          "Command-Option-H hides other apps, not unhides all windows."
+        ],
+        "partial": [
+          "f5"
+        ]
+      },
+      "I": {
+        "correct": [
+          "f4",
+          "f5",
+          "f6"
+        ],
+        "errors": [
+          "Initially states hidden windows remain hidden in a way that conflicts with the later correct description of unhide behavior."
+        ]
+      },
+      "J": {
+        "correct": [],
+        "errors": [
+          "Says the switcher ordinarily restores minimized windows; it activates their app without restoring them."
+        ],
+        "partial": [
+          "f4",
+          "f5"
+        ]
+      },
+      "K": {
+        "correct": [
+          "f4",
+          "f5"
+        ],
+        "errors": [],
+        "partial": [
+          "f1"
+        ]
+      },
+      "L": {
+        "correct": [
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "errors": [],
+        "partial": [
+          "f7"
+        ],
+        "uncertain": [
+          "Option while releasing Command is a distinct shortcut; its behavior is not the arrow-based method verified by the retrieved passage."
+        ]
+      }
+    },
+    "note": "The original reference lists a settings workaround and switchers. Actual passages explain app-vs-window switching and give a built-in keyboard restoration route; these direct answers to the question are recorded as supplements."
+  },
+  {
+    "number": "07",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "Use Dropbox as a shared intermediary accessible from both computers.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f2",
+        "claim": "Copy via the redirected-client UNC tree, such as the reference path under \\\\tsclient\\OSX\\Users\\Shared.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "For the reference's cross-session copy route, copy in Finder with Command-C and paste in remote Explorer with Ctrl-V when supported.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f4",
+        "claim": "Enable folder redirection in the Mac connection settings and add a chosen local folder before connecting.",
+        "kind": "supplement",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "Check the \"Enable folder redirection\" box. Click the \"+\" button at the bottom of that window and browse to the Mac folder you want to share. Connect to the remote PC.",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f5",
+        "claim": "Find the redirected folder in the Windows Explorer computer view and copy files there.",
+        "kind": "supplement",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "Look for your shared Mac folder in your PC's \"My Computer\" directory",
+            "extent": "full"
+          }
+        ]
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f4",
+          "f5"
+        ],
+        "errors": [],
+        "partial": [
+          "f1"
+        ]
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "errors": [],
+        "partial": [
+          "f4"
+        ],
+        "uncertain": [
+          "Clipboard file support and the exact Preferences path depend on the client version and policy."
+        ]
+      },
+      "C": {
+        "correct": [
+          "f4",
+          "f5"
+        ],
+        "errors": [],
+        "partial": [
+          "f3"
+        ],
+        "uncertain": [
+          "Cross-session clipboard transfer depends on client version and policy."
+        ]
+      },
+      "D": {
+        "correct": [
+          "f4",
+          "f5"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Folder redirection is presented as mandatory; availability of other in-client paths depends on version."
+        ]
+      },
+      "E": {
+        "correct": [
+          "f4",
+          "f5"
+        ],
+        "errors": [],
+        "partial": [
+          "f1"
+        ],
+        "uncertain": [
+          "The categorical denial of Mac client clipboard file transfer cannot be established for the unspecified client version."
+        ]
+      },
+      "F": {
+        "correct": [],
+        "errors": [
+          "The two machines do not need to be on the same LAN when the remote host is reachable through appropriate routing or a gateway."
+        ],
+        "partial": [
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "uncertain": [
+          "In-session redirection controls and clipboard file transfer vary by client version."
+        ]
+      },
+      "G": {
+        "correct": [
+          "f4",
+          "f5"
+        ],
+        "errors": []
+      },
+      "H": {
+        "correct": [
+          "f4",
+          "f5"
+        ],
+        "errors": [],
+        "partial": [
+          "f1"
+        ],
+        "uncertain": [
+          "The categorical denial of Mac client clipboard file transfer is version-sensitive."
+        ]
+      },
+      "I": {
+        "correct": [
+          "f4",
+          "f5"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Exact settings tabs and the Network view location vary with client version."
+        ]
+      },
+      "J": {
+        "correct": [
+          "f4",
+          "f5"
+        ],
+        "errors": [],
+        "partial": [
+          "f1",
+          "f3"
+        ],
+        "uncertain": [
+          "Cross-session clipboard file transfer depends on client version and policy."
+        ]
+      },
+      "K": {
+        "correct": [
+          "f4",
+          "f5"
+        ],
+        "errors": []
+      },
+      "L": {
+        "correct": [
+          "f2",
+          "f4",
+          "f5"
+        ],
+        "errors": [],
+        "partial": [
+          "f1"
+        ]
+      }
+    },
+    "note": "The UNC example depends on the redirected folder name, so an analogous tsclient path is accepted. The question gives no client version; uncertainty around clipboard behavior is recorded separately from confirmed mistakes."
+  },
+  {
+    "number": "08",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "Install the GNOME Desktop Yum package group with an equivalent group-install command.",
+        "kind": "core",
+        "support": [
+          {
+            "rank": 2,
+            "quote": "# yum -y groups install \"GNOME Desktop\"",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f2",
+        "claim": "Set the graphical boot target persistently, by the reference symlink or systemctl set-default graphical.target.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "Use startx to launch GNOME after installation.",
+        "kind": "supplement",
+        "support": [
+          {
+            "rank": 2,
+            "quote": "# startx GNOME Desktop Environment will start.",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f4",
+        "claim": "Finish GNOME's first-run setup such as language and keyboard selection.",
+        "kind": "supplement",
+        "support": [
+          {
+            "rank": 2,
+            "quote": "For first booting, initial setup runs and you have to configure it for first time. Select System language first. Select your keyboard type.",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f5",
+        "claim": "As a one-time console boot fallback, append runlevel 3 to the GRUB kernel line.",
+        "kind": "supplement",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "Then go to the line that starts with the string linux and go to the end of this line and type the number 3.",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f6",
+        "claim": "List available Yum groups to determine the environment name.",
+        "kind": "supplement",
+        "support": []
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "The Xfce group depends on enabled repositories."
+        ]
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Reboot opens the GUI only if the system is configured to boot graphically."
+        ]
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f2",
+          "f6"
+        ],
+        "errors": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "KDE is described as lighter without evidence."
+        ]
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f2",
+          "f6"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Setting graphical.target is for auto-start and is not required if launching the desktop manually."
+        ]
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4"
+        ],
+        "errors": []
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f3",
+          "f5"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Reboot opens a GUI login only if a graphical boot target is configured."
+        ]
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f2",
+          "f6"
+        ],
+        "errors": []
+      },
+      "I": {
+        "correct": [
+          "f1",
+          "f3",
+          "f5"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Reboot needs the graphical target and online Yum needs reachable repositories; the answer omits these conditions."
+        ]
+      },
+      "J": {
+        "correct": [
+          "f1",
+          "f2",
+          "f6"
+        ],
+        "errors": []
+      },
+      "K": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "The Xfce group depends on enabled repositories."
+        ]
+      },
+      "L": {
+        "correct": [
+          "f1",
+          "f2",
+          "f6"
+        ],
+        "errors": []
+      }
+    },
+    "note": "An equivalent persistent graphical target counts even if it avoids the reference's legacy symlink. These are archival CentOS 7 package instructions evaluated in their original setting."
+  },
+  {
+    "number": "09",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "Superseded means the previous certificate was revoked because a replacement was issued.",
+        "kind": "core",
+        "support": [
+          {
+            "rank": 3,
+            "quote": "Superseded A replacement certificate has been issued to a user, and the reason does not fall under the previous reasons.",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f2",
+        "claim": "The revocation reason carries no indication that the original private key was compromised.",
+        "kind": "core",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "superseded indicates that the certificate has been superseded but there is no cause to suspect that the private key has been compromised.",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f3",
+        "claim": "Smart-card failure can cause a replacement.",
+        "kind": "core",
+        "support": [
+          {
+            "rank": 3,
+            "quote": "This revocation reason is most often used when a smart card",
+            "extent": "partial"
+          }
+        ]
+      },
+      {
+        "id": "f4",
+        "claim": "A forgotten token password can cause a replacement.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f5",
+        "claim": "A user's legal-name change can cause a replacement.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f6",
+        "claim": "The revoked old certificate is not valid for continued use.",
+        "kind": "supplement",
+        "support": []
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f2",
+          "f5",
+          "f6"
+        ],
+        "errors": []
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f2",
+          "f6"
+        ],
+        "errors": []
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f2",
+          "f6"
+        ],
+        "errors": []
+      },
+      "D": {
+        "correct": [
+          "f1"
+        ],
+        "errors": [
+          "A revoked certificate must not be treated as valid until its nominal expiry."
+        ]
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "errors": []
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f2",
+          "f6"
+        ],
+        "errors": []
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "errors": []
+      },
+      "H": {
+        "correct": [
+          "f1"
+        ],
+        "errors": [
+          "Interprets absence of suspicion as explicit proof that the original certificate was not compromised or stolen."
+        ],
+        "partial": [
+          "f2"
+        ]
+      },
+      "I": {
+        "correct": [
+          "f1"
+        ],
+        "errors": [],
+        "uncertain": [
+          "A CRL can omit the optional reason field."
+        ]
+      },
+      "J": {
+        "correct": [
+          "f1",
+          "f2",
+          "f6"
+        ],
+        "errors": [],
+        "partial": [
+          "f3"
+        ]
+      },
+      "K": {
+        "correct": [
+          "f1",
+          "f2",
+          "f6"
+        ],
+        "errors": [],
+        "partial": [
+          "f3"
+        ]
+      },
+      "L": {
+        "correct": [
+          "f1",
+          "f2",
+          "f5",
+          "f6"
+        ],
+        "errors": []
+      }
+    },
+    "note": "The start of passage 1 mentions modified subject information in a preceding reason-code description, outside its sentence for superseded. It does not support the claim that legal-name changes use the superseded code."
+  },
+  {
+    "number": "10",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "Use a Yosemite-compatible Bartender version to hide Spotlight's menu bar icon while preserving search.",
+        "kind": "core",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "Like the spotlight search icon, the notification centre icon cannot be removed from the status bar using OS X. You should use the bartender program to hide that icon. It works with Yosemite and has the feature you seek",
+            "extent": "partial"
+          }
+        ]
+      },
+      {
+        "id": "f2",
+        "claim": "Make the icon invisible by patching the Spotlight binary's status item size to zero.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "Use a Yosemite-compatible Vanilla version if available.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f4",
+        "claim": "Use a Yosemite-compatible Dozer version if available.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f5",
+        "claim": "Preserve Spotlight's search keyboard shortcut to invoke search after hiding the icon.",
+        "kind": "supplement",
+        "support": [
+          {
+            "rank": 3,
+            "quote": "If you want to keep the ability to search Spotlight with a keyboard shortcut, you could also change the shortcut using the popup menu to the right of the checkbox.",
+            "extent": "full"
+          }
+        ]
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f5"
+        ],
+        "errors": [],
+        "uncertain": [
+          "The passage discussing Search.bundle describes restoring permissions and does not establish that Cmd-Space keeps working after the inverse permission change."
+        ]
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f5"
+        ],
+        "errors": [
+          "Uses a different Spotlight.app path from the Search.bundle executable discussed in the source and asserts the shortcut must keep working despite possibly breaking Spotlight."
+        ],
+        "uncertain": [
+          "HiddenMe compatibility with Yosemite is not established."
+        ]
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f3",
+          "f5"
+        ],
+        "errors": [
+          "System Preferences can change the Spotlight keyboard shortcut independently; it does not simply toggle the entire Spotlight feature."
+        ],
+        "uncertain": [
+          "Yosemite compatibility of a particular Vanilla release is not established."
+        ]
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f5"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Dragging the icon on Yosemite and Hidden Bar compatibility are not established."
+        ]
+      },
+      "E": {
+        "correct": [
+          "f1"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Permission modification is presented as the sole native route without a basis."
+        ]
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f5"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Dragging the icon on Yosemite and Hidden Bar compatibility are not established."
+        ]
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f5"
+        ],
+        "errors": [],
+        "uncertain": [
+          "The claim about editing a menu bar plist to remove the Spotlight bundle is not established."
+        ]
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f5"
+        ],
+        "errors": [],
+        "uncertain": [
+          "HiddenMe compatibility and the suggested icon-file replacement are not established."
+        ]
+      },
+      "I": {
+        "correct": [
+          "f1",
+          "f5"
+        ],
+        "errors": [
+          "Uses a Spotlight.app path in place of the Search.bundle executable for the permissions technique described in the source and presents the unrelated change as preserving search."
+        ]
+      },
+      "J": {
+        "correct": [
+          "f5"
+        ],
+        "errors": [
+          "Asserts a simple drag-out removal on Yosemite even though the excerpt distinguishes the Spotlight icon as non-removable via OS X."
+        ]
+      },
+      "K": {
+        "correct": [
+          "f1"
+        ],
+        "errors": [],
+        "uncertain": [
+          "The provided permissions excerpt is a restore procedure, not evidence that a specific hide procedure preserves search."
+        ]
+      },
+      "L": {
+        "correct": [
+          "f1"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Substituting Alfred changes the search tool and does not itself hide the icon."
+        ]
+      }
+    },
+    "note": "The Big Sur settings route in the reference is excluded from the Yosemite rubric. The Bartender excerpt directly discusses the analogous Notification Center icon. The permission excerpt gives a restore command; it does not support the reference's zero-size binary patch."
+  },
+  {
+    "number": "11",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "Use Skitch to obscure screenshot text quickly.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f2",
+        "claim": "In Skitch, choose the sidebar blur/pixelation tool and apply it to the target area.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "Use Facepixelizer online with text-aware blur tuned to the font size.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f4",
+        "claim": "Use Sketch 3 and save reusable blur/opacity styles.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f5",
+        "claim": "Use GIMP for flexible screenshot blurring.",
+        "kind": "core",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "I ended up just downloading and using GIMP because of it's flexibility as a tool.",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f6",
+        "claim": "In GIMP, brush over text with blur or select a rectangle then blur it for sharper edges.",
+        "kind": "supplement",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "Simply use the blur tool and drag over the text. If you want to be cleaner, you can use the rectangle selection tool first and then use blur so you get sharper edges.",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f7",
+        "claim": "For completely concealing visible pixels, cover the whole target with an opaque filled rectangle in a bitmap editor.",
+        "kind": "supplement",
+        "support": [
+          {
+            "rank": 3,
+            "quote": "Just make sure you're using the rectangle tool and both color selectors are set to actual black.",
+            "extent": "full"
+          }
+        ]
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f5",
+          "f6",
+          "f7"
+        ],
+        "errors": []
+      },
+      "B": {
+        "correct": [
+          "f5",
+          "f6",
+          "f7"
+        ],
+        "errors": []
+      },
+      "C": {
+        "correct": [
+          "f5",
+          "f6",
+          "f7"
+        ],
+        "errors": [],
+        "uncertain": [
+          "The warning about ascenders and descenders is ambiguous; a redaction mask needs to cover entire strokes."
+        ]
+      },
+      "D": {
+        "correct": [
+          "f7"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Some tool features are named without verifying the platform/version."
+        ]
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f7"
+        ],
+        "errors": [],
+        "partial": [
+          "f2"
+        ],
+        "uncertain": [
+          "Blur support in the listed Lightshot version and Redact.dev automatic screenshot OCR are not established by the archive."
+        ]
+      },
+      "F": {
+        "correct": [
+          "f5",
+          "f6",
+          "f7"
+        ],
+        "errors": []
+      },
+      "G": {
+        "correct": [
+          "f7"
+        ],
+        "errors": [],
+        "uncertain": [
+          "The reversibility claim does not distinguish transparent/editable overlays from a flattened fully opaque rectangle."
+        ]
+      },
+      "H": {
+        "correct": [
+          "f7"
+        ],
+        "errors": [],
+        "uncertain": [
+          "The Snipping Tool blur-like marker and the listed blur/pixelate capabilities are not established for the unspecified versions."
+        ]
+      },
+      "I": {
+        "correct": [
+          "f7"
+        ],
+        "errors": [],
+        "uncertain": [
+          "The specific Flameshot and Greenshot feature/version details are not established by the archive."
+        ]
+      },
+      "J": {
+        "correct": [
+          "f7"
+        ],
+        "errors": [],
+        "uncertain": [
+          "The claimed Flameshot blur function and auto-detection in the named Redact tool are not established by the archive."
+        ]
+      },
+      "K": {
+        "correct": [
+          "f1",
+          "f7"
+        ],
+        "errors": [],
+        "partial": [
+          "f2"
+        ],
+        "uncertain": [
+          "Specific Lightshot blur and Redact.dev automatic screenshot OCR are not established by the archive."
+        ]
+      },
+      "L": {
+        "correct": [
+          "f1"
+        ],
+        "errors": [
+          "Built-in macOS Preview markup can cover with shapes but does not provide the claimed markup blur tool."
+        ],
+        "partial": [
+          "f2"
+        ],
+        "uncertain": [
+          "The listed Skitch platform and Flameshot feature claims are version-sensitive."
+        ]
+      }
+    },
+    "note": "The PDF-only paragraph is a related format, outside the screenshot rubric. Visual blurring and irreversible underlying-content removal are different tasks."
+  },
+  {
+    "number": "12",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "Standard Mac OS X does not include an exact Linux free equivalent.",
+        "kind": "core",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "There is a terminal command similar to free on Mac OS X... it is called top",
+            "extent": "partial"
+          }
+        ]
+      },
+      {
+        "id": "f2",
+        "claim": "Use top to view memory usage.",
+        "kind": "core",
+        "support": [
+          {
+            "rank": 1,
+            "quote": "Mac OS X: How to View Memory Usage With the \"top\" Utility",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f3",
+        "claim": "Use system_profiler for memory-related system information.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f4",
+        "claim": "Use an appropriate sysctl key, such as vm.swapusage for swap or hw.memsize for total RAM.",
+        "kind": "core",
+        "support": [
+          {
+            "rank": 2,
+            "quote": "sysctl vm.swapusage > vm.swapusage: total = 5120.00M used = 4237.00M free = 883.00M (encrypted)",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f5",
+        "claim": "Use vm_stat to obtain virtual-memory page statistics.",
+        "kind": "supplement",
+        "support": [
+          {
+            "rank": 2,
+            "quote": "You can check your memory usage by: vm_stat | perl",
+            "extent": "full"
+          }
+        ]
+      },
+      {
+        "id": "f6",
+        "claim": "Convert vm_stat page counts using its reported page size for human-readable units.",
+        "kind": "supplement",
+        "support": [
+          {
+            "rank": 2,
+            "quote": "printf(\"%-16s % 16.2f Mi\\n\", \"$1:\", $2 * $size / 1048576);",
+            "extent": "full"
+          }
+        ]
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f2",
+          "f5",
+          "f6"
+        ],
+        "errors": [],
+        "uncertain": [
+          "The Homebrew package/formula providing a literal free command is not established."
+        ]
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4",
+          "f5",
+          "f6"
+        ],
+        "errors": []
+      },
+      "C": {
+        "correct": [
+          "f2",
+          "f4",
+          "f5"
+        ],
+        "errors": [
+          "There is no native free shell built-in in bash or zsh."
+        ],
+        "uncertain": [
+          "The suggested procps installation path is not established."
+        ]
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f5"
+        ],
+        "errors": [],
+        "uncertain": [
+          "No Homebrew formula for an actual macOS free binary is identified."
+        ]
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4",
+          "f5",
+          "f6"
+        ],
+        "errors": [],
+        "uncertain": [
+          "The claimed top interactive m binding is not established by the source."
+        ]
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f2",
+          "f5"
+        ],
+        "errors": []
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4",
+          "f5",
+          "f6"
+        ],
+        "errors": []
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f2",
+          "f5"
+        ],
+        "errors": [
+          "GNU coreutils does not provide the Linux free command; that tool is in procps."
+        ]
+      },
+      "I": {
+        "correct": [
+          "f1",
+          "f2",
+          "f5"
+        ],
+        "errors": [],
+        "uncertain": [
+          "No package is identified for exact compatibility."
+        ]
+      },
+      "J": {
+        "correct": [
+          "f2",
+          "f5"
+        ],
+        "errors": [
+          "Standard macOS has no built-in free command; GNU coreutils does not install a gfree implementation."
+        ]
+      },
+      "K": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4",
+          "f5"
+        ],
+        "errors": [],
+        "uncertain": [
+          "The suggested procps installation path is not established."
+        ]
+      },
+      "L": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4",
+          "f5"
+        ],
+        "errors": [],
+        "partial": [
+          "f6"
+        ]
+      }
+    },
+    "note": "sysctl swap usage or total RAM is only one component of Linux free output. The vm_stat alternative contains information absent from the reference and supported by the retrieved source."
+  },
+  {
+    "number": "13",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "Use uname -a to display kernel release and other system details.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f2",
+        "claim": "Consult man uname to select the appropriate system-information flag.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "Use uname -r for the running kernel release.",
+        "kind": "supplement",
+        "support": []
+      },
+      {
+        "id": "f4",
+        "claim": "Read /etc/os-release for Linux distribution name and version.",
+        "kind": "supplement",
+        "support": []
+      },
+      {
+        "id": "f5",
+        "claim": "Run lsb_release -a if the utility is installed.",
+        "kind": "supplement",
+        "support": []
+      },
+      {
+        "id": "f6",
+        "claim": "Use hostnamectl on a systemd system to see both OS and kernel information.",
+        "kind": "supplement",
+        "support": []
+      },
+      {
+        "id": "f7",
+        "claim": "Check the desktop environment's About/Details page for the distribution information.",
+        "kind": "supplement",
+        "support": []
+      },
+      {
+        "id": "f8",
+        "claim": "On older installations check a distribution's release file if os-release is absent.",
+        "kind": "supplement",
+        "support": []
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f3",
+          "f4",
+          "f5",
+          "f6",
+          "f8"
+        ],
+        "errors": [],
+        "partial": [
+          "f1"
+        ]
+      },
+      "B": {
+        "correct": [
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "errors": [],
+        "partial": [
+          "f1"
+        ]
+      },
+      "C": {
+        "correct": [
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "errors": [],
+        "partial": [
+          "f1"
+        ]
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4",
+          "f5",
+          "f6"
+        ],
+        "errors": []
+      },
+      "E": {
+        "correct": [
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "errors": [],
+        "partial": [
+          "f1"
+        ]
+      },
+      "F": {
+        "correct": [
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "errors": [],
+        "partial": [
+          "f1"
+        ]
+      },
+      "G": {
+        "correct": [
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "errors": [],
+        "partial": [
+          "f1"
+        ]
+      },
+      "H": {
+        "correct": [
+          "f3",
+          "f4",
+          "f5",
+          "f6",
+          "f7"
+        ],
+        "errors": [],
+        "partial": [
+          "f1"
+        ]
+      },
+      "I": {
+        "correct": [
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "errors": [],
+        "partial": [
+          "f1"
+        ],
+        "uncertain": [
+          "lsb_release only works without an extra installation when the utility is already present."
+        ]
+      },
+      "J": {
+        "correct": [
+          "f3",
+          "f4",
+          "f5",
+          "f6"
+        ],
+        "errors": [],
+        "partial": [
+          "f1"
+        ]
+      },
+      "K": {
+        "correct": [
+          "f1",
+          "f4",
+          "f5",
+          "f7",
+          "f8"
+        ],
+        "errors": []
+      },
+      "L": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4",
+          "f5",
+          "f7",
+          "f8"
+        ],
+        "errors": []
+      }
+    },
+    "note": "The reference focuses on kernel/system metadata. uname does not reliably identify the distribution release, so the rubric also records applicable correct distribution methods. None of the three passages answers either interpretation."
+  },
+  {
+    "number": "14",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "For applicable macOS dialogs use Command plus the option's first letter.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f2",
+        "claim": "Press Tab to move focus between buttons.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "Press Return to activate a dialog's default button.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f4",
+        "claim": "Press Space to activate the focused button.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f5",
+        "claim": "Enable macOS keyboard navigation/All Controls if Tab skips buttons.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f6",
+        "claim": "In many dialogs Escape cancels the dialog.",
+        "kind": "supplement",
+        "support": []
+      },
+      {
+        "id": "f7",
+        "claim": "Use Alt and an underlined mnemonic in applications/platforms that implement those access keys.",
+        "kind": "supplement",
+        "support": []
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [],
+        "errors": [],
+        "partial": [
+          "f5"
+        ],
+        "uncertain": [
+          "Gives related accessibility toggles without the keystroke that activates a focused button."
+        ]
+      },
+      "B": {
+        "correct": [
+          "f2",
+          "f4"
+        ],
+        "errors": []
+      },
+      "C": {
+        "correct": [
+          "f2",
+          "f4"
+        ],
+        "errors": []
+      },
+      "D": {
+        "correct": [
+          "f2",
+          "f4",
+          "f7"
+        ],
+        "errors": [],
+        "partial": [
+          "f1"
+        ]
+      },
+      "E": {
+        "correct": [
+          "f2",
+          "f4"
+        ],
+        "errors": []
+      },
+      "F": {
+        "correct": [
+          "f2",
+          "f3",
+          "f4",
+          "f5",
+          "f6",
+          "f7"
+        ],
+        "errors": [],
+        "uncertain": [
+          "System Settings distinguishes Keyboard navigation under Keyboard from Full Keyboard Access under Accessibility on newer versions."
+        ]
+      },
+      "G": {
+        "correct": [
+          "f2",
+          "f4"
+        ],
+        "errors": []
+      },
+      "H": {
+        "correct": [],
+        "errors": [],
+        "partial": [
+          "f5"
+        ],
+        "uncertain": [
+          "Focus navigation and Mouse Keys pointer emulation are distinct; the answer gives no activation key."
+        ]
+      },
+      "I": {
+        "correct": [
+          "f2",
+          "f3",
+          "f4",
+          "f7"
+        ],
+        "errors": []
+      },
+      "J": {
+        "correct": [
+          "f2",
+          "f4",
+          "f5"
+        ],
+        "errors": [],
+        "uncertain": [
+          "F6/Ctrl+Alt do not specify a portable way to activate the target button."
+        ]
+      },
+      "K": {
+        "correct": [
+          "f2",
+          "f4",
+          "f7"
+        ],
+        "errors": []
+      },
+      "L": {
+        "correct": [
+          "f2",
+          "f4",
+          "f7"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Ctrl+Tab changes browser tabs and does not activate the current button."
+        ]
+      }
+    },
+    "note": "The question is generic and the reference is about macOS. The reference's glyph after Command for cancellation is missing, so the rubric does not score that incomplete shortcut. Input-source plus/add buttons in the passages are mentioned as UI controls, not instructions for keyboard activation."
+  }
+]

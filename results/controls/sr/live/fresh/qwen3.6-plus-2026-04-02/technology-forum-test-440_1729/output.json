@@ -1,0 +1,32 @@
+{
+  "pair_id": "technology-forum-test-440|qwen3.6-plus-2026-04-02|1729",
+  "qid": "technology-forum-test-440",
+  "model": "qwen3.6-plus-2026-04-02",
+  "seed": 1729,
+  "retrieved_ids": [
+    "lotte-tech-test-390875-3",
+    "lotte-tech-test-390599-1",
+    "lotte-tech-test-234009-1"
+  ],
+  "disposition": "plan_used",
+  "validation": {
+    "parse_status": "valid",
+    "errors": [],
+    "content_word_count": 51,
+    "within_target_words": false,
+    "finish_reason": "stop",
+    "semantic_truth_verified": false,
+    "forward_raw": true
+  },
+  "stage_keys": {
+    "planner": "372e6c418475252965c9982f786b3802ee5b23635f749e1460b9445baf73dcd5",
+    "R": "d65129ae70e8ee76423b77dfa3059a9ffc212dd3a5de0d4ad737d8d87dc73c91",
+    "SR": "098f696f0e5a0b5c5a36a29d7c4e305f43c055f7837e34e0f1fa202a4829dd02"
+  },
+  "stage_status": {
+    "planner": "success",
+    "R": "success",
+    "SR": "success"
+  },
+  "physical_submissions": 3
+}

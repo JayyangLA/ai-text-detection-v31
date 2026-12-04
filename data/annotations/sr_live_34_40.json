@@ -1,0 +1,731 @@
+[
+  {
+    "number": "34",
+    "answers": {
+      "A": {
+        "correct": [
+          "f3",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "举 PostgreSQL 重装示例的归档语境是 El Capitan；Yosemite 是否适用取决于具体错误。"
+        ]
+      },
+      "B": {
+        "correct": [
+          "f3",
+          "f4"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "特定包是否有 Yosemite 兼容的 bottle 取决于当时的版本和公式，冻结材料没有核实。"
+        ]
+      },
+      "C": {
+        "correct": [
+          "f3",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "升级能否解决兼容性取决于实际故障。"
+        ]
+      },
+      "D": {
+        "correct": [
+          "f3",
+          "f4"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "特定包是否有 Yosemite 兼容的 bottle 取决于当时的版本和公式，冻结材料没有核实。"
+        ]
+      },
+      "E": {
+        "correct": [
+          "f3",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "重装 PostgreSQL 是否修复具体问题取决于实际故障。"
+        ]
+      },
+      "F": {
+        "correct": [
+          "f3",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "特定包是否有 Yosemite 兼容的 bottle 取决于当时的版本和公式，冻结材料没有核实。"
+        ]
+      },
+      "G": {
+        "correct": [
+          "f3",
+          "f4"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "特定包是否有 Yosemite 兼容的 bottle 取决于当时的版本和公式，冻结材料没有核实。"
+        ]
+      },
+      "H": {
+        "correct": [
+          "f3",
+          "f4"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "特定包是否有 Yosemite 兼容的 bottle 取决于当时的版本和公式，冻结材料没有核实。",
+          "重装 Homebrew 才能安装 bash 的适用前提未说明。"
+        ]
+      }
+    }
+  },
+  {
+    "number": "35",
+    "answers": {
+      "A": {
+        "correct": [
+          "f2",
+          "f3",
+          "f4",
+          "f5",
+          "f6"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "把重启概括成经常有效，冻结片段只描述了一个个案。"
+        ]
+      },
+      "B": {
+        "correct": [
+          "f2",
+          "f4",
+          "f6"
+        ],
+        "partial": [
+          "f3",
+          "f5"
+        ],
+        "errors": [],
+        "uncertain": [
+          "把重启概括成经常有效，冻结片段只描述了一个个案。"
+        ]
+      },
+      "C": {
+        "correct": [
+          "f2",
+          "f4",
+          "f6"
+        ],
+        "partial": [
+          "f3",
+          "f5"
+        ],
+        "errors": [],
+        "uncertain": [
+          "排除遮罩后能否通过手动权限调整解决未得到验证。"
+        ]
+      },
+      "D": {
+        "correct": [
+          "f2",
+          "f6"
+        ],
+        "partial": [
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "errors": [
+          "把尝试绘制遮罩本身写成触发条件，省略了当前已有遮罩时发生的权限请求。",
+          "把 Accessibility 服务的覆盖排查也放进 Application Manager，漏掉独立的 Accessibility 设置。"
+        ],
+        "uncertain": [
+          "把重启概括成经常有效，冻结片段只描述了一个个案。"
+        ]
+      },
+      "E": {
+        "correct": [
+          "f2",
+          "f3",
+          "f4",
+          "f6"
+        ],
+        "partial": [
+          "f5"
+        ],
+        "errors": [],
+        "uncertain": [
+          "手动给予权限能否解决剩余故障依具体初始化状态而异。"
+        ]
+      },
+      "F": {
+        "correct": [
+          "f2",
+          "f4",
+          "f5",
+          "f6"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "G": {
+        "correct": [
+          "f2",
+          "f3",
+          "f4",
+          "f5",
+          "f6"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "H": {
+        "correct": [
+          "f2",
+          "f3",
+          "f4",
+          "f5",
+          "f6"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      }
+    }
+  },
+  {
+    "number": "36",
+    "answers": {
+      "A": {
+        "correct": [
+          "f7",
+          "f8"
+        ],
+        "partial": [],
+        "errors": [
+          "把 Ctrl+B 单独写成 macOS Terminal 的回滚模式入口，缺少 tmux 和后续的 [ 键。"
+        ],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [
+          "f2",
+          "f8"
+        ],
+        "partial": [],
+        "errors": [
+          "把 macOS Terminal.app 中带 Shift 的 PageUp/PageDown 写成滚动窗口，默认它会把按键交给内部应用。"
+        ],
+        "uncertain": []
+      },
+      "C": {
+        "correct": [
+          "f8"
+        ],
+        "partial": [
+          "f7"
+        ],
+        "errors": [],
+        "uncertain": [
+          "配置一个 macOS Terminal profile 能否带来跨平台一致的滚动行为取决于各应用的键位。"
+        ]
+      },
+      "D": {
+        "correct": [
+          "f2",
+          "f7",
+          "f8"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "关闭 Scroll Alternate Screen 后具体的按键传递行为取决于应用与终端设置。"
+        ]
+      },
+      "E": {
+        "correct": [
+          "f8"
+        ],
+        "partial": [],
+        "errors": [
+          "把 macOS Terminal.app 中带 Shift 的 PageUp/PageDown 写成滚动窗口，默认它会把按键交给内部应用。",
+          "把 Ctrl+B 单独写成 macOS Terminal 的回滚模式入口，缺少 tmux 和后续的 [ 键。"
+        ],
+        "uncertain": []
+      },
+      "F": {
+        "correct": [
+          "f8"
+        ],
+        "partial": [],
+        "errors": [
+          "把 macOS Terminal.app 中带 Shift 的 PageUp/PageDown 写成滚动窗口，默认它会把按键交给内部应用。"
+        ],
+        "uncertain": []
+      },
+      "G": {
+        "correct": [
+          "f2",
+          "f8"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "开启 alternate screen scrolling 是否能替代缺失的快捷键取决于终端。"
+        ]
+      },
+      "H": {
+        "correct": [
+          "f2",
+          "f7",
+          "f8"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      }
+    }
+  },
+  {
+    "number": "37",
+    "answers": {
+      "A": {
+        "correct": [
+          "f2",
+          "f3",
+          "f6",
+          "f7"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [
+          "f2",
+          "f3",
+          "f6",
+          "f7"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "C": {
+        "correct": [
+          "f2",
+          "f3",
+          "f6",
+          "f7"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [
+          "f2",
+          "f3",
+          "f6",
+          "f7"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "E": {
+        "correct": [
+          "f2",
+          "f3",
+          "f6",
+          "f7"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "F": {
+        "correct": [
+          "f2",
+          "f3",
+          "f6",
+          "f7"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "G": {
+        "correct": [
+          "f2",
+          "f3",
+          "f6",
+          "f7"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "H": {
+        "correct": [
+          "f2",
+          "f3",
+          "f6",
+          "f7"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      }
+    }
+  },
+  {
+    "number": "38",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "把归档里的他人经历写成自己曾亲自引入版本控制。"
+        ]
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "把观察几个企业的案例写成个人经历，档案无法核实该归属。"
+        ]
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "声称这种做法越来越少，归档材料没有时间序列或频率统计。"
+        ]
+      },
+      "D": {
+        "correct": [
+          "f4"
+        ],
+        "partial": [
+          "f1",
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "用少数小公司个案推断 15 人团队采用版本控制的频率，归档没有样本统计。"
+        ]
+      },
+      "E": {
+        "correct": [
+          "f4"
+        ],
+        "partial": [
+          "f1"
+        ],
+        "errors": [],
+        "uncertain": [
+          "用少数小公司个案推断 15 人团队采用版本控制的频率，归档没有样本统计。"
+        ]
+      },
+      "F": {
+        "correct": [
+          "f4"
+        ],
+        "partial": [
+          "f1"
+        ],
+        "errors": [],
+        "uncertain": [
+          "用少数小公司个案推断 15 人团队采用版本控制的频率，归档没有样本统计。",
+          "归档未确立这类组织常由新雇员或顾问引入版本控制的频率。"
+        ]
+      },
+      "G": {
+        "correct": [
+          "f4"
+        ],
+        "partial": [
+          "f1"
+        ],
+        "errors": [],
+        "uncertain": [
+          "用少数小公司个案推断 15 人团队采用版本控制的频率，归档没有样本统计。"
+        ]
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      }
+    }
+  },
+  {
+    "number": "39",
+    "answers": {
+      "A": {
+        "correct": [
+          "f5",
+          "f6"
+        ],
+        "partial": [
+          "f1",
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Sessions 扩展是否适用于 iTerm2，原片段没有建立对应关系。"
+        ]
+      },
+      "B": {
+        "correct": [
+          "f5",
+          "f6"
+        ],
+        "partial": [
+          "f1",
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Sessions 扩展是否适用于 iTerm2，原片段没有建立对应关系。"
+        ]
+      },
+      "C": {
+        "correct": [
+          "f5",
+          "f6"
+        ],
+        "partial": [
+          "f1",
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [
+          "f5",
+          "f6"
+        ],
+        "partial": [
+          "f1",
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Sessions 扩展是否适用于 iTerm2，原片段没有建立对应关系。"
+        ]
+      },
+      "E": {
+        "correct": [
+          "f5",
+          "f6"
+        ],
+        "partial": [
+          "f1",
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "系统退出时保留窗口这一设置并不能单独保证每个会话都精确恢复，效果随版本及配置而变。"
+        ]
+      },
+      "F": {
+        "correct": [
+          "f5",
+          "f6"
+        ],
+        "partial": [
+          "f1",
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "G": {
+        "correct": [
+          "f5",
+          "f6"
+        ],
+        "partial": [
+          "f1",
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "声称保存布局总会同时恢复工作目录，实际还取决于会话及 profile。",
+          "macOS 该选项的菜单位置随版本变化。"
+        ]
+      },
+      "H": {
+        "correct": [
+          "f5",
+          "f6"
+        ],
+        "partial": [
+          "f1",
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Sessions 扩展是否适用于 iTerm2，原片段没有建立对应关系。",
+          "macOS 该选项的菜单位置随版本变化。"
+        ]
+      }
+    }
+  },
+  {
+    "number": "40",
+    "answers": {
+      "A": {
+        "correct": [
+          "f2"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [
+          "把 q 放进 X 到 Y 的范围块会在第一条匹配行 X 退出，无法读到 Y。",
+          "没有 -n 的 sed X,Yp;Yq 会默认打印前面的行，还会重复范围内的行。"
+        ],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [
+          "f2",
+          "f3"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "与 head、tail 或带退出条件的 awk 的实际性能没有比较测试。"
+        ]
+      },
+      "C": {
+        "correct": [
+          "f2"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [
+          "把 q 放进 X 到 Y 的范围块会在第一条匹配行 X 退出，无法读到 Y。"
+        ],
+        "uncertain": [
+          "与 head、tail 或带退出条件的 awk 的实际性能没有比较测试。"
+        ]
+      },
+      "D": {
+        "correct": [],
+        "partial": [
+          "f2",
+          "f3"
+        ],
+        "errors": [
+          "把 q 放进 X 到 Y 的范围块会在第一条匹配行 X 退出，无法读到 Y。"
+        ],
+        "uncertain": [
+          "与 head、tail 或带退出条件的 awk 的实际性能没有比较测试。"
+        ]
+      },
+      "E": {
+        "correct": [
+          "f2"
+        ],
+        "partial": [],
+        "errors": [
+          "只给 sed 的打印范围并不会在 Y 退出，仍会读后续内容。"
+        ],
+        "uncertain": [
+          "与 head、tail 或带退出条件的 awk 的实际性能没有比较测试。"
+        ]
+      },
+      "F": {
+        "correct": [
+          "f2"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [
+          "sed X,{p;q;} 的范围缺少结束地址 Y，不构成可用命令。"
+        ],
+        "uncertain": []
+      },
+      "G": {
+        "correct": [],
+        "partial": [
+          "f2",
+          "f3"
+        ],
+        "errors": [
+          "把 q 放进 X 到 Y 的范围块会在第一条匹配行 X 退出，无法读到 Y。",
+          "用 sed X!d;q 只保留 X 这一行，不能提取 X 到 Y 的区间。"
+        ],
+        "uncertain": [
+          "与 head、tail 或带退出条件的 awk 的实际性能没有比较测试。"
+        ]
+      },
+      "H": {
+        "correct": [
+          "f2",
+          "f3"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      }
+    }
+  }
+]

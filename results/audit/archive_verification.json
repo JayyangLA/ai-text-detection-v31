@@ -1,0 +1,42 @@
+{
+  "questions": 40,
+  "passages": 120,
+  "answers": 480,
+  "scores": 2880,
+  "r_requests": 160,
+  "gold_doc_hit": 10,
+  "archive_file_sha256": {
+    "route_b3/formal/module_transfer_40/data/design.json": "60fb61c851d35769d3604210dd994b2ebc962d451c4bbe8fef46cd9ad2c92a9e",
+    "route_b3/formal/module_transfer_40/results/comparison.json": "0bba37d05e9d5bece7b7679c7f0275dda97b9778b3a0c12e002dfc758d1a96f1",
+    "route_b3/analysis/d_cross_domain/scores.json": "a8aa8dc99649d7408cf365eeb7087dc74cca2cee03f97cc2bb1ceb39b1ca0141",
+    "route_b3/source/protocol.json": "8506efafde62033d8cba808e980755a3f72b1e921e7a7a24c3e8cf1c21d38be1",
+    "route_b3/analysis/d_cross_domain/technology.jsonl": "3652dd1d6dde2b8cc450f3f48f41e4d37693bf82811b8d4bf6f764be4a07b50f",
+    "route_b3/formal/module_transfer/results/comparison.json": "7882fb4edd3a49f3c9c407f062793fd763152ff18cbf42a4502f646b7b47d7db",
+    "route_b3/analysis/d_cross_domain/design.json": "6bb21b40206eab75e5b971ea1bd64df90f6ac8a07d05da3c6db04777364b8b85",
+    "route_b3/formal/module_transfer/data/lfrqa_retrieval.json": "89a4b33b8371c462904df0755c7add8c0e68eac74173d5ae24541ee806997a3b",
+    "route_b3/formal/module_transfer/results/scores/fast_gpt2.json": "e3ca5f2b49663d54c5b0251a1a1ee282f9a067251962e6a79c3153823d7bcd0f",
+    "route_b3/formal/module_transfer/results/scores/desklib.json": "95d0adf0096b1e11acbb3434fa4b4a6aa70f1c91769788fffe9c43e77a9c770b",
+    "route_b3/formal/module_transfer/results/scores/roberta.json": "9d91ba290c1b8abec239a6ed3f529fb2ef1919701b5a306f580f9cf427cd7cd4",
+    "route_b3/formal/module_transfer/results/scores/superannotate.json": "b8f0ffb0dfd5e643abfd6eacfc1d4bab1f2829b2e50a98e678c297308dbe4bdf",
+    "route_b3/formal/module_transfer/results/scores/radar.json": "abc01b2262e6eb828e608ff30e4c3582f6e3e7d91062e233b62dcb4feede9ce0",
+    "route_b3/formal/module_transfer/results/scores/mage.json": "3c87615c739ba1343847d392a0956755cdedfadc8cd80201bb3d6ed7ba735154",
+    "route_b3/formal/module_transfer_40/data/lfrqa_retrieval.json": "6bcc3b299b26ca658a0f7ba1606fcb46731ee38e7885ded387f9e7df27b62b85",
+    "route_b3/formal/module_transfer_40/results/scores/fast_gpt2.json": "ac06c6173bdfe6b28d03fea5b6819c8dd4df23922f5b9f500e4c1147eb4e9008",
+    "route_b3/formal/module_transfer_40/results/scores/desklib.json": "e11dd2c3d8c844b4e1eca7275411811f7cb04f75524c386ebae2d0c138b056f6",
+    "route_b3/formal/module_transfer_40/results/scores/roberta.json": "c34c59b4f0b1e8a381953afae60f612ac5833afc4246bffbb59cb5e86d18e846",
+    "route_b3/formal/module_transfer_40/results/scores/superannotate.json": "7d279b0195846135fc19a64f8d7b433b8279e843d311a8c5844252a8f8a5b36e",
+    "route_b3/formal/module_transfer_40/results/scores/radar.json": "02cb23bca744a2a3e18a39e8191f71919c17938f535ff465db067b22627cfcc3",
+    "route_b3/formal/module_transfer_40/results/scores/mage.json": "dd1fc99be351ed9ea55a7857705db0eb071bfaf9638813a0d67ef29f937fd1c8"
+  },
+  "annotation_file_sha256": {
+    "01-14.json": "bc5e37dcd2edd1b80fc6c68c051642b5ba795bf601ea37e26e5a56642aaedfe1",
+    "15-28.json": "8ab43c03cb8bb4517955c2b83d1c73065af2e2991383e43a532ec7908873abf6",
+    "29-40.json": "c2a8d0856b6c45196f8384fbd8a4b493f715012f60aba1daf50ce97d9c4a2ff4"
+  },
+  "factor_effects_file_sha256": "a5841c12195517133841bd4570d3a6565e24c7bf22021e61082b2d170dcbe38e",
+  "published_condition_metrics": 72,
+  "retrieval_pairs": 320,
+  "published_pair_intervals": 48,
+  "retrieval_score_comparisons": 1920,
+  "lfrqa_planning_pairs": 160
+}

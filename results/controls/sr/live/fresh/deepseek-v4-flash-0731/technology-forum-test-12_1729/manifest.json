@@ -1,0 +1,11 @@
+{
+  "signature": "165c0e5061709957e9cfa14da2758f2eb544e411c42613a3c70c7db5e99584f5",
+  "inputs": {
+    "mode": "live",
+    "b31_control": "SR",
+    "analysis_mode": "fresh",
+    "pair_id": "technology-forum-test-12|deepseek-v4-flash-0731|1729",
+    "r_writer_request_sha256": "e432ffeedceb5d973eea4d90aa2c9078740254ec4f4145a6cb5b69a28122329e",
+    "sr_planner_request_sha256": "2aafe692fb2d54d8ccfba084f6de71a7958f26d28ea51440d8628c2eed94b735"
+  }
+}

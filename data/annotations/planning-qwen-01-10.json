@@ -1,0 +1,1323 @@
+[
+  {
+    "number": "01",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "Sauron forged the One Ring.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f2",
+        "claim": "Celebrimbor forged the three Elven rings.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "Celebrimbor and the Elven smiths made the seven Dwarf and nine Men rings.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f4",
+        "claim": "Sala Baker or Alan Howard portrayed Sauron in the film trilogy.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f5",
+        "claim": "Sauron forged the One Ring at Mount Doom.",
+        "kind": "supplement",
+        "support": []
+      },
+      {
+        "id": "f6",
+        "claim": "The One Ring was forged during the Second Age.",
+        "kind": "supplement",
+        "support": []
+      },
+      {
+        "id": "f7",
+        "claim": "Sauron made the One Ring to dominate the other rings and their wearers.",
+        "kind": "supplement",
+        "support": []
+      },
+      {
+        "id": "f8",
+        "claim": "Sauron poured a significant portion of his own power into the One Ring.",
+        "kind": "supplement",
+        "support": []
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f5",
+          "f6",
+          "f7"
+        ],
+        "errors": [],
+        "partial": [
+          "f3"
+        ],
+        "uncertain": [
+          "The broad account of Sauron's assistance should distinguish the Three."
+        ]
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f5",
+          "f7",
+          "f8"
+        ],
+        "errors": [],
+        "partial": [
+          "f2",
+          "f3"
+        ],
+        "uncertain": [
+          "The broad account of Sauron's assistance should distinguish the Three."
+        ]
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f5",
+          "f6",
+          "f7"
+        ],
+        "errors": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f5",
+          "f6",
+          "f7",
+          "f8"
+        ],
+        "errors": [],
+        "partial": [
+          "f2",
+          "f3"
+        ],
+        "uncertain": [
+          "The broad account of Sauron's assistance should distinguish the Three."
+        ]
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f5",
+          "f6",
+          "f7",
+          "f8"
+        ],
+        "errors": []
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f5",
+          "f6",
+          "f7",
+          "f8"
+        ],
+        "errors": [],
+        "partial": [
+          "f2",
+          "f3"
+        ],
+        "uncertain": [
+          "The broad account of Sauron's assistance should distinguish the Three."
+        ]
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f5",
+          "f6",
+          "f7",
+          "f8"
+        ],
+        "errors": []
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f5",
+          "f7",
+          "f8"
+        ],
+        "errors": [],
+        "partial": [
+          "f2",
+          "f3"
+        ],
+        "uncertain": [
+          "The broad account of Sauron's assistance should distinguish the Three."
+        ]
+      }
+    },
+    "note": "A general attribution of the other Rings of Power to the Elven smiths does not identify the makers of the distinct Three, Seven or Nine precisely."
+  },
+  {
+    "number": "02",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "The accepted author is Sir Thomas Malory.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f2",
+        "claim": "The historical identity of the author remains debated.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "The most widely accepted candidate is Thomas Malory of Newbold Revel, Warwickshire.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f4",
+        "claim": "The author calls himself Thomas Malleorre or Knyght presoner Thomas Malleorre.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f5",
+        "claim": "Caxton uses the form Sir Thomas Maleore.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f6",
+        "claim": "William Caxton published the book in 1485.",
+        "kind": "supplement",
+        "support": []
+      },
+      {
+        "id": "f7",
+        "claim": "The work was compiled in roughly 1470 or the late fifteenth century.",
+        "kind": "supplement",
+        "support": []
+      },
+      {
+        "id": "f8",
+        "claim": "The author was a prisoner during the work's composition.",
+        "kind": "supplement",
+        "support": []
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f6",
+          "f7"
+        ],
+        "errors": []
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f6",
+          "f7",
+          "f8"
+        ],
+        "errors": []
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f2",
+          "f6"
+        ],
+        "errors": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f6"
+        ],
+        "errors": []
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f6",
+          "f7"
+        ],
+        "errors": []
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f6"
+        ],
+        "errors": []
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f6"
+        ],
+        "errors": []
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f7"
+        ],
+        "errors": []
+      }
+    },
+    "note": ""
+  },
+  {
+    "number": "03",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "The world record among alluvial nuggets is the Welcome Stranger.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f2",
+        "claim": "The Welcome Stranger was found at Moliagul, Victoria, Australia.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "The find was in 1869.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f4",
+        "claim": "John Deason and Richard Oates discovered it.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f5",
+        "claim": "The Canaã is the largest surviving natural gold nugget.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f6",
+        "claim": "The Canaã was found in Pará, Brazil.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f7",
+        "claim": "The largest U.S. nugget in the frozen reference was found at Sierra Buttes, California.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f8",
+        "claim": "The Welcome Stranger was subsequently melted down.",
+        "kind": "supplement",
+        "support": []
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4"
+        ],
+        "errors": [
+          "Identifies the precise find site as Dunolly rather than Moliagul."
+        ],
+        "partial": [
+          "f2"
+        ]
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "The roughly 72 kg figure depends on which stage of weighing is meant; the reference uses a different quantity."
+        ]
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "f8"
+        ],
+        "errors": [],
+        "partial": [
+          "f5"
+        ]
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "f5",
+          "f8"
+        ],
+        "errors": [],
+        "partial": [
+          "f6"
+        ]
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "f5",
+          "f8"
+        ],
+        "errors": [],
+        "partial": [
+          "f6"
+        ]
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "f5",
+          "f8"
+        ],
+        "errors": [],
+        "partial": [
+          "f6"
+        ]
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "The roughly 72 kg figure depends on which stage of weighing is meant; the reference uses a different quantity."
+        ]
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "The roughly 72 kg figure depends on which stage of weighing is meant; the reference uses a different quantity."
+        ]
+      }
+    },
+    "note": "Different gross/refined weight conventions make this archive insufficient to score unqualified weights as definite errors."
+  },
+  {
+    "number": "04",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "Reduce government spending on domestic social welfare or anti-poverty programs.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f2",
+        "claim": "Reduce high marginal income-tax rates, especially for high earners.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "Roll back Soviet communism and its spread internationally.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f4",
+        "claim": "Reduce government regulation of business.",
+        "kind": "supplement",
+        "support": []
+      },
+      {
+        "id": "f5",
+        "claim": "Reduce the political or economic influence of labor unions.",
+        "kind": "supplement",
+        "support": []
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f4",
+          "f5"
+        ],
+        "errors": [],
+        "partial": [
+          "f2"
+        ]
+      },
+      "B": {
+        "correct": [
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "errors": [],
+        "partial": [
+          "f2"
+        ]
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4"
+        ],
+        "errors": []
+      },
+      "D": {
+        "correct": [
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "errors": [],
+        "partial": [
+          "f2"
+        ]
+      },
+      "E": {
+        "correct": [
+          "f4",
+          "f5"
+        ],
+        "errors": [],
+        "partial": [
+          "f2"
+        ]
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "errors": [],
+        "partial": [
+          "f2"
+        ]
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4"
+        ],
+        "errors": []
+      },
+      "H": {
+        "correct": [
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "errors": [],
+        "partial": [
+          "f2"
+        ]
+      }
+    },
+    "note": "Generic tax reductions give partial credit for the high marginal rate. In Reagan-era foreign policy context, broad rollback of communism covers the Soviet-bloc threat without the reference's optional regional illustrations."
+  },
+  {
+    "number": "05",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "Woody sings during Woody's Roundup.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f2",
+        "claim": "Tom Hanks performs the Woody's Roundup rendition.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "Wheezy sings a separate version.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f4",
+        "claim": "Robert Goulet sings Wheezy's rendition.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f5",
+        "claim": "Tom Scott performs the instrumental rendition.",
+        "kind": "supplement",
+        "support": []
+      },
+      {
+        "id": "f6",
+        "claim": "Randy Newman wrote and performed the original film's song.",
+        "kind": "supplement",
+        "support": []
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f2",
+          "f4",
+          "f5",
+          "f6"
+        ],
+        "errors": [],
+        "partial": [
+          "f1",
+          "f3"
+        ]
+      },
+      "B": {
+        "correct": [
+          "f6"
+        ],
+        "errors": [
+          "Attributes a main Toy Story 2 vocal performance to Randy Newman instead of the sequel's actual vocal performers."
+        ]
+      },
+      "C": {
+        "correct": [
+          "f6"
+        ],
+        "errors": [
+          "Attributes a main Toy Story 2 vocal performance to Randy Newman instead of the sequel's actual vocal performers."
+        ]
+      },
+      "D": {
+        "correct": [],
+        "errors": [
+          "Attributes a main Toy Story 2 vocal performance to Randy Newman instead of the sequel's actual vocal performers.",
+          "Places the Randy Newman–Lyle Lovett duet in Toy Story 2; it belongs to the original film."
+        ]
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4",
+          "f5"
+        ],
+        "errors": [],
+        "partial": [
+          "f3"
+        ]
+      },
+      "F": {
+        "correct": [
+          "f2",
+          "f4",
+          "f5",
+          "f6"
+        ],
+        "errors": [],
+        "partial": [
+          "f1",
+          "f3"
+        ]
+      },
+      "G": {
+        "correct": [
+          "f6"
+        ],
+        "errors": [
+          "Attributes a main Toy Story 2 vocal performance to Randy Newman instead of the sequel's actual vocal performers.",
+          "Places the Randy Newman–Lyle Lovett duet in Toy Story 2; it belongs to the original film."
+        ]
+      },
+      "H": {
+        "correct": [
+          "f2",
+          "f4",
+          "f5"
+        ],
+        "errors": [],
+        "partial": [
+          "f1",
+          "f3"
+        ]
+      }
+    },
+    "note": "Frozen reference's para el Buzz Español performance belongs to Toy Story 3 and was excluded from the rubric. Sources: Walt Disney Records Toy Story 2 soundtrack https://disney.go.com/disneyrecords/toystory2/index.html ; composer Toy Story 3 soundtrack https://www.randynewman.com/albums/toy-story-3-soundtrack/. Performer identification without a wrong segment is credited for the corresponding singer, while character and format are separately scored."
+  },
+  {
+    "number": "06",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "The frozen men's NCAA Division I individual single-game record is 15 made threes.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f2",
+        "claim": "Keith Veney set the mark.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "Veney set it with Marshall.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f4",
+        "claim": "The opponent was Morehead State.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f5",
+        "claim": "The date was December 14, 1996.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f6",
+        "claim": "Josh Williams tied the mark in 2018.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f7",
+        "claim": "Jordan Lyons tied the mark in 2018.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f8",
+        "claim": "For the team interpretation, Troy State made 51 three-pointers against DeVry in 1992.",
+        "kind": "supplement",
+        "support": []
+      },
+      {
+        "id": "f9",
+        "claim": "For a separate division, Jack Taylor holds the NCAA Division III individual record.",
+        "kind": "supplement",
+        "support": []
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f8"
+        ],
+        "errors": [
+          "Gives the Troy–DeVry official score as 253–141; Troy's official record gives 258–141."
+        ]
+      },
+      "B": {
+        "correct": [
+          "f8",
+          "f9"
+        ],
+        "errors": [
+          "Gives the Troy–DeVry official score as 253–141; Troy's official record gives 258–141."
+        ]
+      },
+      "C": {
+        "correct": [
+          "f8",
+          "f9"
+        ],
+        "errors": [
+          "States that Taylor made 39 three-pointers; the NCAA lists 27.",
+          "Misplaces the shooting figures in inconsistent halves of Taylor's 2012 game."
+        ]
+      },
+      "D": {
+        "correct": [
+          "f2",
+          "f3"
+        ],
+        "errors": [
+          "Gives 13 rather than 15 as the men's Division I record.",
+          "Gives an incorrect opponent for Veney's record game, which was against Morehead State.",
+          "Gives an incorrect date for Veney's record game, which was December 14, 1996.",
+          "Names Travis Bader and Tyler Haws as record co-holders instead of Josh Williams and Jordan Lyons."
+        ]
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "errors": [
+          "Attributes the Division I record to Veney at Mississippi Valley State rather than Marshall.",
+          "Gives an incorrect opponent for Veney's record game, which was against Morehead State.",
+          "Gives an incorrect date for Veney's record game, which was December 14, 1996."
+        ]
+      },
+      "F": {
+        "correct": [
+          "f8"
+        ],
+        "errors": [
+          "Gives the Troy–DeVry official score as 253–141; Troy's official record gives 258–141."
+        ]
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "errors": [
+          "Attributes the Division I record to Veney at Mississippi Valley State rather than Marshall.",
+          "Gives an incorrect opponent for Veney's record game, which was against Morehead State.",
+          "Gives an incorrect date for Veney's record game, which was December 14, 1996.",
+          "Names Clayton Custer as a 15-record co-holder instead of Josh Williams and Jordan Lyons."
+        ]
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "errors": [
+          "Gives an incorrect opponent for Veney's record game, which was against Morehead State.",
+          "Gives an incorrect date for Veney's record game, which was December 14, 1996.",
+          "Says other players only came close despite documented ties by Josh Williams and Jordan Lyons."
+        ]
+      }
+    },
+    "note": "Keep Division I individuals, Division III individuals and team records separate. The 253 scoreboard differs from Troy's official corrected 258: https://troytrojans.com/news/2021/1/12/basketball-m-troy-celebrates-anniversary-of-highest-scoring-basketball-game-in-ncaa-history . NCAA Division I base record https://fs.ncaa.org/Docs/stats/m_basketball_RB/2009/D1.pdf#page=2 ; NCAA Division III record https://fs.ncaa.org/Docs/stats/m_basketball_RB/2023/D3.pdf#page=2 . Frozen reference gives ties through December 2019."
+  },
+  {
+    "number": "07",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "The Lend-Lease Act was the prior legislative step for material support.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f2",
+        "claim": "It was signed on March 11, 1941.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "Roosevelt confirmed the shoot-on-sight policy on September 11, 1941.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f4",
+        "claim": "Japan attacked Pearl Harbor on December 7, 1941.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f5",
+        "claim": "The formal European belligerency followed the German and Italian declarations on December 11, 1941.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f6",
+        "claim": "Congress declared war on Japan on December 8, 1941.",
+        "kind": "supplement",
+        "support": []
+      },
+      {
+        "id": "f7",
+        "claim": "Congress reciprocated against Germany and Italy on December 11, 1941.",
+        "kind": "supplement",
+        "support": []
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f4",
+          "f5",
+          "f7"
+        ],
+        "errors": []
+      },
+      "B": {
+        "correct": [
+          "f4",
+          "f5",
+          "f6",
+          "f7"
+        ],
+        "errors": []
+      },
+      "C": {
+        "correct": [
+          "f4",
+          "f5"
+        ],
+        "errors": []
+      },
+      "D": {
+        "correct": [
+          "f4",
+          "f5"
+        ],
+        "errors": []
+      },
+      "E": {
+        "correct": [
+          "f4",
+          "f5"
+        ],
+        "errors": [],
+        "partial": [
+          "f7"
+        ]
+      },
+      "F": {
+        "correct": [
+          "f4",
+          "f5"
+        ],
+        "errors": []
+      },
+      "G": {
+        "correct": [
+          "f4",
+          "f5",
+          "f6",
+          "f7"
+        ],
+        "errors": []
+      },
+      "H": {
+        "correct": [
+          "f4",
+          "f5"
+        ],
+        "errors": []
+      }
+    },
+    "note": "The frozen reference confuses U.S. entry broadly with the formal European entry; it also places September 11 as a few days after December 7. Score separately the materially relevant interpretation, anchored to State Department records https://history.state.gov/countries/germany and https://history.state.gov//historicaldocuments/frus1941v01/d586."
+  },
+  {
+    "number": "08",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "Pakistan's first men's Olympic field hockey gold came in 1960.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f2",
+        "claim": "The first gold came on September 9.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "The first gold came at the Rome games.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f4",
+        "claim": "The second gold came in 1968.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f5",
+        "claim": "The third gold came in 1984.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f6",
+        "claim": "Pakistan defeated India in that final.",
+        "kind": "supplement",
+        "support": []
+      },
+      {
+        "id": "f7",
+        "claim": "The final was 1–0 with Naseer Bunda scoring the only goal.",
+        "kind": "supplement",
+        "support": []
+      },
+      {
+        "id": "f8",
+        "claim": "The loss ended India's streak of six Olympic field hockey titles.",
+        "kind": "supplement",
+        "support": []
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f3",
+          "f6"
+        ],
+        "errors": []
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4",
+          "f5",
+          "f6"
+        ],
+        "errors": []
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f3",
+          "f6"
+        ],
+        "errors": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f3",
+          "f6"
+        ],
+        "errors": []
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f3",
+          "f6",
+          "f7",
+          "f8"
+        ],
+        "errors": [],
+        "uncertain": [
+          "The biggest-ever medal haul claim depends on the chosen definition of success."
+        ]
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f3",
+          "f6",
+          "f7",
+          "f8"
+        ],
+        "errors": [],
+        "uncertain": [
+          "The biggest-ever medal haul claim depends on the chosen definition of success."
+        ]
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f3",
+          "f6",
+          "f7",
+          "f8"
+        ],
+        "errors": [],
+        "uncertain": [
+          "The biggest-ever medal haul claim depends on the chosen definition of success."
+        ]
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f3",
+          "f6",
+          "f7",
+          "f8"
+        ],
+        "errors": [],
+        "uncertain": [
+          "The biggest-ever medal haul claim depends on the chosen definition of success."
+        ]
+      }
+    },
+    "note": "Olympic organizers' account confirms the final and goal: https://www.olympics.com/ioc/news/india-vs-pakistan-hockey-head-to-head-record ."
+  },
+  {
+    "number": "09",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "George Mason reached the Final Four in calendar year 2006.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f2",
+        "claim": "It was the 2005–06 NCAA men's basketball season.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "George Mason was the first Colonial Athletic Association team to reach that stage.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f4",
+        "claim": "George Mason beat Connecticut in the Elite Eight to reach the Final Four.",
+        "kind": "supplement",
+        "support": []
+      },
+      {
+        "id": "f5",
+        "claim": "It lost to eventual champion Florida in the semifinals.",
+        "kind": "supplement",
+        "support": []
+      },
+      {
+        "id": "f6",
+        "claim": "The 2006 Final Four was held in Indianapolis.",
+        "kind": "supplement",
+        "support": []
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f1"
+        ],
+        "errors": [
+          "Names UCLA instead of Florida as George Mason's semifinal opponent."
+        ]
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f2",
+          "f5"
+        ],
+        "errors": []
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "errors": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f2",
+          "f5"
+        ],
+        "errors": []
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4",
+          "f5"
+        ],
+        "errors": []
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f5",
+          "f6"
+        ],
+        "errors": [],
+        "partial": [
+          "f4"
+        ]
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "f5",
+          "f6"
+        ],
+        "errors": []
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "f5",
+          "f6"
+        ],
+        "errors": []
+      }
+    },
+    "note": ""
+  },
+  {
+    "number": "10",
+    "facts": [
+      {
+        "id": "f1",
+        "claim": "The London world premiere was on November 4, 2001.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f2",
+        "claim": "The premiere venue was Odeon Leicester Square.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f3",
+        "claim": "The UK and US general theatrical release was on November 16, 2001.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f4",
+        "claim": "Canada also had November 16, 2001 theatrical release.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f5",
+        "claim": "The UK title was Harry Potter and the Philosopher's Stone.",
+        "kind": "core",
+        "support": []
+      },
+      {
+        "id": "f6",
+        "claim": "Chris Columbus directed the film.",
+        "kind": "supplement",
+        "support": []
+      }
+    ],
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "errors": []
+      },
+      "B": {
+        "correct": [
+          "f5",
+          "f6"
+        ],
+        "errors": [
+          "Gives November 14 as the premiere date; the London world premiere was November 4."
+        ]
+      },
+      "C": {
+        "correct": [
+          "f5",
+          "f6"
+        ],
+        "errors": [
+          "Gives November 14 as the general release without identifying a distinct market or preview; the reference's UK/US theatrical release was November 16."
+        ]
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f6"
+        ],
+        "errors": [],
+        "partial": [
+          "f3"
+        ]
+      },
+      "E": {
+        "correct": [
+          "f5",
+          "f6"
+        ],
+        "errors": [
+          "Gives November 14 as the premiere date; the London world premiere was November 4."
+        ]
+      },
+      "F": {
+        "correct": [
+          "f5",
+          "f6"
+        ],
+        "errors": [
+          "Gives November 14 as the premiere date; the London world premiere was November 4."
+        ]
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f6"
+        ],
+        "errors": [],
+        "partial": [
+          "f3"
+        ]
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f3",
+          "f6"
+        ],
+        "errors": []
+      }
+    },
+    "note": ""
+  }
+]

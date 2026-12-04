@@ -1,0 +1,205 @@
+[
+  {
+    "number": "01",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f2",
+          "f7"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "f7"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f2",
+          "f7"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f7"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f2",
+          "f6",
+          "f7"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "The suggested exact “Allow display sleep” option placement / Never value depends on the Amphetamine version.",
+          "The -s assertion requires AC power."
+        ]
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f6",
+          "f7"
+        ],
+        "partial": [
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Whether the installation source applies to both apps is ambiguous.",
+          "The -s assertion requires AC power."
+        ]
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f7"
+        ],
+        "partial": [
+          "f4"
+        ],
+        "errors": [
+          "Treats system sleep as a typical direct result of locking; the lock does not inherently put macOS to sleep.",
+          "Assumes the display will remain on after preventing system sleep without a display sleep setting."
+        ],
+        "uncertain": []
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f2",
+          "f7"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "Whether a default indefinite Amphetamine session keeps the display on depends on the display sleep setting."
+        ]
+      }
+    }
+  },
+  {
+    "number": "24",
+    "answers": {
+      "A": {
+        "correct": [
+          "f3"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "The one-off open command does not explicitly request a new application instance."
+        ]
+      },
+      "C": {
+        "correct": [
+          "f3"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "Whether entering a split or opening a new tab preserves the directory depends on the profile settings.",
+          "Whether the open command uses a tab or a window may depend on configuration/version."
+        ]
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "partial": [],
+        "errors": [
+          "Offers Cmd+D as an option to open a tab even though it splits the current tab's pane."
+        ],
+        "uncertain": [
+          "Whether the open command uses a tab or a window may depend on configuration/version."
+        ]
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "The one-off open command does not explicitly request a new application instance."
+        ]
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Whether the open command uses a tab or a window may depend on configuration/version."
+        ]
+      },
+      "H": {
+        "correct": [
+          "f3"
+        ],
+        "partial": [
+          "f1"
+        ],
+        "errors": [
+          "Running cd \"$(pwd)\" in the current shell before Cmd+T leaves its directory unchanged and does not pass that directory to the new tab."
+        ],
+        "uncertain": [
+          "Names a possible top-level General setting instead of the documented profile Working Directory option.",
+          "Whether the open command uses a tab or a window may depend on configuration/version."
+        ]
+      }
+    }
+  }
+]

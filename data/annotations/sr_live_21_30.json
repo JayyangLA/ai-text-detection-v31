@@ -1,0 +1,1016 @@
+[
+  {
+    "number": "21",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "‘remove the current version’ could mean unlinking it or uninstalling it; brew unlink only removes symlinks."
+        ]
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "A formula from before 3.7 is not uniquely pinned to the requested patch release."
+        ]
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": []
+      }
+    }
+  },
+  {
+    "number": "22",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Whether a third-party launcher or task killer offers the stated action depends on device software and permissions."
+        ]
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "The claim that stock Android removed a feature present in earlier stock versions is not established by the reference.",
+          "Whether a third-party launcher or task killer offers the stated action depends on device software and permissions."
+        ]
+      },
+      "C": {
+        "correct": [],
+        "partial": [
+          "f1",
+          "f3"
+        ],
+        "errors": [
+          "Claims a third-party launcher can generally restore the ability to terminate every background application; clearing recent tasks does not guarantee background processes stop."
+        ],
+        "uncertain": [
+          "The claim that stock Android removed a feature present in earlier stock versions is not established by the reference.",
+          "Whether a third-party launcher or task killer offers the stated action depends on device software and permissions."
+        ]
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Whether a third-party launcher or task killer offers the stated action depends on device software and permissions."
+        ]
+      },
+      "E": {
+        "correct": [
+          "f1"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "The claim that stock Android removed a feature present in earlier stock versions is not established by the reference.",
+          "Whether a third-party launcher or task killer offers the stated action depends on device software and permissions."
+        ]
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Whether a third-party launcher or task killer offers the stated action depends on device software and permissions."
+        ]
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Whether a third-party launcher or task killer offers the stated action depends on device software and permissions."
+        ]
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Whether a third-party launcher or task killer offers the stated action depends on device software and permissions."
+        ]
+      }
+    }
+  },
+  {
+    "number": "23",
+    "answers": {
+      "A": {
+        "correct": [
+          "f2"
+        ],
+        "partial": [
+          "f1"
+        ],
+        "errors": [
+          "Claims depth-first find with deferred rmdir batches always detects newly empty parents in one traversal; batching can postpone removing children until after the parent was tested."
+        ],
+        "uncertain": [
+          "The optional rmdir -p has no explicit subtree stopping point and could ascend through empty ancestors."
+        ]
+      },
+      "B": {
+        "correct": [],
+        "partial": [
+          "f1"
+        ],
+        "errors": [
+          "Claims depth-first find with deferred rmdir batches always detects newly empty parents in one traversal; batching can postpone removing children until after the parent was tested."
+        ],
+        "uncertain": []
+      },
+      "C": {
+        "correct": [],
+        "partial": [
+          "f1"
+        ],
+        "errors": [
+          "Claims depth-first find with deferred rmdir batches always detects newly empty parents in one traversal; batching can postpone removing children until after the parent was tested."
+        ],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "The optional rmdir -p has no explicit subtree stopping point and could ascend through empty ancestors."
+        ]
+      },
+      "E": {
+        "correct": [
+          "f2"
+        ],
+        "partial": [
+          "f1"
+        ],
+        "errors": [
+          "Claims depth-first find with deferred rmdir batches always detects newly empty parents in one traversal; batching can postpone removing children until after the parent was tested."
+        ],
+        "uncertain": [
+          "The optional rmdir -p has no explicit subtree stopping point and could ascend through empty ancestors."
+        ]
+      },
+      "F": {
+        "correct": [
+          "f1"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "The optional rmdir -p has no explicit subtree stopping point and could ascend through empty ancestors.",
+          "The example already omits the root-preserving -mindepth 1 check."
+        ]
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      }
+    }
+  },
+  {
+    "number": "24",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "The default new-tab directory and split-pane inheritance depend on profile settings."
+        ]
+      },
+      "B": {
+        "correct": [
+          "f3"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "Whether open . -a iTerm selects an existing tab or opens a separate window depends on settings and version."
+        ]
+      },
+      "D": {
+        "correct": [
+          "f3"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "Whether open . -a iTerm selects an existing tab or opens a separate window depends on settings and version."
+        ]
+      },
+      "E": {
+        "correct": [
+          "f3"
+        ],
+        "partial": [],
+        "errors": [
+          "Presents the Cmd+D/Cmd+Shift+D split-pane shortcuts as opening tabs.",
+          "Claims the reuse-previous-directory profile setting cannot apply to tabs.",
+          "The proposed alias has no reliable tab-creation action or mechanism for passing the working directory."
+        ],
+        "uncertain": [
+          "Whether open . -a iTerm selects an existing tab or opens a separate window depends on settings and version."
+        ]
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "Whether open . -a iTerm selects an existing tab or opens a separate window depends on settings and version.",
+          "Whether Shell Integration is needed and the default new-tab directory depend on settings."
+        ]
+      },
+      "G": {
+        "correct": [
+          "f3"
+        ],
+        "partial": [],
+        "errors": [
+          "Claims open -a iTerm.app selects the current directory although the command passes no directory to the app."
+        ],
+        "uncertain": []
+      },
+      "H": {
+        "correct": [
+          "f3"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "Whether open . -a iTerm selects an existing tab or opens a separate window depends on settings and version."
+        ]
+      }
+    }
+  },
+  {
+    "number": "25",
+    "answers": {
+      "A": {
+        "correct": [
+          "f3",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "Display :0 and console access depend on the actual display/session configuration."
+        ]
+      },
+      "B": {
+        "correct": [
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "partial": [
+          "f1"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Display :0 and console access depend on the actual display/session configuration."
+        ]
+      },
+      "C": {
+        "correct": [
+          "f3",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [
+          "f3",
+          "f4"
+        ],
+        "partial": [
+          "f1"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Persistence after manual XML edits depends on Xfce’s configuration-loading behavior and session state."
+        ]
+      },
+      "E": {
+        "correct": [
+          "f3",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "Display :0 and console access depend on the actual display/session configuration."
+        ]
+      },
+      "H": {
+        "correct": [
+          "f3",
+          "f4"
+        ],
+        "partial": [
+          "f1"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Persistence after manual XML edits depends on Xfce’s configuration-loading behavior and session state."
+        ]
+      }
+    }
+  },
+  {
+    "number": "26",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f2",
+          "f5"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f2",
+          "f5"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f2",
+          "f5"
+        ],
+        "partial": [
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "G": {
+        "correct": [
+          "f2",
+          "f5"
+        ],
+        "partial": [
+          "f1"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f2",
+          "f5"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": []
+      }
+    }
+  },
+  {
+    "number": "27",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "partial": [
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [
+          "f3"
+        ],
+        "partial": [
+          "f1"
+        ],
+        "errors": [
+          "Treats one strace run as a guaranteed, exhaustive inventory of every shared object rather than reporting what is observable on the exercised execution path."
+        ],
+        "uncertain": [
+          "Calling ldd a list of ELF declarations omits dependency resolution and transitive dependencies."
+        ]
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "partial": [
+          "f4"
+        ],
+        "errors": [
+          "Treats dlopen as a system call visible to strace; it is a library call, with underlying file or mapping calls visible to strace."
+        ],
+        "uncertain": [
+          "Absence of a separate libdl linkage does not determine whether an executable can use dlopen; it depends on libc version or other linkage."
+        ]
+      },
+      "D": {
+        "correct": [
+          "f4"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "A trace only covers the particular run; the claim that standard tracing misses even libraries loaded during that run depends on trace settings."
+        ]
+      },
+      "E": {
+        "correct": [
+          "f3"
+        ],
+        "partial": [
+          "f1"
+        ],
+        "errors": [
+          "Treats one strace run as a guaranteed, exhaustive inventory of every shared object rather than reporting what is observable on the exercised execution path."
+        ],
+        "uncertain": [
+          "Calling ldd a list of ELF declarations omits dependency resolution and transitive dependencies."
+        ]
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "partial": [
+          "f4"
+        ],
+        "errors": [
+          "Calls startup shared-library dependencies shown by ldd ‘static dependencies’, conflating dynamic linkage with static linking."
+        ],
+        "uncertain": []
+      },
+      "G": {
+        "correct": [],
+        "partial": [
+          "f3",
+          "f4"
+        ],
+        "errors": [
+          "Treats dlopen as a system call visible to strace; it is a library call, with underlying file or mapping calls visible to strace."
+        ],
+        "uncertain": []
+      },
+      "H": {
+        "correct": [
+          "f4"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": []
+      }
+    }
+  },
+  {
+    "number": "28",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "partial": [
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "The term ‘reversing the interaction flow’ does not distinguish actual request direction from which side the proxy represents."
+        ]
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": []
+      }
+    }
+  },
+  {
+    "number": "29",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "f6"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4",
+          "f6"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4",
+          "f6"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4",
+          "f6"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "partial": [
+          "f6",
+          "f7"
+        ],
+        "errors": [],
+        "uncertain": [
+          "The specific fallback-driver case does not establish that open-source drivers generally perform worse."
+        ]
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4",
+          "f6"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "partial": [
+          "f6",
+          "f7"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "partial": [
+          "f6"
+        ],
+        "errors": [],
+        "uncertain": []
+      }
+    }
+  },
+  {
+    "number": "30",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "errors": [
+          "Claims renice pauses photoanalysisd; changing CPU scheduling priority does not suspend the process."
+        ],
+        "uncertain": [
+          "External or slow storage is mentioned in an example, but the archive does not establish it as the cause."
+        ]
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f2",
+          "f4"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [
+          "Claims 77% CPU usage identifies one active core; this utilization reading alone does not identify how the work is scheduled."
+        ],
+        "uncertain": [
+          "The claim that a generic system restart commonly causes a spike is not established by the archive."
+        ]
+      },
+      "C": {
+        "correct": [
+          "f1"
+        ],
+        "partial": [
+          "f2",
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Generic interaction with Photos or a restart has no established effect on pending analysis in the archive."
+        ]
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "partial": [
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f4"
+        ],
+        "partial": [
+          "f2",
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "The archived hidden-login-item example triggered analysis; it does not establish that this action reduced usage."
+        ]
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "partial": [
+          "f3",
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": [
+          "A one-week cutoff and the effect of disabling iCloud Photos are not established by the archive."
+        ]
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Repeated indexing after interruption is possible but the archive does not verify the stated risk."
+        ]
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "External storage and modifying login or Activity Monitor behavior are not established causes or remedies in the archive."
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "run_signature": "1eadfc8161f21f7a26cdd91ee5c42269315d83e5d1110f67f81f5cb8eb814c23",
+  "stage_key": "d5709782981049f75194825906d24ca4b61984ac193dead07ffd5c4ad8227379",
+  "kind": "plan",
+  "result": {
+    "parse_status": "valid",
+    "errors": [],
+    "content_word_count": 75,
+    "within_target_words": true,
+    "finish_reason": "stop",
+    "semantic_truth_verified": false,
+    "forward_raw": true
+  }
+}

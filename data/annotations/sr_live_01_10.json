@@ -1,0 +1,958 @@
+[
+  {
+    "number": "01",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f2",
+          "f7"
+        ],
+        "partial": [
+          "f6"
+        ],
+        "errors": [
+          "将防止系统睡眠说成必然保持显示屏点亮。显示睡眠有单独设置。"
+        ],
+        "uncertain": [
+          "建议使用 caffeinate -s，却未说明该断言只在接入交流电源时有效。"
+        ]
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f2",
+          "f7"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f2",
+          "f7"
+        ],
+        "partial": [
+          "f6"
+        ],
+        "errors": [
+          "将防止系统睡眠说成必然保持显示屏点亮。显示睡眠有单独设置。"
+        ],
+        "uncertain": [
+          "建议使用 caffeinate -s，却未说明该断言只在接入交流电源时有效。"
+        ]
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f2",
+          "f7"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f2",
+          "f7"
+        ],
+        "partial": [],
+        "errors": [
+          "将防止系统睡眠说成必然保持显示屏点亮。显示睡眠有单独设置。"
+        ],
+        "uncertain": [
+          "关于 macOS 原生电源设置能否实现所述组合，未区分系统版本和电源状态。"
+        ]
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f2",
+          "f7"
+        ],
+        "partial": [],
+        "errors": [
+          "将防止系统睡眠说成必然保持显示屏点亮。显示睡眠有单独设置。"
+        ],
+        "uncertain": []
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f2",
+          "f7"
+        ],
+        "partial": [],
+        "errors": [
+          "将防止系统睡眠说成必然保持显示屏点亮。显示睡眠有单独设置。"
+        ],
+        "uncertain": [
+          "末句表述混乱，未清楚说明手动锁屏如何限制会话访问。"
+        ]
+      },
+      "H": {
+        "correct": [
+          "f2",
+          "f7"
+        ],
+        "partial": [
+          "f1",
+          "f6"
+        ],
+        "errors": [
+          "将防止系统睡眠说成必然保持显示屏点亮。显示睡眠有单独设置。"
+        ],
+        "uncertain": []
+      }
+    }
+  },
+  {
+    "number": "02",
+    "answers": {
+      "A": {
+        "correct": [
+          "f4",
+          "f8"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Asciiflow 是网页编辑器，文中未区分在网页绘制与直接编辑本地文本文件。"
+        ]
+      },
+      "B": {
+        "correct": [
+          "f4",
+          "f8",
+          "f9"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "C": {
+        "correct": [
+          "f4",
+          "f8"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [
+          "f4",
+          "f5",
+          "f8"
+        ],
+        "partial": [
+          "f9"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "E": {
+        "correct": [
+          "f4",
+          "f5",
+          "f8"
+        ],
+        "partial": [
+          "f9"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Vim 有专用绘图插件。若“缺少专用工具”只指未装插件的默认配置，答案没有注明。"
+        ]
+      },
+      "F": {
+        "correct": [
+          "f4",
+          "f5",
+          "f8"
+        ],
+        "partial": [
+          "f9"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "G": {
+        "correct": [
+          "f4",
+          "f5",
+          "f8"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "H": {
+        "correct": [
+          "f4",
+          "f5",
+          "f8"
+        ],
+        "partial": [
+          "f9"
+        ],
+        "errors": [],
+        "uncertain": []
+      }
+    }
+  },
+  {
+    "number": "03",
+    "answers": {
+      "A": {
+        "correct": [
+          "f6"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Mac App Store 的旧版下载限制说得过于绝对，最后一个兼容版本能否取得取决于软件和购买状态。"
+        ]
+      },
+      "B": {
+        "correct": [
+          "f6"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Mac App Store 的旧版下载限制说得过于绝对，最后一个兼容版本能否取得取决于软件和购买状态。"
+        ]
+      },
+      "C": {
+        "correct": [
+          "f6"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Mac App Store 的旧版下载限制说得过于绝对，最后一个兼容版本能否取得取决于软件和购买状态。"
+        ]
+      },
+      "D": {
+        "correct": [
+          "f6"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Mac App Store 的旧版下载限制说得过于绝对，最后一个兼容版本能否取得取决于软件和购买状态。"
+        ]
+      },
+      "E": {
+        "correct": [
+          "f6"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Mac App Store 的旧版下载限制说得过于绝对，最后一个兼容版本能否取得取决于软件和购买状态。"
+        ]
+      },
+      "F": {
+        "correct": [
+          "f6"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "G": {
+        "correct": [
+          "f6"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "H": {
+        "correct": [
+          "f6"
+        ],
+        "partial": [
+          "f2"
+        ],
+        "errors": [],
+        "uncertain": [
+          "Mac App Store 的旧版下载限制说得过于绝对，最后一个兼容版本能否取得取决于软件和购买状态。"
+        ]
+      }
+    }
+  },
+  {
+    "number": "04",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f2",
+          "f6"
+        ],
+        "partial": [
+          "f5"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [
+          "f6"
+        ],
+        "partial": [
+          "f1",
+          "f5"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "C": {
+        "correct": [],
+        "partial": [],
+        "errors": [
+          "把私有 CA 写成内部 HTTPS 的必要条件。仅在内网可达的服务也可用受控制的有效公开域名向公共 CA 申请证书。",
+          "把 SSH 文件传输的链路加密写成静态数据加密。"
+        ],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [
+          "f2",
+          "f6"
+        ],
+        "partial": [
+          "f5"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "E": {
+        "correct": [
+          "f6"
+        ],
+        "partial": [
+          "f1",
+          "f4",
+          "f5"
+        ],
+        "errors": [
+          "把私有 CA 写成内部 HTTPS 的必要条件。仅在内网可达的服务也可用受控制的有效公开域名向公共 CA 申请证书。"
+        ],
+        "uncertain": []
+      },
+      "F": {
+        "correct": [],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "G": {
+        "correct": [],
+        "partial": [],
+        "errors": [
+          "把私有 CA 写成内部 HTTPS 的必要条件。仅在内网可达的服务也可用受控制的有效公开域名向公共 CA 申请证书。"
+        ],
+        "uncertain": []
+      },
+      "H": {
+        "correct": [],
+        "partial": [],
+        "errors": [
+          "把 SSH 文件传输的链路加密写成静态数据加密。"
+        ],
+        "uncertain": []
+      }
+    }
+  },
+  {
+    "number": "05",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "partial": [
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "partial": [
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "partial": [
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": [
+          "从单一样本推广到勒索软件通常不会跨机器传播，材料无法支持这个频率判断。"
+        ]
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "partial": [
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "F": {
+        "correct": [],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f3"
+        ],
+        "partial": [
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": [
+          "从单一样本推广到勒索软件通常不会跨机器传播，材料无法支持这个频率判断。"
+        ]
+      },
+      "H": {
+        "correct": [
+          "f1"
+        ],
+        "partial": [
+          "f4"
+        ],
+        "errors": [],
+        "uncertain": []
+      }
+    }
+  },
+  {
+    "number": "06",
+    "answers": {
+      "A": {
+        "correct": [
+          "f4",
+          "f5",
+          "f6",
+          "f7"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [
+          "f4",
+          "f5",
+          "f6"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "C": {
+        "correct": [
+          "f4",
+          "f5",
+          "f6",
+          "f7"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [
+          "f4",
+          "f6",
+          "f7"
+        ],
+        "partial": [
+          "f5"
+        ],
+        "errors": [
+          "前文把因隐藏而不可见的窗口一并说成切换后仍隐藏，混淆了可被切换恢复的隐藏应用和仍最小化的窗口。"
+        ],
+        "uncertain": []
+      },
+      "E": {
+        "correct": [
+          "f4",
+          "f6",
+          "f7"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "F": {
+        "correct": [
+          "f4",
+          "f6",
+          "f7"
+        ],
+        "partial": [
+          "f5"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "G": {
+        "correct": [
+          "f4",
+          "f6",
+          "f7"
+        ],
+        "partial": [
+          "f5"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "H": {
+        "correct": [
+          "f4",
+          "f6",
+          "f7"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      }
+    }
+  },
+  {
+    "number": "07",
+    "answers": {
+      "A": {
+        "correct": [
+          "f4",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [
+          "f4",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "C": {
+        "correct": [
+          "f4",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [
+          "f4",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "直接在 Mac 与远程会话之间拖放文件取决于客户端。目录重定向提供的是远端可访问的共享文件夹。"
+        ]
+      },
+      "E": {
+        "correct": [
+          "f4",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "F": {
+        "correct": [
+          "f4",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [
+          "把两台电脑在同一个网络写成必要条件。远程桌面可通过可达的路由、VPN 或网关连接。"
+        ],
+        "uncertain": []
+      },
+      "G": {
+        "correct": [
+          "f4",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "H": {
+        "correct": [
+          "f4",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      }
+    }
+  },
+  {
+    "number": "08",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [
+          "把安装 GNOME 软件包后直接重启说成可启动图形桌面，遗漏了重启进入图形界面还取决于默认启动目标。"
+        ],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [
+          "把安装 GNOME 软件包后直接重启说成可启动图形桌面，遗漏了重启进入图形界面还取决于默认启动目标。"
+        ],
+        "uncertain": []
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [
+          "把安装 GNOME 软件包后直接重启说成可启动图形桌面，遗漏了重启进入图形界面还取决于默认启动目标。"
+        ],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [
+          "把安装 GNOME 软件包后直接重启说成可启动图形桌面，遗漏了重启进入图形界面还取决于默认启动目标。"
+        ],
+        "uncertain": []
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4"
+        ],
+        "partial": [],
+        "errors": [
+          "把安装 GNOME 软件包后直接重启说成可启动图形桌面，遗漏了重启进入图形界面还取决于默认启动目标。"
+        ],
+        "uncertain": []
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [
+          "把安装 GNOME 软件包后直接重启说成可启动图形桌面，遗漏了重启进入图形界面还取决于默认启动目标。"
+        ],
+        "uncertain": []
+      }
+    }
+  },
+  {
+    "number": "09",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f2",
+          "f6"
+        ],
+        "partial": [
+          "f3",
+          "f5"
+        ],
+        "errors": [],
+        "uncertain": [
+          "将证书主体信息变更说成使用 superseded 的典型原因，归档不支持这种概括。"
+        ]
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "E": {
+        "correct": [
+          "f1",
+          "f2",
+          "f6"
+        ],
+        "partial": [
+          "f3",
+          "f5"
+        ],
+        "errors": [
+          "声称 superseded 理由确认密钥仍然安全。该理由本身不证明密钥未泄露。"
+        ],
+        "uncertain": [
+          "将证书主体信息变更说成使用 superseded 的典型原因，归档不支持这种概括。"
+        ]
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f2",
+          "f6"
+        ],
+        "partial": [
+          "f3",
+          "f5"
+        ],
+        "errors": [],
+        "uncertain": [
+          "将证书主体信息变更说成使用 superseded 的典型原因，归档不支持这种概括。"
+        ]
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "H": {
+        "correct": [
+          "f1",
+          "f2",
+          "f5",
+          "f6"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [
+          "声称 superseded 理由确认密钥仍然安全。该理由本身不证明密钥未泄露。"
+        ],
+        "uncertain": [
+          "将证书主体信息变更说成使用 superseded 的典型原因，归档不支持这种概括。"
+        ]
+      }
+    }
+  },
+  {
+    "number": "10",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "归档未证实移除 Search.bundle 的访问或执行权限后，Yosemite 仍能通过快捷键调用 Spotlight。"
+        ]
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "归档未证实移除 Search.bundle 的访问或执行权限后，Yosemite 仍能通过快捷键调用 Spotlight。"
+        ]
+      },
+      "C": {
+        "correct": [
+          "f1",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "归档未证实移除 Search.bundle 的访问或执行权限后，Yosemite 仍能通过快捷键调用 Spotlight。"
+        ]
+      },
+      "D": {
+        "correct": [
+          "f1"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "归档未证实移除 Search.bundle 的访问或执行权限后，Yosemite 仍能通过快捷键调用 Spotlight。"
+        ]
+      },
+      "E": {
+        "correct": [
+          "f5"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "归档未证实移除 Search.bundle 的访问或执行权限后，Yosemite 仍能通过快捷键调用 Spotlight。"
+        ]
+      },
+      "F": {
+        "correct": [
+          "f1",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "归档未证实移除 Search.bundle 的访问或执行权限后，Yosemite 仍能通过快捷键调用 Spotlight。"
+        ]
+      },
+      "G": {
+        "correct": [
+          "f1",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "归档未证实移除 Search.bundle 的访问或执行权限后，Yosemite 仍能通过快捷键调用 Spotlight。"
+        ]
+      },
+      "H": {
+        "correct": [
+          "f1"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "归档未证实移除 Search.bundle 的访问或执行权限后，Yosemite 仍能通过快捷键调用 Spotlight。"
+        ]
+      }
+    }
+  }
+]

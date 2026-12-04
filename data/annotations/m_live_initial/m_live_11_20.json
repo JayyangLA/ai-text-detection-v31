@@ -1,0 +1,321 @@
+[
+  {
+    "number": "11",
+    "answers": {
+      "A": {
+        "correct": [
+          "f7"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "Flameshot 是否同时提供真正的模糊和像素化工具取决于版本。",
+          "Greenshot 是否必须借助插件才能做遮盖取决于对脱敏方式的定义。"
+        ]
+      },
+      "B": {
+        "correct": [
+          "f7"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "Flameshot 是否同时提供真正的模糊和像素化工具取决于版本。",
+          "Greenshot 模糊功能是否依赖插件或原生混淆工具有版本差异。"
+        ]
+      },
+      "C": {
+        "correct": [
+          "f7"
+        ],
+        "partial": [],
+        "errors": [
+          "将仅支持 Windows 的 ShareX 归为跨平台应用。",
+          "声称使用普通模糊工具必然可以保证隐私，力度不足时仍可能保留可恢复信息。"
+        ],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [],
+        "partial": [
+          "f7"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "E": {
+        "correct": [],
+        "partial": [
+          "f7"
+        ],
+        "errors": [
+          "将仅支持 Windows 的 ShareX 归为跨平台应用。"
+        ],
+        "uncertain": [
+          "声称黑色遮盖可被反推，未区分完全不透明且已栅格化的遮盖与透明或可编辑遮盖。"
+        ]
+      },
+      "F": {
+        "correct": [],
+        "partial": [
+          "f7"
+        ],
+        "errors": [
+          "将面向 Windows 的 ShareX 写成跨平台工具。"
+        ],
+        "uncertain": [
+          "截图工具的内置脱敏功能随 Windows 11 版本更新。"
+        ]
+      }
+    }
+  },
+  {
+    "number": "12",
+    "answers": {
+      "A": {
+        "correct": [
+          "f2",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [
+          "macOS 标准环境没有文中声称的原生 free 命令。",
+          "GNU coreutils 不提供 gfree。"
+        ],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f2",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [
+          "GNU coreutils 不提供 gfree。"
+        ],
+        "uncertain": []
+      },
+      "C": {
+        "correct": [
+          "f2",
+          "f4",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [
+          "将 free 错写成 zsh/bash 随附的 shell 内置命令。"
+        ],
+        "uncertain": [
+          "brew install procps 能否在所述 macOS 环境装到可用的 free 取决于仓库、版本和平台支持。"
+        ]
+      },
+      "D": {
+        "correct": [
+          "f2",
+          "f4",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [
+          "将 free 错写成 zsh/bash 随附的 shell 内置命令。"
+        ],
+        "uncertain": [
+          "brew install procps 能否在所述 macOS 环境装到可用的 free 取决于仓库、版本和平台支持。"
+        ]
+      }
+    }
+  },
+  {
+    "number": "14",
+    "answers": {
+      "A": {
+        "correct": [
+          "f2",
+          "f4",
+          "f5"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "将 Enter 作为通用且更可靠的键，未区分 macOS 对话框中默认按钮与当前焦点按钮。"
+        ]
+      },
+      "B": {
+        "correct": [
+          "f2",
+          "f4",
+          "f7"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": [
+          "将 Enter 作为通用且更可靠的键，未区分 macOS 对话框中默认按钮与当前焦点按钮。"
+        ]
+      }
+    }
+  },
+  {
+    "number": "15",
+    "answers": {
+      "C": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "D": {
+        "correct": [
+          "f2"
+        ],
+        "partial": [
+          "f3"
+        ],
+        "errors": [],
+        "uncertain": []
+      }
+    }
+  },
+  {
+    "number": "16",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "看到交换文件也可能意味着 Vim 仍在编辑。是否通常来自上次未正常退出取决于使用场景。"
+        ]
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f3",
+          "f4",
+          "f5"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "看到交换文件也可能意味着 Vim 仍在编辑。是否通常来自上次未正常退出取决于使用场景。"
+        ]
+      }
+    }
+  },
+  {
+    "number": "17",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f2"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      }
+    }
+  },
+  {
+    "number": "18",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": [
+          "文中建议的 ext:pdf 未说明是否为目标版本 Finder 所支持的搜索限定符。"
+        ]
+      },
+      "B": {
+        "correct": [],
+        "partial": [
+          "f1"
+        ],
+        "errors": [
+          "把 Kind 的 Other 下拉项写成直接选择任意文件扩展名的筛选入口，混淆了文件种类与 File Extension 条件。"
+        ],
+        "uncertain": [
+          "文中建议的 ext:pdf 未说明是否为目标版本 Finder 所支持的搜索限定符。"
+        ]
+      }
+    }
+  },
+  {
+    "number": "19",
+    "answers": {
+      "A": {
+        "correct": [
+          "f5"
+        ],
+        "partial": [
+          "f1"
+        ],
+        "errors": [],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [
+          "f5"
+        ],
+        "partial": [],
+        "errors": [
+          "将 Activity Monitor 的内存压力底层指标写成 0–100 的固定百分比，原要点是相对计算目标的内存页指标。"
+        ],
+        "uncertain": []
+      }
+    }
+  },
+  {
+    "number": "20",
+    "answers": {
+      "A": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "partial": [],
+        "errors": [
+          "把终端关闭后收到 SIGHUP 并终止说成必然，实际依赖 shell、会话与信号处理。"
+        ],
+        "uncertain": []
+      },
+      "B": {
+        "correct": [
+          "f1",
+          "f2",
+          "f3"
+        ],
+        "partial": [],
+        "errors": [],
+        "uncertain": []
+      }
+    }
+  }
+]
