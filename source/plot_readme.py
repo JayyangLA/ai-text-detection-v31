@@ -113,6 +113,41 @@ def alarm_rates():
     save(fig, "rm-alarm-rates.svg")
 
 
+def core_fact_changes():
+    summary = read_result("sr/fact_trace/summary.json")
+    gain = summary["by_direction"]["gain"]["events"]
+    loss = summary["by_direction"]["loss"]
+    reasons = (
+        ("absent", "Missing from plan", "#536984"),
+        ("partial", "Only partly planned", "#9b5517"),
+        ("incorrect", "Incorrect in plan", "#914052"),
+    )
+    fig, ax = plt.subplots(figsize=(8.7, 2.9), layout="constrained")
+    fig.suptitle("SR vs. R: gains and losses in key fact coverage", x=0, ha="left", fontweight="bold")
+    ax.set_title(f"Complete coverage changes across {summary['archived_pairs']} answer pairs", loc="left", fontsize=10.5)
+    ax.barh(0, gain, height=.48, color=CHANGED)
+    ax.text(gain + .65, 0, str(gain), va="center", fontweight="bold")
+    start = 0
+    for key, label, color in reasons:
+        count = loss["planner"][key]
+        ax.barh(1, count, left=start, height=.48, color=color, label=label)
+        ax.text(start + count / 2, 1, str(count), ha="center", va="center", color="white", fontweight="bold")
+        start += count
+    if start != loss["events"]:
+        raise ValueError("Planner categories do not account for all lost key facts")
+    ax.text(start + .65, 1, str(start), va="center", fontweight="bold")
+    ax.set_yticks((0, 1), ("Gained", "Lost"))
+    ax.set_ylim(1.5, -.5)
+    ax.set_xlim(0, 54)
+    ax.set_xlabel("Number of changes")
+    ax.set_axisbelow(True)
+    ax.grid(axis="x", color="#dbe4eb", linewidth=.8)
+    ax.spines[["right", "top", "left"]].set_visible(False)
+    ax.tick_params(axis="y", length=0)
+    ax.legend(loc="upper center", bbox_to_anchor=(.5, -.31), ncols=3, frameon=False, fontsize=9)
+    save(fig, "sr-core-fact-changes.svg")
+
+
 if __name__ == "__main__":
     FIGURES.mkdir(parents=True, exist_ok=True)
     plt.rcParams.update({"text.color": INK, "axes.labelcolor": INK, "axes.titlecolor": INK,
@@ -125,3 +160,4 @@ if __name__ == "__main__":
     detector_intervals(by_model, "fnr", "How adding a plan changed the false-negative rate",
                        "FNR change, SR − R (percentage points) · Positive = more missed detections")
     alarm_rates()
+    core_fact_changes()
