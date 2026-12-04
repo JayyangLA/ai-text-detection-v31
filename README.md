@@ -30,6 +30,10 @@ B31 沿用 B3 的生成流程和六个检测器，在 LFRQA 上逐题核对三�
 
 ### 六个检测器的变化
 
+![R 的 16 对单段证据替换和 M 首批同期的 57 对，分别展示六个检测器在两臂的报警率。](deliverables/figures/rm-alarm-rates.svg)
+
+R 比较原段落和替换一段证据后的报警率，每臂 16 份答案。M 比较空反馈和保留建议后的报警率，每臂是首批同期的 57 份答案。条形长度表示该臂触发报警的答案占比，判定阈值沿用 B3 的冻结设定。两项对照里，Fast-GPT2 的报警率都上升，MAGE 都下降。 [R 报警数与翻转](deliverables/R_SWAP_ZH.md#六个检测器的报警变化) · [M 首批报警数与翻转](deliverables/M_EMPTY_FEEDBACK_INITIAL_ZH.md)
+
 ![SR 相对 R 的 AUROC 差值。六个检测器各画两种生成器的点估计与区间。](deliverables/figures/sr-auroc.svg)
 
 加入规划后，MAGE 对 Qwen 答案的 AUROC 下降 12.14 个百分点，SuperAnnotate 对 DeepSeek 答案下降 4.15 个百分点。这两项的 95% 区间均低于零，所有漏检率差值的区间都包含零。每个生成器比较 80 对答案，使用同一组 100 份人类答案作为参照。区间按题重抽，同题的两个 seed 一起抽，未作多重比较校正。 [完整点估计、区间和报警数](deliverables/LFRQA_SR_LIVE_ZH.md#六个检测器)

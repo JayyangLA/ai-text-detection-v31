@@ -14,6 +14,10 @@ FIGURES = ROOT / "deliverables/figures"
 INK = "#152642"
 BASE = "#536984"
 CHANGED = "#00776d"
+DETECTORS = {
+    "fast_gpt2": "Fast-GPT2", "desklib": "Desklib", "roberta": "RoBERTa",
+    "superannotate": "SuperAnnotate", "radar": "RADAR", "mage": "MAGE",
+}
 
 
 def read_result(path):
@@ -52,10 +56,6 @@ def coverage(sr):
 
 
 def detector_intervals(by_model, metric, title, xlabel):
-    detectors = {
-        "fast_gpt2": "Fast-GPT2", "desklib": "Desklib", "roberta": "RoBERTa",
-        "superannotate": "SuperAnnotate", "radar": "RADAR", "mage": "MAGE",
-    }
     models = (
         ("qwen3.6-plus-2026-04-02", "Qwen", BASE, "o", -.14),
         ("deepseek-v4-flash-0731", "DeepSeek", CHANGED, "s", .14),
@@ -64,14 +64,14 @@ def detector_intervals(by_model, metric, title, xlabel):
     ax.set_title(title, loc="left", fontweight="bold", pad=30)
     ax.axvline(0, color="#536984", linewidth=1, linestyle="--")
     for model, label, color, marker, offset in models:
-        for i, key in enumerate(detectors):
+        for i, key in enumerate(DETECTORS):
             stat = by_model[model]["detectors"][key][f"delta_{metric}"]
             center = stat["estimate"] * 100
             lo, hi = (v * 100 for v in stat["ci95"])
             ax.errorbar(center, i + offset, xerr=[[center - lo], [hi - center]],
                         color=color, marker=marker, markersize=5, capsize=3,
                         label=label if i == 0 else None)
-    ax.set_yticks(range(len(detectors)), detectors.values())
+    ax.set_yticks(range(len(DETECTORS)), DETECTORS.values())
     ax.invert_yaxis()
     ax.set_xlabel(xlabel, labelpad=9)
     ax.set_axisbelow(True)
@@ -80,6 +80,37 @@ def detector_intervals(by_model, metric, title, xlabel):
     ax.tick_params(axis="y", length=0)
     ax.legend(loc="lower right", bbox_to_anchor=(1, 1.015), ncols=2, frameon=False)
     save(fig, f"sr-{metric}.svg")
+
+
+def alarm_rates():
+    r = read_result("r_live/paired_analysis.json")["total"]
+    m = read_result("m_live/paired_analysis_incomplete.json")["total"]
+    panels = (
+        ("R · Replace one passage", "Original → replacement", r),
+        ("M · Keep review feedback", "Empty → with feedback · first batch", m),
+    )
+    arms = (("alarm_before", "Before", BASE, -.16), ("alarm_after", "After", CHANGED, .16))
+    fig, axes = plt.subplots(figsize=(9.2, 4.3), ncols=2, sharex=True, layout="constrained")
+    fig.suptitle("Detector alarm rates in the R and M controls", x=0, ha="left", fontweight="bold")
+    for ax, (title, direction, group) in zip(axes, panels):
+        n = group["n"]
+        ax.set_title(f"{title} · {n} pairs\n{direction}", loc="left", fontsize=10.5, pad=9, linespacing=1.5)
+        for field, label, color, offset in arms:
+            values = [100 * group["detectors"][detector][field] / n for detector in DETECTORS]
+            bars = ax.barh([i + offset for i in range(len(DETECTORS))], values, height=.26,
+                           color=color, label=label)
+            ax.bar_label(bars, fmt="%.1f%%", padding=4, fontsize=8.5, color=color)
+        ax.set_yticks(range(len(DETECTORS)), DETECTORS.values())
+        ax.set_ylim(len(DETECTORS) - .45, -.55)
+        ax.set_xlim(0, 100)
+        ax.set_xticks(range(0, 101, 20))
+        ax.set_xlabel("Alarm rate (%)")
+        ax.set_axisbelow(True)
+        ax.grid(axis="x", color="#dbe4eb", linewidth=.8)
+        ax.spines[["right", "top", "left"]].set_visible(False)
+        ax.tick_params(axis="y", length=0)
+    axes[1].legend(loc="lower right", ncols=2, frameon=False)
+    save(fig, "rm-alarm-rates.svg")
 
 
 if __name__ == "__main__":
@@ -93,3 +124,4 @@ if __name__ == "__main__":
                        "AUROC change, SR − R (percentage points) · 95% paired bootstrap intervals")
     detector_intervals(by_model, "fnr", "How adding a plan changed the false-negative rate",
                        "FNR change, SR − R (percentage points) · Positive = more missed detections")
+    alarm_rates()
