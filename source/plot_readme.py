@@ -249,6 +249,55 @@ def planner_controls():
     save(fig, "planner-controls.svg")
 
 
+def planner_evidence_groups():
+    cohort = read_result("planner/readme_evidence_groups.json")["same_batch"]
+    rows = cohort["by_generator"]
+    group_labels = {"identical": "Identical input", "points_dropped": "Points dropped", "fallback": "Fallback"}
+    models = {"Qwen": (BASE, "o"), "DeepSeek": (CHANGED, "s")}
+    labels = [f"{group_labels[row['group']]} · {row['model']} ({row['pairs']})" for row in rows]
+    y = range(len(rows))
+    fig, axes = plt.subplots(ncols=4, sharey=True, figsize=(12.2, 4.2), layout="constrained")
+    fig.suptitle(f"Point-by-point check vs. original SR · {cohort['overall']['pairs']} same-batch pairs",
+                 x=0, ha="left", fontweight="bold")
+    count_ax = axes[0]
+    count_ax.set_title("Key facts lost / gained", loc="left", fontweight="bold", fontsize=10.5)
+    count_ax.set_xlabel("Coverage occurrences")
+    for field, sign, color in (("core_lost", -1, "#914052"), ("core_added", 1, CHANGED)):
+        values = [sign * row[field] for row in rows]
+        bars = count_ax.barh(y, values, height=.48, color=color, zorder=3)
+        count_ax.bar_label(bars, labels=[str(abs(n)) if n else "" for n in values], padding=3, fontsize=9)
+    for i, row in enumerate(rows):
+        if row["core_added"] == row["core_lost"] == 0:
+            count_ax.annotate("0", (0, i), xytext=(3, 0), textcoords="offset points",
+                              va="center", fontsize=9)
+    count_ax.margins(x=.20)
+    panels = (
+        ("Net key facts", "Change per pair", [r["quality_mean_delta"]["core"] for r in rows]),
+        ("Confirmed errors", "Change per pair", [r["quality_mean_delta"]["errors"] for r in rows]),
+        ("SuperAnnotate AUROC", "Change (percentage points)", [r["superannotate_auroc_change_pp"] for r in rows]),
+    )
+    for ax, (title, xlabel, estimates) in zip(axes[1:], panels):
+        ax.set_title(title + "\n95% paired intervals", loc="left", fontweight="bold", fontsize=10.5)
+        ax.set_xlabel(xlabel)
+        for i, (row, stat) in enumerate(zip(rows, estimates)):
+            color, marker = models[row["model"]]
+            estimate = stat["estimate"]
+            lo, hi = stat["ci95"]
+            ax.errorbar(estimate, i, xerr=[[estimate - lo], [hi - estimate]],
+                        color=color, marker=marker, markersize=4.5, capsize=3, zorder=3)
+    count_ax.set_yticks(y, labels)
+    count_ax.set_ylim(len(rows) - .55, -.45)
+    separators = [i - .5 for i, (prev, row) in enumerate(zip(rows, rows[1:]), start=1)
+                  if prev["group"] != row["group"]]
+    for ax in axes:
+        ax.axvline(0, color=BASE, linewidth=1, linestyle="--")
+        for y_separator in separators:
+            ax.axhline(y_separator, color="#dbe4eb", linewidth=.8)
+        ax.spines[["right", "top", "left"]].set_visible(False)
+        ax.tick_params(axis="y", length=0, labelsize=9.5)
+    save(fig, "planner-evidence-groups.svg")
+
+
 if __name__ == "__main__":
     FIGURES.mkdir(parents=True, exist_ok=True)
     plt.rcParams.update({"text.color": INK, "axes.labelcolor": INK, "axes.titlecolor": INK,
@@ -264,3 +313,4 @@ if __name__ == "__main__":
     core_fact_changes()
     core_fact_changes_by_generator(archived["summaries_by_model"])
     planner_controls()
+    planner_evidence_groups()
