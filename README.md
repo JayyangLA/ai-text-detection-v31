@@ -20,9 +20,11 @@ B31 沿用 B3 的生成流程和六个检测器，在 LFRQA 上逐题核对三�
 
 这张图只数关键事实的完整覆盖变化。SR 新增 21 次、失去 48 次。逐条回看失去的事实，规划漏列 23 次、只列一部分 20 次、写错 5 次。 [逐条追溯](deliverables/LFRQA_SR_FACT_TRACE_ZH.md)
 
-![按生成器拆分 SR−R 关键事实的完整覆盖变化。Qwen 新增 14 次、失去 21 次。DeepSeek 新增 7 次、失去 27 次。](deliverables/figures/sr-core-fact-changes-by-generator.svg)
+![按生成器拆分 SR−R 关键事实的完整覆盖变化。上条是新增路径，下条是失去原因。Qwen 新增 14 次、失去 21 次。DeepSeek 新增 7 次、失去 27 次。](deliverables/figures/sr-core-fact-changes-by-generator.svg)
 
 两个生成器各比较 80 对。加规划后，Qwen 新增 14 次、失去 21 次关键事实完整覆盖，失去的部分是规划漏列 9 次、只列一部分 9 次、写错 3 次。DeepSeek 新增 7 次、失去 27 次，其中漏列 14 次、只列一部分 11 次、写错 2 次。 [分生成器结果](deliverables/LFRQA_SR_LIVE_ZH.md#原要点盲评)
+
+按逐条追溯的新增路径，Qwen 有 6 次在规划里完整列出并写入初稿，7 次由 Writer 补齐不完整的规划，1 次由 Writer 自行补入。DeepSeek 分别为 4 次、3 次和 0 次。 [69 条事实变化的追溯](deliverables/LFRQA_SR_FACT_TRACE_ZH.md)
 
 | 对照 | 样本 | 事实完整覆盖 | 确认错误 |
 |---|---:|---:|---:|

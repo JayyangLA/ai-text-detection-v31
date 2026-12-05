@@ -24,6 +24,11 @@ LOSS_REASONS = (
     ("partial", "Only partly planned", "#9b5517"),
     ("incorrect", "Incorrect in plan", "#914052"),
 )
+GAIN_PATHS = (
+    ("plan_carried_through", "Fact fully planned and written", CHANGED),
+    ("writer_completed_partial", "Writer completed partial plan", "#477742"),
+    ("writer_supplied", "Writer added independently", "#664388"),
+)
 
 
 def read_result(path):
@@ -153,30 +158,30 @@ def core_fact_changes_by_generator(by_model):
     models = (("qwen3.6-plus-2026-04-02", "Qwen"), ("deepseek-v4-flash-0731", "DeepSeek"))
     groups = [(label, by_model[model]) for model, label in models]
     questions = read_result("sr/fact_trace/audit.json")
-    lost = Counter((pair["model"], event["trace"]["plan_status"])
-                   for question in questions for pair in question["pairs"]
-                   for event in pair["events"] if event["direction"] == "loss")
+    changes = Counter(
+        (pair["model"], event["direction"],
+         event["trace"]["path" if event["direction"] == "gain" else "plan_status"])
+        for question in questions for pair in question["pairs"] for event in pair["events"]
+    )
     fig, ax = plt.subplots(figsize=(8.7, 2.9), layout="constrained")
     fig.suptitle("SR vs. R: key fact changes by generator", x=0, ha="left", fontweight="bold")
-    ax.set_title("Changes in complete key fact coverage", loc="left", fontsize=10.5)
-    gains = [group["quality"]["added_core"] for _, group in groups]
-    bars = ax.barh([i - .17 for i in range(len(groups))], gains, height=.29,
-                   color=CHANGED, label="Gained")
-    ax.bar_label(bars, padding=4, color=INK, fontweight="bold")
-    loss_rows = [i + .17 for i in range(len(groups))]
-    starts = [0] * len(groups)
-    for status, label, color in LOSS_REASONS:
-        counts = [lost[model, status] for model, _ in models]
-        ax.barh(loss_rows, counts, left=starts, height=.29, color=color, label=label)
-        for y, start, count in zip(loss_rows, starts, counts):
-            if count:
-                ax.text(start + count / 2, y, str(count), ha="center", va="center",
-                        color="white", fontweight="bold")
-        starts = [start + count for start, count in zip(starts, counts)]
-    if starts != [group["quality"]["lost_core"] for _, group in groups]:
-        raise ValueError("Planner categories do not account for each generator's lost key facts")
-    for y, total in zip(loss_rows, starts):
-        ax.text(total + .15, y, str(total), va="center", color=INK, fontweight="bold")
+    ax.set_title("Complete key fact coverage · upper bar gained, lower bar lost", loc="left", fontsize=10.5)
+    for direction, field, offset, categories in (("gain", "added_core", -.17, GAIN_PATHS),
+                                                  ("loss", "lost_core", .17, LOSS_REASONS)):
+        rows = [i + offset for i in range(len(groups))]
+        starts = [0] * len(groups)
+        for status, label, color in categories:
+            counts = [changes[model, direction, status] for model, _ in models]
+            ax.barh(rows, counts, left=starts, height=.29, color=color, label=label)
+            for y, start, count in zip(rows, starts, counts):
+                if count:
+                    ax.text(start + count / 2, y, str(count), ha="center", va="center",
+                            color="white", fontweight="bold")
+            starts = [start + count for start, count in zip(starts, counts)]
+        if starts != [group["quality"][field] for _, group in groups]:
+            raise ValueError(f"Trace categories do not account for each generator's {direction} count")
+        for y, total in zip(rows, starts):
+            ax.text(total + .15, y, str(total), va="center", color=INK, fontweight="bold")
     ax.set_yticks(range(len(groups)), [f"{label}\n{group['n']} pairs" for label, group in groups])
     ax.set_ylim(len(groups) - .5, -.5)
     ax.set_xlim(0, 32)
@@ -186,7 +191,10 @@ def core_fact_changes_by_generator(by_model):
     ax.grid(axis="x", color="#dbe4eb", linewidth=.8)
     ax.spines[["right", "top", "left"]].set_visible(False)
     ax.tick_params(axis="y", length=0)
-    ax.legend(loc="lower center", bbox_to_anchor=(.5, -.56), ncols=4, frameon=False, fontsize=9)
+    handles, labels = ax.get_legend_handles_labels()
+    order = (0, 3, 1, 4, 2, 5)
+    ax.legend([handles[i] for i in order], [labels[i] for i in order], loc="upper center",
+              bbox_to_anchor=(.5, -.31), ncols=3, frameon=False, fontsize=9)
     save(fig, "sr-core-fact-changes-by-generator.svg")
 
 
