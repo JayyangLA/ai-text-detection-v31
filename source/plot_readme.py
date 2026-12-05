@@ -354,6 +354,59 @@ def planner_identical_writer_diagnostic():
     save(fig, "planner-identical-writer-diagnostic.svg")
 
 
+def planner_identical_writer_contributions():
+    data = read_result("planner/readme_identical_writer_contributions.json")
+    contributions = data["by_question"]
+    exclusions = data["cumulative_exclusions"]
+    highlighted = set(exclusions[-1]["excluded"])
+    fig, (ranked, forest) = plt.subplots(nrows=2, figsize=(10, 6.1), layout="constrained")
+    fig.suptitle(f"SuperAnnotate · question contributions across {exclusions[0]['pairs']} identical-request pairs",
+                 x=0, ha="left", fontweight="bold")
+    questions = [row["question"] for row in contributions]
+    values = [row["contribution_pp"] for row in contributions]
+    colors = [CHANGED if q in highlighted else BASE for q in questions]
+    ranked.bar(questions, values, width=.74, color=colors, zorder=3)
+    ranked.set_title("Question contribution to the overall AUROC change", loc="left", fontweight="bold", fontsize=11)
+    ranked.set_ylabel("Contribution (pp)")
+    ranked.set_xlabel("Question ID · ranked by signed contribution")
+    ranked.tick_params(axis="x", length=0, labelsize=8)
+    for tick in ranked.get_xticklabels():
+        if tick.get_text() in highlighted:
+            tick.set_color(CHANGED)
+            tick.set_fontweight("bold")
+    ranked.axhline(0, color=BASE, linewidth=1)
+    ranked.set_axisbelow(True)
+    ranked.grid(axis="y", color="#dbe4eb", linewidth=.8)
+    share = exclusions[-1]["removed_fraction_of_original_net"]
+    ranked.text(.98, .91, f"Q21, Q22 and Q23: {share:.1%} of the net change",
+                transform=ranked.transAxes, ha="right", va="top", fontsize=9.5)
+
+    forest.set_title("AUROC change after cumulative exclusions", loc="left", fontweight="bold", fontsize=11)
+    forest.axvline(0, color=BASE, linewidth=1, linestyle="--")
+    labels = []
+    for i, row in enumerate(exclusions):
+        stat = row["delta_auroc_pp"]
+        estimate = stat["estimate"]
+        lo, hi = stat["ci95"]
+        color = CHANGED if row["excluded"] else BASE
+        forest.errorbar(estimate, i, xerr=[[estimate - lo], [hi - estimate]], color=color,
+                        marker="o", markersize=5, capsize=3)
+        forest.annotate(f"{estimate:+.3f}", (hi, i), xytext=(7, 0), textcoords="offset points",
+                        va="center", color=color, fontsize=9)
+        name = "Remove " + ", ".join(row["excluded"]) if row["excluded"] else "All questions"
+        labels.append(f"{name}  ({row['pairs']} pairs)")
+    forest.set_yticks(range(len(labels)), labels)
+    forest.set_ylim(len(labels) - .52, -.48)
+    forest.margins(x=.17)
+    forest.set_xlabel("Checked − original SR (pp) · 95% paired intervals")
+    forest.set_axisbelow(True)
+    forest.grid(axis="y", color="#dbe4eb", linewidth=.8)
+    for ax in (ranked, forest):
+        ax.spines[["right", "top", "left"]].set_visible(False)
+        ax.tick_params(axis="y", length=0)
+    save(fig, "planner-identical-writer-contributions.svg")
+
+
 if __name__ == "__main__":
     FIGURES.mkdir(parents=True, exist_ok=True)
     plt.rcParams.update({"text.color": INK, "axes.labelcolor": INK, "axes.titlecolor": INK,
@@ -371,3 +424,4 @@ if __name__ == "__main__":
     planner_controls()
     planner_evidence_groups()
     planner_identical_writer_diagnostic()
+    planner_identical_writer_contributions()
