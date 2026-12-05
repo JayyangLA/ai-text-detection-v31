@@ -298,6 +298,62 @@ def planner_evidence_groups():
     save(fig, "planner-evidence-groups.svg")
 
 
+def planner_identical_writer_diagnostic():
+    data = read_result("planner/readme_identical_writer.json")
+    order_keys = ("baseline_sr", "evidence_sr")
+    strata = [data["by_order"], *data["by_model_seed"]]
+    strata_labels = ["All pairs", *(f"{r['model']} · {r['seed']}" for r in strata[1:])]
+    fig, (forest, leave_one) = plt.subplots(ncols=2, figsize=(11.4, 4.4), layout="constrained")
+    fig.suptitle(f"SuperAnnotate · {data['pairs']} pairs with identical Writer requests and no fallback",
+                 x=0, ha="left", fontweight="bold")
+    forest.set_title("By generator, seed and submission order", loc="left", fontweight="bold", fontsize=11)
+    forest.axvline(0, color=BASE, linewidth=1, linestyle="--")
+    for key, label, color, marker, offset in (
+        ("baseline_sr", "Original SR first", BASE, "o", -.15),
+        ("evidence_sr", "Checked arm first", CHANGED, "s", .15),
+    ):
+        for i, row in enumerate(strata):
+            stat = row[key]["delta_auroc_pp"]
+            estimate = stat["estimate"]
+            lo, hi = stat["ci95"]
+            forest.errorbar(estimate, i + offset, xerr=[[estimate - lo], [hi - estimate]],
+                            color=color, marker=marker, markersize=5, capsize=3,
+                            label=label if i == 0 else None)
+    counts = ["/".join(str(row[key]["pairs"]) for key in order_keys) for row in strata]
+    forest.set_yticks(range(len(strata)), [f"{label}  ({n})" for label, n in zip(strata_labels, counts)])
+    forest.set_ylim(len(strata) - .5, -.5)
+    forest.set_xlabel("Checked − original SR (pp) · 95% paired intervals")
+    forest.set_axisbelow(True)
+    forest.grid(axis="y", color="#dbe4eb", linewidth=.8)
+    forest.legend(loc="lower center", bbox_to_anchor=(.5, -.29), ncols=2, frameon=False, fontsize=9)
+
+    rows = data["leave_one_question_out"]
+    estimate = data["overall_auroc_pp"]["delta"]["estimate"]
+    questions = [int(row["question"]) for row in rows]
+    deltas = [row["delta_auroc_pp"] for row in rows]
+    leave_one.set_title("Leave one question out", loc="left", fontweight="bold", fontsize=11)
+    leave_one.axhline(estimate, color=BASE, linestyle="--", linewidth=1)
+    leave_one.scatter(questions, deltas, color=CHANGED, s=14, zorder=3)
+    leave_one.text(40, 3.16, f"Dashed line: all pairs ({estimate:+.3f})",
+                   ha="right", color=BASE, fontsize=9)
+    for i, offset, vertical in ((deltas.index(min(deltas)), -.11, "top"),
+                                (deltas.index(max(deltas)), .11, "bottom")):
+        leave_one.scatter(questions[i], deltas[i], color=CHANGED, s=36, zorder=4)
+        leave_one.text(questions[i], deltas[i] + offset, f"Q{questions[i]:02d}: {deltas[i]:+.3f}",
+                       ha="center", va=vertical, fontsize=9)
+    leave_one.set_xticks((1, 5, 10, 15, 20, 25, 30, 35, 40))
+    leave_one.set_xlim(0, 41)
+    leave_one.set_ylim(0, 3.35)
+    leave_one.set_xlabel("Excluded question")
+    leave_one.set_ylabel("Remaining AUROC change (pp)")
+    leave_one.set_axisbelow(True)
+    leave_one.grid(axis="y", color="#dbe4eb", linewidth=.8)
+    for ax in (forest, leave_one):
+        ax.spines[["right", "top", "left"]].set_visible(False)
+        ax.tick_params(axis="y", length=0)
+    save(fig, "planner-identical-writer-diagnostic.svg")
+
+
 if __name__ == "__main__":
     FIGURES.mkdir(parents=True, exist_ok=True)
     plt.rcParams.update({"text.color": INK, "axes.labelcolor": INK, "axes.titlecolor": INK,
@@ -314,3 +370,4 @@ if __name__ == "__main__":
     core_fact_changes_by_generator(archived["summaries_by_model"])
     planner_controls()
     planner_evidence_groups()
+    planner_identical_writer_diagnostic()
