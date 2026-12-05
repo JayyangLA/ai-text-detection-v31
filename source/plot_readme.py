@@ -148,6 +148,31 @@ def core_fact_changes():
     save(fig, "sr-core-fact-changes.svg")
 
 
+def core_fact_changes_by_generator(by_model):
+    models = (("qwen3.6-plus-2026-04-02", "Qwen"), ("deepseek-v4-flash-0731", "DeepSeek"))
+    groups = [(label, by_model[model]) for model, label in models]
+    fig, ax = plt.subplots(figsize=(8.7, 2.9), layout="constrained")
+    fig.suptitle("SR vs. R: key fact changes by generator", x=0, ha="left", fontweight="bold")
+    ax.set_title("Changes in complete key fact coverage", loc="left", fontsize=10.5)
+    for key, label, color, offset in (("added_core", "Gained", CHANGED, -.17),
+                                      ("lost_core", "Lost", BASE, .17)):
+        counts = [group["quality"][key] for _, group in groups]
+        bars = ax.barh([i + offset for i in range(len(groups))], counts, height=.29,
+                       color=color, label=label)
+        ax.bar_label(bars, padding=4, color=INK, fontweight="bold")
+    ax.set_yticks(range(len(groups)), [f"{label}\n{group['n']} pairs" for label, group in groups])
+    ax.set_ylim(len(groups) - .5, -.5)
+    ax.set_xlim(0, 32)
+    ax.set_xticks(range(0, 31, 5))
+    ax.set_xlabel("Number of changes")
+    ax.set_axisbelow(True)
+    ax.grid(axis="x", color="#dbe4eb", linewidth=.8)
+    ax.spines[["right", "top", "left"]].set_visible(False)
+    ax.tick_params(axis="y", length=0)
+    ax.legend(loc="lower center", bbox_to_anchor=(.5, -.56), ncols=2, frameon=False, fontsize=9)
+    save(fig, "sr-core-fact-changes-by-generator.svg")
+
+
 if __name__ == "__main__":
     FIGURES.mkdir(parents=True, exist_ok=True)
     plt.rcParams.update({"text.color": INK, "axes.labelcolor": INK, "axes.titlecolor": INK,
@@ -161,3 +186,4 @@ if __name__ == "__main__":
                        "FNR change, SR − R (percentage points) · Positive = more missed detections")
     alarm_rates()
     core_fact_changes()
+    core_fact_changes_by_generator(archived["summaries_by_model"])
