@@ -202,6 +202,53 @@ def core_fact_changes_by_generator(by_model):
     save(fig, "sr-core-fact-changes-by-generator.svg")
 
 
+def planner_controls():
+    cohort = read_result("planner/readme_summary.json")["same_batch"]
+    treatments = cohort["comparisons"]
+    baseline_label = "Original SR"
+    variants = (("requirements", "Requirements\nfirst", CHANGED),
+                ("evidence", "Point-by-point\ncheck", "#9b5517"))
+    labels = [baseline_label, *(label for _, label, _ in variants)]
+    colors = [BASE, *(color for _, _, color in variants)]
+    panels = (
+        ("core_facts", "Key facts fully covered", "Coverage occurrences"),
+        ("confirmed_errors", "Confirmed errors", "Error occurrences"),
+        ("no_plan_writers", "Writer fallback to no plan", "Drafts using fallback"),
+    )
+    fig, axes = plt.subplots(nrows=2, ncols=2, figsize=(9.2, 5.8), layout="constrained")
+    fig.suptitle(f"Planner changes vs. original SR · {cohort['pairs_per_comparison']} same-batch pairs per comparison",
+                 x=0, ha="left", fontweight="bold")
+    for ax, (field, title, ylabel) in zip(axes.flat, panels):
+        before = treatments["requirements"][field][0]
+        if before != treatments["evidence"][field][0]:
+            raise ValueError("The two Planner comparisons must use the same original SR baseline")
+        values = [before, *(treatments[key][field][1] for key, _, _ in variants)]
+        bars = ax.bar(labels, values, width=.54, color=colors)
+        ax.bar_label(bars, padding=4, color=INK, fontweight="bold")
+        ax.set_title(title, loc="left", fontweight="bold", fontsize=11)
+        ax.set_ylabel(ylabel)
+        ax.set_ylim(0, max(values) * 1.23)
+        ax.tick_params(axis="both", length=0)
+        ax.set_axisbelow(True)
+        ax.grid(axis="y", color="#dbe4eb", linewidth=.8)
+        ax.spines[["right", "top", "left"]].set_visible(False)
+    ax = axes[1, 1]
+    ax.set_title("SuperAnnotate AUROC · 95% paired intervals", loc="left", fontweight="bold", fontsize=11)
+    ax.axvline(0, color=BASE, linewidth=1, linestyle="--")
+    for i, ((key, _, color), marker) in enumerate(zip(variants, ("o", "s"))):
+        stat = treatments[key]["superannotate_auroc_change_pp"]
+        estimate = stat["estimate"]
+        lo, hi = stat["ci95"]
+        ax.errorbar(estimate, i, xerr=[[estimate - lo], [hi - estimate]], color=color,
+                    marker=marker, markersize=5, capsize=3)
+    ax.set_yticks(range(len(variants)), [label.replace("\n", " ") for _, label, _ in variants])
+    ax.set_ylim(1.65, -.65)
+    ax.set_xlabel("Change vs. original SR (percentage points)")
+    ax.spines[["right", "top", "left"]].set_visible(False)
+    ax.tick_params(axis="y", length=0)
+    save(fig, "planner-controls.svg")
+
+
 if __name__ == "__main__":
     FIGURES.mkdir(parents=True, exist_ok=True)
     plt.rcParams.update({"text.color": INK, "axes.labelcolor": INK, "axes.titlecolor": INK,
@@ -216,3 +263,4 @@ if __name__ == "__main__":
     alarm_rates()
     core_fact_changes()
     core_fact_changes_by_generator(archived["summaries_by_model"])
+    planner_controls()

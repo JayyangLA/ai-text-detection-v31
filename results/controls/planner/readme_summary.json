@@ -1,0 +1,180 @@
+{
+  "archive_path": "results/controls/planner/live_analysis/paired_analysis_incomplete.json",
+  "archive_sha256": "5039bd4b3b60e1079a9a03204da510166282354d25244373028d57d607cdfa16",
+  "planned_blocks": 160,
+  "complete_blocks": 159,
+  "missing_blocks": 1,
+  "bootstrap": {
+    "replicates": 10000,
+    "interval": "unadjusted percentile 95%",
+    "sampling_unit": "question; both generators, seeds and the same shared SR base travel together"
+  },
+  "same_batch": {
+    "pairs_per_comparison": 156,
+    "questions": 39,
+    "comparisons": {
+      "requirements": {
+        "core_facts": [
+          187,
+          194
+        ],
+        "confirmed_errors": [
+          49,
+          44
+        ],
+        "no_plan_writers": [
+          1,
+          2
+        ],
+        "pairs_with_fallback": 2,
+        "identical_writer_inputs": 1,
+        "quality_diff_per_pair": {
+          "core_correct_delta": {
+            "estimate": 0.04487179487179487,
+            "ci95": [
+              -0.060853040540539714,
+              0.15384615384615
+            ]
+          },
+          "confirmed_error_delta": {
+            "estimate": -0.03205128205128205,
+            "ci95": [
+              -0.14102564102564,
+              0.06578947368421
+            ]
+          }
+        },
+        "superannotate_auroc_change_pp": {
+          "estimate": -0.019230769230769232,
+          "ci95": [
+            -2.9813982371794747,
+            2.686148648648221
+          ]
+        }
+      },
+      "evidence": {
+        "core_facts": [
+          187,
+          181
+        ],
+        "confirmed_errors": [
+          49,
+          42
+        ],
+        "no_plan_writers": [
+          1,
+          36
+        ],
+        "pairs_with_fallback": 36,
+        "identical_writer_inputs": 100,
+        "quality_diff_per_pair": {
+          "core_correct_delta": {
+            "estimate": -0.038461538461538464,
+            "ci95": [
+              -0.11538461538462,
+              0.0375
+            ]
+          },
+          "confirmed_error_delta": {
+            "estimate": -0.04487179487179487,
+            "ci95": [
+              -0.14102564102564,
+              0.05
+            ]
+          }
+        },
+        "superannotate_auroc_change_pp": {
+          "estimate": 2.967948717948718,
+          "ci95": [
+            1.231237980769225,
+            4.769230769231
+          ]
+        }
+      }
+    }
+  },
+  "cross_batch": {
+    "pairs_per_comparison": 3,
+    "questions": 1,
+    "comparisons": {
+      "requirements": {
+        "core_facts": [
+          0,
+          1
+        ],
+        "confirmed_errors": [
+          0,
+          0
+        ],
+        "no_plan_writers": [
+          0,
+          0
+        ],
+        "pairs_with_fallback": 0,
+        "identical_writer_inputs": 0,
+        "quality_diff_per_pair": {
+          "core_correct_delta": {
+            "estimate": 0.3333333333333333,
+            "ci95": [
+              0.33333333333333,
+              0.33333333333333
+            ]
+          },
+          "confirmed_error_delta": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "superannotate_auroc_change_pp": {
+          "estimate": 1.3333333333333335,
+          "ci95": [
+            -1.0,
+            3.6666666666669996
+          ]
+        }
+      },
+      "evidence": {
+        "core_facts": [
+          0,
+          0
+        ],
+        "confirmed_errors": [
+          0,
+          1
+        ],
+        "no_plan_writers": [
+          0,
+          2
+        ],
+        "pairs_with_fallback": 2,
+        "identical_writer_inputs": 0,
+        "quality_diff_per_pair": {
+          "core_correct_delta": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "confirmed_error_delta": {
+            "estimate": 0.3333333333333333,
+            "ci95": [
+              0.33333333333333,
+              0.33333333333333
+            ]
+          }
+        },
+        "superannotate_auroc_change_pp": {
+          "estimate": 0.0,
+          "ci95": [
+            -1.666666666667,
+            1.8833333333333289
+          ]
+        }
+      }
+    }
+  }
+}
