@@ -1,4 +1,5 @@
 """Render README charts directly from the completed paired-analysis JSON files."""
+from collections import Counter
 import json
 from pathlib import Path
 
@@ -18,6 +19,11 @@ DETECTORS = {
     "fast_gpt2": "Fast-GPT2", "desklib": "Desklib", "roberta": "RoBERTa",
     "superannotate": "SuperAnnotate", "radar": "RADAR", "mage": "MAGE",
 }
+LOSS_REASONS = (
+    ("absent", "Missing from plan", "#536984"),
+    ("partial", "Only partly planned", "#9b5517"),
+    ("incorrect", "Incorrect in plan", "#914052"),
+)
 
 
 def read_result(path):
@@ -117,18 +123,13 @@ def core_fact_changes():
     summary = read_result("sr/fact_trace/summary.json")
     gain = summary["by_direction"]["gain"]["events"]
     loss = summary["by_direction"]["loss"]
-    reasons = (
-        ("absent", "Missing from plan", "#536984"),
-        ("partial", "Only partly planned", "#9b5517"),
-        ("incorrect", "Incorrect in plan", "#914052"),
-    )
     fig, ax = plt.subplots(figsize=(8.7, 2.9), layout="constrained")
     fig.suptitle("SR vs. R: gains and losses in key fact coverage", x=0, ha="left", fontweight="bold")
     ax.set_title(f"Complete coverage changes across {summary['archived_pairs']} answer pairs", loc="left", fontsize=10.5)
     ax.barh(0, gain, height=.48, color=CHANGED)
     ax.text(gain + .65, 0, str(gain), va="center", fontweight="bold")
     start = 0
-    for key, label, color in reasons:
+    for key, label, color in LOSS_REASONS:
         count = loss["planner"][key]
         ax.barh(1, count, left=start, height=.48, color=color, label=label)
         ax.text(start + count / 2, 1, str(count), ha="center", va="center", color="white", fontweight="bold")
@@ -151,15 +152,31 @@ def core_fact_changes():
 def core_fact_changes_by_generator(by_model):
     models = (("qwen3.6-plus-2026-04-02", "Qwen"), ("deepseek-v4-flash-0731", "DeepSeek"))
     groups = [(label, by_model[model]) for model, label in models]
+    questions = read_result("sr/fact_trace/audit.json")
+    lost = Counter((pair["model"], event["trace"]["plan_status"])
+                   for question in questions for pair in question["pairs"]
+                   for event in pair["events"] if event["direction"] == "loss")
     fig, ax = plt.subplots(figsize=(8.7, 2.9), layout="constrained")
     fig.suptitle("SR vs. R: key fact changes by generator", x=0, ha="left", fontweight="bold")
     ax.set_title("Changes in complete key fact coverage", loc="left", fontsize=10.5)
-    for key, label, color, offset in (("added_core", "Gained", CHANGED, -.17),
-                                      ("lost_core", "Lost", BASE, .17)):
-        counts = [group["quality"][key] for _, group in groups]
-        bars = ax.barh([i + offset for i in range(len(groups))], counts, height=.29,
-                       color=color, label=label)
-        ax.bar_label(bars, padding=4, color=INK, fontweight="bold")
+    gains = [group["quality"]["added_core"] for _, group in groups]
+    bars = ax.barh([i - .17 for i in range(len(groups))], gains, height=.29,
+                   color=CHANGED, label="Gained")
+    ax.bar_label(bars, padding=4, color=INK, fontweight="bold")
+    loss_rows = [i + .17 for i in range(len(groups))]
+    starts = [0] * len(groups)
+    for status, label, color in LOSS_REASONS:
+        counts = [lost[model, status] for model, _ in models]
+        ax.barh(loss_rows, counts, left=starts, height=.29, color=color, label=label)
+        for y, start, count in zip(loss_rows, starts, counts):
+            if count:
+                ax.text(start + count / 2, y, str(count), ha="center", va="center",
+                        color="white", fontweight="bold")
+        starts = [start + count for start, count in zip(starts, counts)]
+    if starts != [group["quality"]["lost_core"] for _, group in groups]:
+        raise ValueError("Planner categories do not account for each generator's lost key facts")
+    for y, total in zip(loss_rows, starts):
+        ax.text(total + .15, y, str(total), va="center", color=INK, fontweight="bold")
     ax.set_yticks(range(len(groups)), [f"{label}\n{group['n']} pairs" for label, group in groups])
     ax.set_ylim(len(groups) - .5, -.5)
     ax.set_xlim(0, 32)
@@ -169,7 +186,7 @@ def core_fact_changes_by_generator(by_model):
     ax.grid(axis="x", color="#dbe4eb", linewidth=.8)
     ax.spines[["right", "top", "left"]].set_visible(False)
     ax.tick_params(axis="y", length=0)
-    ax.legend(loc="lower center", bbox_to_anchor=(.5, -.56), ncols=2, frameon=False, fontsize=9)
+    ax.legend(loc="lower center", bbox_to_anchor=(.5, -.56), ncols=4, frameon=False, fontsize=9)
     save(fig, "sr-core-fact-changes-by-generator.svg")
 
 
