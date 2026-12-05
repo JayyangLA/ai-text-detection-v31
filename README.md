@@ -16,9 +16,9 @@ B31 沿用 B3 的生成流程和六个检测器，在 LFRQA 上逐题核对三�
 
 每个面板用自己的计数轴。R 只数预先指定的目标事实，M 和 SR 数全部关键与补充要点。同一个要点在不同答案里答对时分别计数。
 
-![SR−R 新增 21 次关键事实完整覆盖，失去 48 次。失去的 48 次按规划问题分为漏列 23 次、只列一部分 20 次、写错 5 次。](deliverables/figures/sr-core-fact-changes.svg)
+![SR−R 新增 21 次关键事实完整覆盖，失去 48 次。新增按写入路径拆分，失去按规划问题拆分。](deliverables/figures/sr-core-fact-changes.svg)
 
-这张图只数关键事实的完整覆盖变化。SR 新增 21 次、失去 48 次。逐条回看失去的事实，规划漏列 23 次、只列一部分 20 次、写错 5 次。 [逐条追溯](deliverables/LFRQA_SR_FACT_TRACE_ZH.md)
+这张图只数关键事实的完整覆盖变化。SR 新增 21 次，其中规划完整列出后写入 10 次、Writer 补齐部分规划 10 次、Writer 自行补入 1 次。SR 失去 48 次，其中规划漏列 23 次、只列一部分 20 次、写错 5 次。 [逐条追溯](deliverables/LFRQA_SR_FACT_TRACE_ZH.md)
 
 ![按生成器拆分 SR−R 关键事实的完整覆盖变化。上条是新增路径，下条是失去原因。Qwen 新增 14 次、失去 21 次。DeepSeek 新增 7 次、失去 27 次。](deliverables/figures/sr-core-fact-changes-by-generator.svg)
 

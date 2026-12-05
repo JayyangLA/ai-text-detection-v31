@@ -126,22 +126,23 @@ def alarm_rates():
 
 def core_fact_changes():
     summary = read_result("sr/fact_trace/summary.json")
-    gain = summary["by_direction"]["gain"]["events"]
-    loss = summary["by_direction"]["loss"]
+    gain, loss = (summary["by_direction"][direction] for direction in ("gain", "loss"))
     fig, ax = plt.subplots(figsize=(8.7, 2.9), layout="constrained")
     fig.suptitle("SR vs. R: gains and losses in key fact coverage", x=0, ha="left", fontweight="bold")
     ax.set_title(f"Complete coverage changes across {summary['archived_pairs']} answer pairs", loc="left", fontsize=10.5)
-    ax.barh(0, gain, height=.48, color=CHANGED)
-    ax.text(gain + .65, 0, str(gain), va="center", fontweight="bold")
-    start = 0
-    for key, label, color in LOSS_REASONS:
-        count = loss["planner"][key]
-        ax.barh(1, count, left=start, height=.48, color=color, label=label)
-        ax.text(start + count / 2, 1, str(count), ha="center", va="center", color="white", fontweight="bold")
-        start += count
-    if start != loss["events"]:
-        raise ValueError("Planner categories do not account for all lost key facts")
-    ax.text(start + .65, 1, str(start), va="center", fontweight="bold")
+    for row, trace, field, categories in ((0, gain, "path", GAIN_PATHS),
+                                          (1, loss, "planner", LOSS_REASONS)):
+        start = 0
+        for key, label, color in categories:
+            count = trace[field].get(key, 0)
+            ax.barh(row, count, left=start, height=.48, color=color, label=label)
+            if count:
+                ax.text(start + count / 2, row, str(count), ha="center", va="center",
+                        color="white", fontweight="bold")
+            start += count
+        if start != trace["events"]:
+            raise ValueError("Trace categories do not account for all key fact changes")
+        ax.text(start + .65, row, str(start), va="center", fontweight="bold")
     ax.set_yticks((0, 1), ("Gained", "Lost"))
     ax.set_ylim(1.5, -.5)
     ax.set_xlim(0, 54)
@@ -150,7 +151,10 @@ def core_fact_changes():
     ax.grid(axis="x", color="#dbe4eb", linewidth=.8)
     ax.spines[["right", "top", "left"]].set_visible(False)
     ax.tick_params(axis="y", length=0)
-    ax.legend(loc="upper center", bbox_to_anchor=(.5, -.31), ncols=3, frameon=False, fontsize=9)
+    handles, labels = ax.get_legend_handles_labels()
+    order = (0, 3, 1, 4, 2, 5)
+    ax.legend([handles[i] for i in order], [labels[i] for i in order], loc="upper center",
+              bbox_to_anchor=(.5, -.31), ncols=3, frameon=False, fontsize=9)
     save(fig, "sr-core-fact-changes.svg")
 
 
