@@ -159,6 +159,21 @@ Qwen 剔除前两种排法的点估计接近。剔除这三题后，1729 先的�
 
 [题目归属与两种生成器的完整区间](results/controls/planner/readme_identical_writer_question_order_attribution.json)
 
+#### 第 23 题 Qwen 的两对初稿
+
+![第 23 题 Qwen 按 seed 展示两臂的实际提交顺序、SuperAnnotate 原始分数和相对 100 份人类答案的排序胜率。seed 1729 为 −23 个百分点，seed 2718 为 +23 个百分点。](deliverables/figures/planner-q23-qwen-diagnostic.svg)
+
+每对的时间从先提交的请求算起。排序胜率用同一组 100 份人类答案的 SuperAnnotate 分数计算，高于记 1，平分记半，两对的四份初稿均无平分。表中的原始分数显示到小数点后六位。
+
+| seed | 实际提交顺序 | SuperAnnotate 原始分数 | 排序胜率 |
+|---|---|---:|---:|
+| 1729 | 先提交核对臂 | 0.702888 | 61% |
+| 1729 | 3.333 秒后提交原版 SR | 0.723588 | 84% |
+| 2718 | 先提交原版 SR | 0.705562 | 61% |
+| 2718 | 3.255 秒后提交核对臂 | 0.723586 | 84% |
+
+用核对臂减原版 SR，**1729 是 61% − 84% = −23 个百分点，2718 是 84% − 61% = +23 个百分点**。两对都是后提交的初稿取得 84%。 [提交时间、原始分数与胜负计数](results/controls/planner/readme_identical_writer_q23_qwen.json)
+
 #### 跨批次补齐
 
 以下 3 对均来自第 04 题，单独统计。另一个缺少可用配对的区组也在该题。

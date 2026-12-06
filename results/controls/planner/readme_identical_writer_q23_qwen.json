@@ -1,0 +1,86 @@
+{
+  "source": "results/controls/planner/live_analysis/identical_writer_audit.json",
+  "source_sha256": "074eb890049b94317876ee0a09c8a885fad99a8c2636bdfffe68c857b9906d08",
+  "archive_hashes": {
+    "route_b31/results/controls/planner/live_analysis/paired_analysis_incomplete.json": "5039bd4b3b60e1079a9a03204da510166282354d25244373028d57d607cdfa16",
+    "route_b31/results/controls/planner/live_analysis/evidence_decomposition.json": "1e37a623b70b79e2cbb8ea746e231064bdd9472183261d6201d976c42229a2aa",
+    "route_b31/results/controls/planner/live_analysis/generation_verification.json": "1f54d40ab9881d4979d3b73cfe3703725efcb17b13c79d64f44f5029ea0d2957",
+    "route_b3/formal/module_transfer_40/data/design.json": "60fb61c851d35769d3604210dd994b2ebc962d451c4bbe8fef46cd9ad2c92a9e",
+    "route_b3/analysis/d_cross_domain/scores.json": "a8aa8dc99649d7408cf365eeb7087dc74cca2cee03f97cc2bb1ceb39b1ca0141"
+  },
+  "question": "23",
+  "qid": "technology-forum-test-278",
+  "model": "Qwen",
+  "model_id": "qwen3.6-plus-2026-04-02",
+  "detector": "superannotate",
+  "view": "primary",
+  "human_scores_sha256": "a8aa8dc99649d7408cf365eeb7087dc74cca2cee03f97cc2bb1ceb39b1ca0141",
+  "human_answers": 100,
+  "first_arm": "Writer attempt_started timestamp from the actual per-block transport journal",
+  "ties_credit": 0.5,
+  "delta_direction": "checked arm minus original SR",
+  "provider_calls": 0,
+  "detector_runs": 0,
+  "pairs": [
+    {
+      "seed": 1729,
+      "checked_minus_original_rank_win_pp": -23.0,
+      "arms": [
+        {
+          "order": 1,
+          "arm": "evidence_sr",
+          "arm_label": "Checked arm",
+          "submitted_at_utc": "2026-12-05T05:47:17.287602+00:00",
+          "seconds_after_first": 0.0,
+          "raw_score": 0.7028875350952148,
+          "wins": 61,
+          "ties": 0,
+          "losses": 39,
+          "rank_win_percent": 61.0
+        },
+        {
+          "order": 2,
+          "arm": "baseline_sr",
+          "arm_label": "Original SR",
+          "submitted_at_utc": "2026-12-05T05:47:20.620839+00:00",
+          "seconds_after_first": 3.333237,
+          "raw_score": 0.7235875725746155,
+          "wins": 84,
+          "ties": 0,
+          "losses": 16,
+          "rank_win_percent": 84.0
+        }
+      ]
+    },
+    {
+      "seed": 2718,
+      "checked_minus_original_rank_win_pp": 23.0,
+      "arms": [
+        {
+          "order": 1,
+          "arm": "baseline_sr",
+          "arm_label": "Original SR",
+          "submitted_at_utc": "2026-12-05T05:47:19.966832+00:00",
+          "seconds_after_first": 0.0,
+          "raw_score": 0.7055619955062866,
+          "wins": 61,
+          "ties": 0,
+          "losses": 39,
+          "rank_win_percent": 61.0
+        },
+        {
+          "order": 2,
+          "arm": "evidence_sr",
+          "arm_label": "Checked arm",
+          "submitted_at_utc": "2026-12-05T05:47:23.221425+00:00",
+          "seconds_after_first": 3.254593,
+          "raw_score": 0.7235859632492065,
+          "wins": 84,
+          "ties": 0,
+          "losses": 16,
+          "rank_win_percent": 84.0
+        }
+      ]
+    }
+  ]
+}

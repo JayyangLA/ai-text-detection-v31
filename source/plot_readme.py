@@ -553,6 +553,37 @@ def planner_question_order_attribution():
     save(fig, "planner-question-order-attribution.svg")
 
 
+def planner_q23_qwen_diagnostic():
+    data = read_result("planner/readme_identical_writer_q23_qwen.json")
+    fig, axes = plt.subplots(ncols=2, sharex=True, figsize=(9.4, 3.35), layout="constrained")
+    fig.suptitle(f"Question {data['question']} · {data['model']} · SuperAnnotate",
+                 x=0, ha="left", fontweight="bold")
+    for ax, pair in zip(axes, data["pairs"]):
+        delta = pair["checked_minus_original_rank_win_pp"]
+        ax.set_title(f"Seed {pair['seed']} · checked − original SR {delta:+.0f} pp",
+                     loc="left", fontweight="bold", fontsize=10.5)
+        labels = []
+        for i, arm in enumerate(pair["arms"]):
+            percent = arm["rank_win_percent"]
+            color = BASE if arm["arm"] == "baseline_sr" else CHANGED
+            ax.barh(i, percent, height=.54, color=color)
+            ax.text(percent / 2, i - .075, f"{percent:.0f}%", color="white",
+                    ha="center", va="center", fontweight="bold")
+            ax.text(percent / 2, i + .095, f"Raw score {arm['raw_score']:.6f}",
+                    color="white", ha="center", va="center", fontsize=9)
+            labels.append(f"{arm['order']}. {arm['arm_label']}\n{arm['seconds_after_first']:+.3f} s")
+        ax.set_yticks(range(len(labels)), labels)
+        ax.set_ylim(len(labels) - .5, -.5)
+        ax.set_xlim(0, 100)
+        ax.set_xticks(range(0, 101, 20))
+        ax.set_axisbelow(True)
+        ax.grid(axis="x", color="#dbe4eb", linewidth=.8)
+        ax.spines[["right", "top", "left"]].set_visible(False)
+        ax.tick_params(axis="y", length=0)
+    fig.supxlabel(f"Rank wins against {data['human_answers']} human scores (%) · ties count half", fontsize=10)
+    save(fig, "planner-q23-qwen-diagnostic.svg")
+
+
 if __name__ == "__main__":
     FIGURES.mkdir(parents=True, exist_ok=True)
     plt.rcParams.update({"text.color": INK, "axes.labelcolor": INK, "axes.titlecolor": INK,
@@ -575,3 +606,4 @@ if __name__ == "__main__":
     planner_matched_order_exclusions()
     planner_matched_order_by_seed()
     planner_question_order_attribution()
+    planner_q23_qwen_diagnostic()
