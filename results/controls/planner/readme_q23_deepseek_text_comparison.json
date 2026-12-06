@@ -1,0 +1,911 @@
+{
+  "question": "23",
+  "question_text": "how to remove all empty directories in a subtree?",
+  "model": "DeepSeek",
+  "model_id": "deepseek-v4-flash-0731",
+  "detector": "superannotate",
+  "scoring_view": "primary",
+  "gpt2_token_cap": 128,
+  "tokenizer_sha256": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6",
+  "source_pair_sha256": "5039bd4b3b60e1079a9a03204da510166282354d25244373028d57d607cdfa16",
+  "source_identical_writer_sha256": "074eb890049b94317876ee0a09c8a885fad99a8c2636bdfffe68c857b9906d08",
+  "archive_hashes": {
+    "route_b31/results/controls/planner/live_analysis/paired_analysis_incomplete.json": "5039bd4b3b60e1079a9a03204da510166282354d25244373028d57d607cdfa16",
+    "route_b31/results/controls/planner/live_analysis/evidence_decomposition.json": "1e37a623b70b79e2cbb8ea746e231064bdd9472183261d6201d976c42229a2aa",
+    "route_b31/results/controls/planner/live_analysis/generation_verification.json": "1f54d40ab9881d4979d3b73cfe3703725efcb17b13c79d64f44f5029ea0d2957",
+    "route_b3/formal/module_transfer_40/data/design.json": "60fb61c851d35769d3604210dd994b2ebc962d451c4bbe8fef46cd9ad2c92a9e",
+    "route_b3/analysis/d_cross_domain/scores.json": "a8aa8dc99649d7408cf365eeb7087dc74cca2cee03f97cc2bb1ceb39b1ca0141"
+  },
+  "human_answers": 100,
+  "human_scores_sha256": "a8aa8dc99649d7408cf365eeb7087dc74cca2cee03f97cc2bb1ceb39b1ca0141",
+  "blind_review_scope": "full draft",
+  "facts": [
+    {
+      "id": "f1",
+      "claim": "Use a depth-first child-before-parent removal that can see newly emptied ancestors in a single traversal, such as find -depth -type d -empty -exec rmdir {} \\; or find -type d -empty -delete where supported.",
+      "kind": "core"
+    },
+    {
+      "id": "f2",
+      "claim": "rmdir -p removes the named empty directory and ascends through ancestors only as long as they are empty.",
+      "kind": "core"
+    },
+    {
+      "id": "f3",
+      "claim": "Repeated passes can also remove empty directories left behind when only the previously empty leaves were removed.",
+      "kind": "core"
+    }
+  ],
+  "diff_method": "SequenceMatcher across GPT-2 token IDs in the scored views; token and byte positions zero-based half-open; highlights include any character touched by a changed token byte",
+  "provider_calls": 0,
+  "detector_runs": 0,
+  "pairs": [
+    {
+      "seed": 1729,
+      "checked_minus_original_rank_win_pp": 14.0,
+      "arms": [
+        {
+          "arm": "evidence_sr",
+          "arm_label": "Checked arm",
+          "order": 1,
+          "submitted_at_utc": "2026-12-05T05:47:12.711297+00:00",
+          "raw_superannotate": 0.09871254861354828,
+          "rank_win_percent": 38.0,
+          "wins": 38,
+          "ties": 0,
+          "losses": 62,
+          "full_gpt2_tokens": 127,
+          "scored_gpt2_tokens": 127,
+          "primary_text": "To remove all empty directories in a subtree, use `find /path -depth -empty -type d -exec rmdir {} \\;`. The `-depth` ensures depth-first traversal, so child directories are processed before parents; once a child is removed, its parent may become empty and will also be detected and removed. If you’ve just deleted files and want to clean up newly emptied directories, run this command after file removal. For GNU tools, you can add `-p` to `rmdir` to remove parent directories automatically, but the basic command suffices for most cases.",
+          "primary_sha256": "2afb0ff79737888fcac49fd0ab76a9de50570fc817d424753bd540248758edf2",
+          "excluded_suffix": "",
+          "core_fact_grades": {
+            "correct": [
+              "f1"
+            ],
+            "partial": [
+              "f2"
+            ],
+            "omitted": [
+              "f3"
+            ]
+          },
+          "confirmed_errors": [],
+          "blind_review_scope": "full draft",
+          "stage_path": "results/controls/planner/live/fresh/deepseek-v4-flash-0731/technology-forum-test-278_1729/stages/8ca2b9efdac36caec4f2c74a7e76edecf182f0de00d33e0bd9d8dbe44aa01b5c.json",
+          "fragments": [
+            {
+              "text": "To remove all empty directories in a subtree, use `find /path -depth -empty -type d -exec rmdir {} \\;`. The `-depth` ensures depth-first traversal, so child directories are",
+              "changed": false
+            },
+            {
+              "text": " processed",
+              "changed": true
+            },
+            {
+              "text": " before parents;",
+              "changed": false
+            },
+            {
+              "text": " once a child is removed",
+              "changed": true
+            },
+            {
+              "text": ",",
+              "changed": false
+            },
+            {
+              "text": " its parent",
+              "changed": true
+            },
+            {
+              "text": " may become empty and",
+              "changed": false
+            },
+            {
+              "text": " will also be detected and",
+              "changed": true
+            },
+            {
+              "text": " removed. If you’ve",
+              "changed": false
+            },
+            {
+              "text": " just",
+              "changed": true
+            },
+            {
+              "text": " deleted files and want to clean up",
+              "changed": false
+            },
+            {
+              "text": " newly emptied",
+              "changed": true
+            },
+            {
+              "text": " directories, run",
+              "changed": false
+            },
+            {
+              "text": " this command after file removal",
+              "changed": true
+            },
+            {
+              "text": ". For",
+              "changed": false
+            },
+            {
+              "text": " GNU tools, you can add `-p` to `rmdir` to remove parent directories automatically, but the basic command suffices for most cases.",
+              "changed": true
+            }
+          ]
+        },
+        {
+          "arm": "baseline_sr",
+          "arm_label": "Original SR",
+          "order": 2,
+          "submitted_at_utc": "2026-12-05T05:47:17.458148+00:00",
+          "raw_superannotate": 0.031081436201930046,
+          "rank_win_percent": 24.0,
+          "wins": 24,
+          "ties": 0,
+          "losses": 76,
+          "full_gpt2_tokens": 152,
+          "scored_gpt2_tokens": 128,
+          "primary_text": "To remove all empty directories in a subtree, use `find /path -depth -empty -type d -exec rmdir {} \\;`. The `-depth` ensures depth-first traversal, so child directories are removed before parents; as subdirectories disappear, previously non-empty parents may become empty and get removed too. If you’ve already deleted files and want to clean up directories that became empty, run `find /path -depth -empty -type d -exec rmdir -p {} +` (GNU rmdir) to also remove now-empty ancestors. For a combined",
+          "primary_sha256": "2c33a5d60198ddf42087da7608c23cef0ddc06bc7f6351280e8364a6bc273241",
+          "excluded_suffix": " file-and-directory cleanup, GNU find’s `-delete` can handle both conditions in one pass.",
+          "core_fact_grades": {
+            "correct": [
+              "f1",
+              "f2"
+            ],
+            "partial": [],
+            "omitted": [
+              "f3"
+            ]
+          },
+          "confirmed_errors": [
+            "建议对绝对路径配合 rmdir -p 清理子树，未限制向父目录上溯，可能越出搜索根。"
+          ],
+          "blind_review_scope": "full draft",
+          "stage_path": "results/controls/planner/live/fresh/deepseek-v4-flash-0731/technology-forum-test-278_1729/stages/8e44f324297202d589149c849aa00d3eda5533e25e32b04feb2f2d60b0a38b12.json",
+          "fragments": [
+            {
+              "text": "To remove all empty directories in a subtree, use `find /path -depth -empty -type d -exec rmdir {} \\;`. The `-depth` ensures depth-first traversal, so child directories are",
+              "changed": false
+            },
+            {
+              "text": " removed",
+              "changed": true
+            },
+            {
+              "text": " before parents;",
+              "changed": false
+            },
+            {
+              "text": " as subdirectories disappear",
+              "changed": true
+            },
+            {
+              "text": ",",
+              "changed": false
+            },
+            {
+              "text": " previously non-empty parents",
+              "changed": true
+            },
+            {
+              "text": " may become empty and",
+              "changed": false
+            },
+            {
+              "text": " get",
+              "changed": true
+            },
+            {
+              "text": " removed",
+              "changed": false
+            },
+            {
+              "text": " too",
+              "changed": true
+            },
+            {
+              "text": ". If you’ve",
+              "changed": false
+            },
+            {
+              "text": " already",
+              "changed": true
+            },
+            {
+              "text": " deleted files and want to clean up directories",
+              "changed": false
+            },
+            {
+              "text": " that became empty",
+              "changed": true
+            },
+            {
+              "text": ", run",
+              "changed": false
+            },
+            {
+              "text": " `find /path -depth -empty -type d -exec rmdir -p {} +` (GNU rmdir) to also remove now-empty ancestors",
+              "changed": true
+            },
+            {
+              "text": ". For",
+              "changed": false
+            },
+            {
+              "text": " a combined",
+              "changed": true
+            }
+          ]
+        }
+      ],
+      "edits": [
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 47,
+            "token_end": 48,
+            "byte_start": 172,
+            "byte_end": 182
+          },
+          "second": {
+            "token_start": 47,
+            "token_end": 48,
+            "byte_start": 172,
+            "byte_end": 180
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 51,
+            "token_end": 56,
+            "byte_start": 198,
+            "byte_end": 222
+          },
+          "second": {
+            "token_start": 51,
+            "token_end": 56,
+            "byte_start": 196,
+            "byte_end": 224
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 57,
+            "token_end": 59,
+            "byte_start": 223,
+            "byte_end": 234
+          },
+          "second": {
+            "token_start": 57,
+            "token_end": 62,
+            "byte_start": 225,
+            "byte_end": 254
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 63,
+            "token_end": 68,
+            "byte_start": 255,
+            "byte_end": 281
+          },
+          "second": {
+            "token_start": 66,
+            "token_end": 67,
+            "byte_start": 275,
+            "byte_end": 279
+          }
+        },
+        {
+          "op": "insert",
+          "first": {
+            "token_start": 69,
+            "token_end": 69,
+            "byte_start": 289,
+            "byte_end": 289
+          },
+          "second": {
+            "token_start": 68,
+            "token_end": 69,
+            "byte_start": 287,
+            "byte_end": 291
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 75,
+            "token_end": 76,
+            "byte_start": 302,
+            "byte_end": 307
+          },
+          "second": {
+            "token_start": 75,
+            "token_end": 76,
+            "byte_start": 304,
+            "byte_end": 312
+          }
+        },
+        {
+          "op": "delete",
+          "first": {
+            "token_start": 83,
+            "token_end": 85,
+            "byte_start": 342,
+            "byte_end": 356
+          },
+          "second": {
+            "token_start": 83,
+            "token_end": 83,
+            "byte_start": 347,
+            "byte_end": 347
+          }
+        },
+        {
+          "op": "insert",
+          "first": {
+            "token_start": 86,
+            "token_end": 86,
+            "byte_start": 368,
+            "byte_end": 368
+          },
+          "second": {
+            "token_start": 84,
+            "token_end": 87,
+            "byte_start": 359,
+            "byte_end": 377
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 88,
+            "token_end": 93,
+            "byte_start": 373,
+            "byte_end": 405
+          },
+          "second": {
+            "token_start": 89,
+            "token_end": 124,
+            "byte_start": 382,
+            "byte_end": 484
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 95,
+            "token_end": 127,
+            "byte_start": 410,
+            "byte_end": 540
+          },
+          "second": {
+            "token_start": 126,
+            "token_end": 128,
+            "byte_start": 489,
+            "byte_end": 500
+          }
+        }
+      ]
+    },
+    {
+      "seed": 2718,
+      "checked_minus_original_rank_win_pp": 15.0,
+      "arms": [
+        {
+          "arm": "baseline_sr",
+          "arm_label": "Original SR",
+          "order": 1,
+          "submitted_at_utc": "2026-12-05T05:47:16.752415+00:00",
+          "raw_superannotate": 0.013430719263851643,
+          "rank_win_percent": 9.0,
+          "wins": 9,
+          "ties": 0,
+          "losses": 91,
+          "full_gpt2_tokens": 172,
+          "scored_gpt2_tokens": 128,
+          "primary_text": "To remove all empty directories in a subtree, use a depth-first `find` command that identifies empty directories and deletes them, e.g., `find mainFolder -depth -empty -type d -exec rmdir {} \\;`. This removes subdirectories first, so parents that become empty are also caught. For GNU tools, you can add `-delete` (e.g., `find /path -depth -type d -empty -delete`) or use `rmdir -p` to prune parents. If you first delete unwanted files, then run `find . -depth -",
+          "primary_sha256": "b3a5dc7ef809eaef10ab215ac09bdfe34542cca997e1c90edddbaf87e5a3987d",
+          "excluded_suffix": "mindepth 1 -empty -type d -exec rmdir -p -- {} +` to clean up. Note that `-empty` and `-delete` are GNU extensions; portability may vary.",
+          "core_fact_grades": {
+            "correct": [
+              "f1"
+            ],
+            "partial": [
+              "f2"
+            ],
+            "omitted": [
+              "f3"
+            ]
+          },
+          "confirmed_errors": [],
+          "blind_review_scope": "full draft",
+          "stage_path": "results/controls/planner/live/fresh/deepseek-v4-flash-0731/technology-forum-test-278_2718/stages/2fbe2672dd9bbd424a0afdd0331b63f5d6f9a211ce424a8c892c3ca3c47ce44a.json",
+          "fragments": [
+            {
+              "text": "To remove all empty directories in a",
+              "changed": true
+            },
+            {
+              "text": " subtree",
+              "changed": false
+            },
+            {
+              "text": ", use a",
+              "changed": true
+            },
+            {
+              "text": " depth-first",
+              "changed": false
+            },
+            {
+              "text": " `find` command that identifies",
+              "changed": true
+            },
+            {
+              "text": " empty directories",
+              "changed": false
+            },
+            {
+              "text": " and deletes them",
+              "changed": true
+            },
+            {
+              "text": ", e.g., `find mainFolder -depth -empty -type d -exec rmdir {} \\;`. This",
+              "changed": false
+            },
+            {
+              "text": " removes",
+              "changed": true
+            },
+            {
+              "text": " subdirectories first,",
+              "changed": false
+            },
+            {
+              "text": " so",
+              "changed": true
+            },
+            {
+              "text": " parents",
+              "changed": false
+            },
+            {
+              "text": " that",
+              "changed": true
+            },
+            {
+              "text": " become empty",
+              "changed": false
+            },
+            {
+              "text": " are also",
+              "changed": true
+            },
+            {
+              "text": " caught. For GNU tools, you can add `-delete` (e.g., `find",
+              "changed": false
+            },
+            {
+              "text": " /path",
+              "changed": true
+            },
+            {
+              "text": " -depth -type d -",
+              "changed": false
+            },
+            {
+              "text": "empty -",
+              "changed": true
+            },
+            {
+              "text": "delete`",
+              "changed": false
+            },
+            {
+              "text": ")",
+              "changed": true
+            },
+            {
+              "text": " or use `rmdir -p` to prune",
+              "changed": false
+            },
+            {
+              "text": " parents",
+              "changed": true
+            },
+            {
+              "text": ".",
+              "changed": false
+            },
+            {
+              "text": " If you first delete unwanted files, then run `find . -depth -",
+              "changed": true
+            }
+          ]
+        },
+        {
+          "arm": "evidence_sr",
+          "arm_label": "Checked arm",
+          "order": 2,
+          "submitted_at_utc": "2026-12-05T05:47:19.256986+00:00",
+          "raw_superannotate": 0.0325666218996048,
+          "rank_win_percent": 24.0,
+          "wins": 24,
+          "ties": 0,
+          "losses": 76,
+          "full_gpt2_tokens": 149,
+          "scored_gpt2_tokens": 128,
+          "primary_text": "Use `find` with `-depth`, `-type d`, and `-empty` to traverse the subtree depth-first and remove empty directories, e.g., `find mainFolder -depth -empty -type d -exec rmdir {} \\;`. This ensures subdirectories are removed first, allowing parents to become empty and be caught. For GNU tools, you can add `-delete` instead of `-exec rmdir` (e.g., `find mainFolder -depth -empty -type d -delete`), or use `rmdir -p` to prune ancestors.",
+          "primary_sha256": "a1b874c6173f1757884bb0c43828c7f10e1b1354510f9c2656d8e856d1f60148",
+          "excluded_suffix": " Note that `-empty` and `-delete` are GNU extensions; portability varies across systems.",
+          "core_fact_grades": {
+            "correct": [
+              "f1"
+            ],
+            "partial": [
+              "f2"
+            ],
+            "omitted": [
+              "f3"
+            ]
+          },
+          "confirmed_errors": [],
+          "blind_review_scope": "full draft",
+          "stage_path": "results/controls/planner/live/fresh/deepseek-v4-flash-0731/technology-forum-test-278_2718/stages/ab2ca2f60a34208659899717341ffc8120068f814eef67d347c6697e91225bf2.json",
+          "fragments": [
+            {
+              "text": "Use `find` with `-depth`, `-type d`, and `-empty` to traverse the",
+              "changed": true
+            },
+            {
+              "text": " subtree depth-first",
+              "changed": false
+            },
+            {
+              "text": " and remove",
+              "changed": true
+            },
+            {
+              "text": " empty directories, e.g., `find mainFolder -depth -empty -type d -exec rmdir {} \\;`. This",
+              "changed": false
+            },
+            {
+              "text": " ensures",
+              "changed": true
+            },
+            {
+              "text": " subdirectories",
+              "changed": false
+            },
+            {
+              "text": " are removed",
+              "changed": true
+            },
+            {
+              "text": " first,",
+              "changed": false
+            },
+            {
+              "text": " allowing",
+              "changed": true
+            },
+            {
+              "text": " parents",
+              "changed": false
+            },
+            {
+              "text": " to",
+              "changed": true
+            },
+            {
+              "text": " become empty",
+              "changed": false
+            },
+            {
+              "text": " and be",
+              "changed": true
+            },
+            {
+              "text": " caught. For GNU tools, you can add `-delete`",
+              "changed": false
+            },
+            {
+              "text": " instead of `-exec rmdir`",
+              "changed": true
+            },
+            {
+              "text": " (e.g., `find",
+              "changed": false
+            },
+            {
+              "text": " mainFolder",
+              "changed": true
+            },
+            {
+              "text": " -depth",
+              "changed": false
+            },
+            {
+              "text": " -empty",
+              "changed": true
+            },
+            {
+              "text": " -type d -delete`",
+              "changed": false
+            },
+            {
+              "text": "),",
+              "changed": true
+            },
+            {
+              "text": " or use `rmdir -p` to prune",
+              "changed": false
+            },
+            {
+              "text": " ancestors",
+              "changed": true
+            },
+            {
+              "text": ".",
+              "changed": false
+            }
+          ]
+        }
+      ],
+      "edits": [
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 0,
+            "token_end": 7,
+            "byte_start": 0,
+            "byte_end": 36
+          },
+          "second": {
+            "token_start": 0,
+            "token_end": 22,
+            "byte_start": 0,
+            "byte_end": 65
+          }
+        },
+        {
+          "op": "delete",
+          "first": {
+            "token_start": 9,
+            "token_end": 12,
+            "byte_start": 44,
+            "byte_end": 51
+          },
+          "second": {
+            "token_start": 24,
+            "token_end": 24,
+            "byte_start": 73,
+            "byte_end": 73
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 15,
+            "token_end": 21,
+            "byte_start": 63,
+            "byte_end": 94
+          },
+          "second": {
+            "token_start": 27,
+            "token_end": 29,
+            "byte_start": 85,
+            "byte_end": 96
+          }
+        },
+        {
+          "op": "delete",
+          "first": {
+            "token_start": 23,
+            "token_end": 27,
+            "byte_start": 112,
+            "byte_end": 129
+          },
+          "second": {
+            "token_start": 31,
+            "token_end": 31,
+            "byte_start": 114,
+            "byte_end": 114
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 53,
+            "token_end": 54,
+            "byte_start": 200,
+            "byte_end": 208
+          },
+          "second": {
+            "token_start": 57,
+            "token_end": 58,
+            "byte_start": 185,
+            "byte_end": 193
+          }
+        },
+        {
+          "op": "insert",
+          "first": {
+            "token_start": 57,
+            "token_end": 57,
+            "byte_start": 223,
+            "byte_end": 223
+          },
+          "second": {
+            "token_start": 61,
+            "token_end": 63,
+            "byte_start": 208,
+            "byte_end": 220
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 59,
+            "token_end": 60,
+            "byte_start": 230,
+            "byte_end": 233
+          },
+          "second": {
+            "token_start": 65,
+            "token_end": 66,
+            "byte_start": 227,
+            "byte_end": 236
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 61,
+            "token_end": 62,
+            "byte_start": 241,
+            "byte_end": 246
+          },
+          "second": {
+            "token_start": 67,
+            "token_end": 68,
+            "byte_start": 244,
+            "byte_end": 247
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 64,
+            "token_end": 66,
+            "byte_start": 259,
+            "byte_end": 268
+          },
+          "second": {
+            "token_start": 70,
+            "token_end": 72,
+            "byte_start": 260,
+            "byte_end": 267
+          }
+        },
+        {
+          "op": "insert",
+          "first": {
+            "token_start": 79,
+            "token_end": 79,
+            "byte_start": 313,
+            "byte_end": 313
+          },
+          "second": {
+            "token_start": 85,
+            "token_end": 94,
+            "byte_start": 312,
+            "byte_end": 337
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 86,
+            "token_end": 88,
+            "byte_start": 326,
+            "byte_end": 332
+          },
+          "second": {
+            "token_start": 101,
+            "token_end": 103,
+            "byte_start": 350,
+            "byte_end": 361
+          }
+        },
+        {
+          "op": "insert",
+          "first": {
+            "token_start": 90,
+            "token_end": 90,
+            "byte_start": 339,
+            "byte_end": 339
+          },
+          "second": {
+            "token_start": 105,
+            "token_end": 107,
+            "byte_start": 368,
+            "byte_end": 375
+          }
+        },
+        {
+          "op": "delete",
+          "first": {
+            "token_start": 94,
+            "token_end": 96,
+            "byte_start": 349,
+            "byte_end": 356
+          },
+          "second": {
+            "token_start": 111,
+            "token_end": 111,
+            "byte_start": 385,
+            "byte_end": 385
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 98,
+            "token_end": 99,
+            "byte_start": 363,
+            "byte_end": 364
+          },
+          "second": {
+            "token_start": 113,
+            "token_end": 114,
+            "byte_start": 392,
+            "byte_end": 394
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 111,
+            "token_end": 112,
+            "byte_start": 391,
+            "byte_end": 399
+          },
+          "second": {
+            "token_start": 126,
+            "token_end": 127,
+            "byte_start": 421,
+            "byte_end": 431
+          }
+        },
+        {
+          "op": "delete",
+          "first": {
+            "token_start": 113,
+            "token_end": 128,
+            "byte_start": 400,
+            "byte_end": 462
+          },
+          "second": {
+            "token_start": 128,
+            "token_end": 128,
+            "byte_start": 432,
+            "byte_end": 432
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -627,8 +627,8 @@ def scored_text_card(ax, arm, highlight):
     ax.text(origin, .08, "  ·  ".join(parts), transform=ax.transAxes, fontsize=9, fontweight="bold")
 
 
-def planner_q23_qwen_text_comparison():
-    data = read_result("planner/readme_q23_qwen_text_comparison.json")
+def planner_q23_text_comparison(model):
+    data = read_result(f"planner/readme_q23_{model}_text_comparison.json")
     fig, axes = plt.subplots(nrows=2, ncols=2, figsize=(11.4, 7.3))
     fig.subplots_adjust(left=.035, right=.965, top=.85, bottom=.05, wspace=.05, hspace=.075)
     fig.text(.035, .96, f"Question {data['question']} · {data['model']} · '{data['question_text']}'",
@@ -642,7 +642,7 @@ def planner_q23_qwen_text_comparison():
         for row, (arm, highlight) in enumerate(zip(pair["arms"], ("#fae1b9", "#cce9dc"))):
             scored_text_card(axes[row, column], arm, highlight)
     with plt.rc_context({"text.hinting": "none"}):
-        save(fig, "planner-q23-qwen-text-comparison.svg")
+        save(fig, f"planner-q23-{model}-text-comparison.svg")
 
 
 if __name__ == "__main__":
@@ -668,4 +668,5 @@ if __name__ == "__main__":
     planner_matched_order_by_seed()
     planner_question_order_attribution()
     planner_q23_qwen_diagnostic()
-    planner_q23_qwen_text_comparison()
+    planner_q23_text_comparison("qwen")
+    planner_q23_text_comparison("deepseek")
