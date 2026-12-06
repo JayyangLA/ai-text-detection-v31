@@ -483,6 +483,41 @@ def planner_matched_order_exclusions():
     save(fig, "planner-matched-order-exclusions.svg")
 
 
+def planner_matched_order_by_seed():
+    data = read_result("planner/readme_identical_writer_seed_order.json")
+    samples = data["exclusions"]
+    seed_keys = ("1729", "2718")
+    fig, axes = plt.subplots(ncols=2, sharex=True, figsize=(10.7, 3.55), layout="constrained")
+    fig.suptitle(f"SuperAnnotate · {samples[0]['pairs']} matched opposite-order pairs by seed arrangement",
+                 x=0, ha="left", fontweight="bold")
+    series = (("Before exclusions", BASE, "o", -.14),
+              ("After excluding Q21, Q22, Q23", CHANGED, "s", .14))
+    for ax, model in zip(axes, ("Qwen", "DeepSeek")):
+        ax.set_title(model, loc="left", fontweight="bold", fontsize=11)
+        by_seed = [sample["by_generator"][model]["by_baseline_first_seed"] for sample in samples]
+        labels = []
+        for i, seed in enumerate(seed_keys):
+            original, remaining = [sample[seed]["pairs"] for sample in by_seed]
+            labels.append(f"SR first with seed {seed}\n({original}/{remaining} pairs)")
+            for sample, (label, color, marker, offset) in zip(by_seed, series):
+                stat = sample[seed]["order_gap_pp"]
+                estimate = stat["estimate"]
+                lo, hi = stat["ci95"]
+                ax.errorbar(estimate, i + offset, xerr=[[estimate - lo], [hi - estimate]],
+                            color=color, marker=marker, markersize=5, capsize=3,
+                            label=label if i == 0 else None, zorder=3)
+        ax.set_yticks(range(len(labels)), labels)
+        ax.set_ylim(len(labels) - .5, -.5)
+        ax.set_xlabel("Order gap (pp) · 95% paired intervals")
+        ax.axvline(0, color=BASE, linewidth=1, linestyle="--")
+        ax.set_axisbelow(True)
+        ax.grid(axis="y", color="#dbe4eb", linewidth=.8)
+        ax.spines[["right", "top", "left"]].set_visible(False)
+        ax.tick_params(axis="y", length=0)
+    axes[0].legend(loc="lower center", bbox_to_anchor=(.5, -.37), ncols=2, frameon=False, fontsize=9)
+    save(fig, "planner-matched-order-by-seed.svg")
+
+
 if __name__ == "__main__":
     FIGURES.mkdir(parents=True, exist_ok=True)
     plt.rcParams.update({"text.color": INK, "axes.labelcolor": INK, "axes.titlecolor": INK,
@@ -503,3 +538,4 @@ if __name__ == "__main__":
     planner_identical_writer_contributions()
     planner_identical_writer_order_exclusions()
     planner_matched_order_exclusions()
+    planner_matched_order_by_seed()
