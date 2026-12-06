@@ -603,7 +603,9 @@ def scored_text_card(ax, arm, highlight):
     text = arm["primary_text"]
     marks = [f["changed"] for f in arm["fragments"] for _ in f["text"]]
     offset = 0
-    for i, line in enumerate(wrap(text, width=length, break_long_words=False, break_on_hyphens=False)):
+    wrap_long_word = any(len(word) > length for word in text.split())
+    for i, line in enumerate(wrap(text, width=length, break_long_words=wrap_long_word,
+                                  break_on_hyphens=False)):
         start = text.index(line, offset)
         offset = start + len(line)
         x, y = origin, .80 - i * .058
@@ -627,8 +629,8 @@ def scored_text_card(ax, arm, highlight):
     ax.text(origin, .08, "  ·  ".join(parts), transform=ax.transAxes, fontsize=9, fontweight="bold")
 
 
-def planner_q23_text_comparison(model):
-    data = read_result(f"planner/readme_q23_{model}_text_comparison.json")
+def planner_question_text_comparison(question, model):
+    data = read_result(f"planner/readme_q{question}_{model}_text_comparison.json")
     fig, axes = plt.subplots(nrows=2, ncols=2, figsize=(11.4, 7.3))
     fig.subplots_adjust(left=.035, right=.965, top=.85, bottom=.05, wspace=.05, hspace=.075)
     fig.text(.035, .96, f"Question {data['question']} · {data['model']} · '{data['question_text']}'",
@@ -642,7 +644,7 @@ def planner_q23_text_comparison(model):
         for row, (arm, highlight) in enumerate(zip(pair["arms"], ("#fae1b9", "#cce9dc"))):
             scored_text_card(axes[row, column], arm, highlight)
     with plt.rc_context({"text.hinting": "none"}):
-        save(fig, f"planner-q23-{model}-text-comparison.svg")
+        save(fig, f"planner-q{question}-{model}-text-comparison.svg")
 
 
 if __name__ == "__main__":
@@ -668,5 +670,6 @@ if __name__ == "__main__":
     planner_matched_order_by_seed()
     planner_question_order_attribution()
     planner_q23_qwen_diagnostic()
-    planner_q23_text_comparison("qwen")
-    planner_q23_text_comparison("deepseek")
+    planner_question_text_comparison("23", "qwen")
+    planner_question_text_comparison("23", "deepseek")
+    planner_question_text_comparison("21", "deepseek")
