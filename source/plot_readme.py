@@ -518,6 +518,41 @@ def planner_matched_order_by_seed():
     save(fig, "planner-matched-order-by-seed.svg")
 
 
+def planner_question_order_attribution():
+    data = read_result("planner/readme_identical_writer_question_order_attribution.json")
+    rows = data["exclusions"]
+    fig, axes = plt.subplots(ncols=2, sharex=True, sharey=True, figsize=(10.7, 4.0),
+                             layout="constrained")
+    fig.suptitle(f"SuperAnnotate · single-question exclusions in {rows[0]['pairs']} opposite-order pairs",
+                 x=0, ha="left", fontweight="bold")
+    series = (("1729", BASE, "o", -.15), ("2718", CHANGED, "s", .15))
+    for ax, model in zip(axes, ("Qwen", "DeepSeek")):
+        memberships = [f"Q{r['question']} → {r['baseline_first_seed']}"
+                       for r in data["question_assignments"] if r["model"] == model]
+        ax.set_title(model + "\n" + " · ".join(memberships), loc="left", fontweight="bold", fontsize=10.5)
+        for seed, color, marker, offset in series:
+            for i, row in enumerate(rows):
+                sample = row["by_generator"][model]["by_baseline_first_seed"][seed]
+                stat = sample["order_gap_pp"]
+                estimate = stat["estimate"]
+                lo, hi = stat["ci95"]
+                ax.errorbar(estimate, i + offset, xerr=[[estimate - lo], [hi - estimate]],
+                            color=color, marker=marker, markersize=5, capsize=3,
+                            label=f"SR first with seed {seed}" if i == 0 else None, zorder=3)
+        ax.axvline(0, color=BASE, linewidth=1, linestyle="--")
+        ax.set_xlabel("Order gap (pp) · 95% paired intervals")
+        ax.set_axisbelow(True)
+        ax.grid(axis="y", color="#dbe4eb", linewidth=.8)
+        ax.spines[["right", "top", "left"]].set_visible(False)
+        ax.tick_params(axis="y", length=0)
+    labels = ["Remove " + ", ".join(r["excluded"]) if r["excluded"] else "All questions"
+              for r in rows]
+    axes[0].set_yticks(range(len(labels)), labels)
+    axes[0].set_ylim(len(labels) - .5, -.5)
+    axes[0].legend(loc="lower center", bbox_to_anchor=(.5, -.33), ncols=2, frameon=False, fontsize=9)
+    save(fig, "planner-question-order-attribution.svg")
+
+
 if __name__ == "__main__":
     FIGURES.mkdir(parents=True, exist_ok=True)
     plt.rcParams.update({"text.color": INK, "axes.labelcolor": INK, "axes.titlecolor": INK,
@@ -539,3 +574,4 @@ if __name__ == "__main__":
     planner_identical_writer_order_exclusions()
     planner_matched_order_exclusions()
     planner_matched_order_by_seed()
+    planner_question_order_attribution()

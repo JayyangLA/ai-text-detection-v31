@@ -1,0 +1,546 @@
+{
+  "source": "results/controls/planner/live_analysis/identical_writer_audit.json",
+  "source_sha256": "074eb890049b94317876ee0a09c8a885fad99a8c2636bdfffe68c857b9906d08",
+  "archive_hashes": {
+    "route_b31/results/controls/planner/live_analysis/paired_analysis_incomplete.json": "5039bd4b3b60e1079a9a03204da510166282354d25244373028d57d607cdfa16",
+    "route_b31/results/controls/planner/live_analysis/evidence_decomposition.json": "1e37a623b70b79e2cbb8ea746e231064bdd9472183261d6201d976c42229a2aa",
+    "route_b31/results/controls/planner/live_analysis/generation_verification.json": "1f54d40ab9881d4979d3b73cfe3703725efcb17b13c79d64f44f5029ea0d2957",
+    "route_b3/formal/module_transfer_40/data/design.json": "60fb61c851d35769d3604210dd994b2ebc962d451c4bbe8fef46cd9ad2c92a9e",
+    "route_b3/analysis/d_cross_domain/scores.json": "a8aa8dc99649d7408cf365eeb7087dc74cca2cee03f97cc2bb1ceb39b1ca0141"
+  },
+  "detector": "superannotate",
+  "view": "primary",
+  "scope": "same-batch, full Writer request equal, no fallback",
+  "matched_scope": "two seeds and opposite actual Writer orders within a question and model",
+  "seed_assignment": "original SR first seed assigns both pairs to one stratum",
+  "human_answers": 100,
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 20261127,
+  "order_gap_direction": "checked-minus-original SR delta in original-first minus the same delta in checked-first",
+  "interval": "95% unadjusted percentile, paired question/human resampling with common draws",
+  "provider_calls": 0,
+  "detector_runs": 0,
+  "question_assignments": [
+    {
+      "question": "21",
+      "model": "Qwen",
+      "baseline_first_seed": 1729,
+      "baseline_first_delta_auroc_pp": 15.0,
+      "checked_first_delta_auroc_pp": 0.0,
+      "order_gap_pp": 15.0
+    },
+    {
+      "question": "21",
+      "model": "DeepSeek",
+      "baseline_first_seed": 2718,
+      "baseline_first_delta_auroc_pp": 8.0,
+      "checked_first_delta_auroc_pp": 49.0,
+      "order_gap_pp": -41.0
+    },
+    {
+      "question": "23",
+      "model": "Qwen",
+      "baseline_first_seed": 2718,
+      "baseline_first_delta_auroc_pp": 23.0,
+      "checked_first_delta_auroc_pp": -23.0,
+      "order_gap_pp": 46.0
+    },
+    {
+      "question": "23",
+      "model": "DeepSeek",
+      "baseline_first_seed": 2718,
+      "baseline_first_delta_auroc_pp": 15.0,
+      "checked_first_delta_auroc_pp": 14.000000000000002,
+      "order_gap_pp": 0.9999999999999982
+    }
+  ],
+  "exclusions": [
+    {
+      "excluded": [],
+      "pairs": 76,
+      "by_generator": {
+        "Qwen": {
+          "by_baseline_first_seed": {
+            "1729": {
+              "pairs": 22,
+              "question_model_groups": 11,
+              "baseline_first_delta_auroc_pp": {
+                "estimate": 5.363636363636364,
+                "ci95": [
+                  0.2,
+                  10.75
+                ]
+              },
+              "checked_first_delta_auroc_pp": {
+                "estimate": -2.5454545454545463,
+                "ci95": [
+                  -7.666666666667001,
+                  1.333333333333
+                ]
+              },
+              "order_gap_pp": {
+                "estimate": 7.90909090909091,
+                "ci95": [
+                  2.7272727272729997,
+                  13.857936507936639
+                ]
+              },
+              "valid_paired_draws": 10000
+            },
+            "2718": {
+              "pairs": 16,
+              "question_model_groups": 8,
+              "baseline_first_delta_auroc_pp": {
+                "estimate": 4.0,
+                "ci95": [
+                  -1.25,
+                  11.125892857142837
+                ]
+              },
+              "checked_first_delta_auroc_pp": {
+                "estimate": -3.5000000000000004,
+                "ci95": [
+                  -12.0,
+                  4.0
+                ]
+              },
+              "order_gap_pp": {
+                "estimate": 7.500000000000001,
+                "ci95": [
+                  -3.833333333333,
+                  22.0
+                ]
+              },
+              "valid_paired_draws": 9999
+            }
+          },
+          "pairs": 38
+        },
+        "DeepSeek": {
+          "by_baseline_first_seed": {
+            "1729": {
+              "pairs": 18,
+              "question_model_groups": 9,
+              "baseline_first_delta_auroc_pp": {
+                "estimate": -0.7777777777777778,
+                "ci95": [
+                  -9.636363636363999,
+                  8.400833333333338
+                ]
+              },
+              "checked_first_delta_auroc_pp": {
+                "estimate": 2.444444444444445,
+                "ci95": [
+                  -1.8189393939395497,
+                  7.7142857142859995
+                ]
+              },
+              "order_gap_pp": {
+                "estimate": -3.2222222222222228,
+                "ci95": [
+                  -13.86708333333365,
+                  6.666666666667
+                ]
+              },
+              "valid_paired_draws": 9999
+            },
+            "2718": {
+              "pairs": 20,
+              "question_model_groups": 10,
+              "baseline_first_delta_auroc_pp": {
+                "estimate": 9.2,
+                "ci95": [
+                  5.1,
+                  13.900000000000002
+                ]
+              },
+              "checked_first_delta_auroc_pp": {
+                "estimate": 4.8,
+                "ci95": [
+                  -6.462499999999549,
+                  18.0
+                ]
+              },
+              "order_gap_pp": {
+                "estimate": 4.4,
+                "ci95": [
+                  -9.925000000000072,
+                  17.700357142857143
+                ]
+              },
+              "valid_paired_draws": 10000
+            }
+          },
+          "pairs": 38
+        }
+      }
+    },
+    {
+      "excluded": [
+        "21"
+      ],
+      "pairs": 72,
+      "by_generator": {
+        "Qwen": {
+          "by_baseline_first_seed": {
+            "1729": {
+              "pairs": 20,
+              "question_model_groups": 10,
+              "baseline_first_delta_auroc_pp": {
+                "estimate": 4.3999999999999995,
+                "ci95": [
+                  -0.857142857143,
+                  10.0
+                ]
+              },
+              "checked_first_delta_auroc_pp": {
+                "estimate": -2.8000000000000007,
+                "ci95": [
+                  -8.333333333333,
+                  1.5
+                ]
+              },
+              "order_gap_pp": {
+                "estimate": 7.200000000000001,
+                "ci95": [
+                  1.7000000000000002,
+                  13.750000000000002
+                ]
+              },
+              "valid_paired_draws": 10000
+            },
+            "2718": {
+              "pairs": 16,
+              "question_model_groups": 8,
+              "baseline_first_delta_auroc_pp": {
+                "estimate": 4.0,
+                "ci95": [
+                  -1.25,
+                  11.125892857142837
+                ]
+              },
+              "checked_first_delta_auroc_pp": {
+                "estimate": -3.5000000000000004,
+                "ci95": [
+                  -12.0,
+                  4.0
+                ]
+              },
+              "order_gap_pp": {
+                "estimate": 7.500000000000001,
+                "ci95": [
+                  -3.833333333333,
+                  22.0
+                ]
+              },
+              "valid_paired_draws": 9999
+            }
+          },
+          "pairs": 36
+        },
+        "DeepSeek": {
+          "by_baseline_first_seed": {
+            "1729": {
+              "pairs": 18,
+              "question_model_groups": 9,
+              "baseline_first_delta_auroc_pp": {
+                "estimate": -0.7777777777777778,
+                "ci95": [
+                  -9.636363636363999,
+                  8.400833333333338
+                ]
+              },
+              "checked_first_delta_auroc_pp": {
+                "estimate": 2.444444444444445,
+                "ci95": [
+                  -1.8189393939395497,
+                  7.7142857142859995
+                ]
+              },
+              "order_gap_pp": {
+                "estimate": -3.2222222222222228,
+                "ci95": [
+                  -13.86708333333365,
+                  6.666666666667
+                ]
+              },
+              "valid_paired_draws": 9999
+            },
+            "2718": {
+              "pairs": 18,
+              "question_model_groups": 9,
+              "baseline_first_delta_auroc_pp": {
+                "estimate": 9.333333333333332,
+                "ci95": [
+                  4.875,
+                  14.428968253967819
+                ]
+              },
+              "checked_first_delta_auroc_pp": {
+                "estimate": -0.11111111111111067,
+                "ci95": [
+                  -9.333333333333,
+                  8.27305194805167
+                ]
+              },
+              "order_gap_pp": {
+                "estimate": 9.444444444444443,
+                "ci95": [
+                  -1.4289682539678246,
+                  21.200555555555542
+                ]
+              },
+              "valid_paired_draws": 10000
+            }
+          },
+          "pairs": 36
+        }
+      }
+    },
+    {
+      "excluded": [
+        "23"
+      ],
+      "pairs": 72,
+      "by_generator": {
+        "Qwen": {
+          "by_baseline_first_seed": {
+            "1729": {
+              "pairs": 22,
+              "question_model_groups": 11,
+              "baseline_first_delta_auroc_pp": {
+                "estimate": 5.363636363636364,
+                "ci95": [
+                  0.2,
+                  10.75
+                ]
+              },
+              "checked_first_delta_auroc_pp": {
+                "estimate": -2.5454545454545463,
+                "ci95": [
+                  -7.666666666667001,
+                  1.333333333333
+                ]
+              },
+              "order_gap_pp": {
+                "estimate": 7.90909090909091,
+                "ci95": [
+                  2.7272727272729997,
+                  13.857936507936639
+                ]
+              },
+              "valid_paired_draws": 10000
+            },
+            "2718": {
+              "pairs": 14,
+              "question_model_groups": 7,
+              "baseline_first_delta_auroc_pp": {
+                "estimate": 1.285714285714286,
+                "ci95": [
+                  -2.142857142857,
+                  5.5
+                ]
+              },
+              "checked_first_delta_auroc_pp": {
+                "estimate": -0.7142857142857145,
+                "ci95": [
+                  -6.80499999999995,
+                  5.603749999999991
+                ]
+              },
+              "order_gap_pp": {
+                "estimate": 2.0000000000000004,
+                "ci95": [
+                  -6.0,
+                  9.666666666667
+                ]
+              },
+              "valid_paired_draws": 9995
+            }
+          },
+          "pairs": 36
+        },
+        "DeepSeek": {
+          "by_baseline_first_seed": {
+            "1729": {
+              "pairs": 18,
+              "question_model_groups": 9,
+              "baseline_first_delta_auroc_pp": {
+                "estimate": -0.7777777777777778,
+                "ci95": [
+                  -9.636363636363999,
+                  8.400833333333338
+                ]
+              },
+              "checked_first_delta_auroc_pp": {
+                "estimate": 2.444444444444445,
+                "ci95": [
+                  -1.8189393939395497,
+                  7.7142857142859995
+                ]
+              },
+              "order_gap_pp": {
+                "estimate": -3.2222222222222228,
+                "ci95": [
+                  -13.86708333333365,
+                  6.666666666667
+                ]
+              },
+              "valid_paired_draws": 9999
+            },
+            "2718": {
+              "pairs": 18,
+              "question_model_groups": 9,
+              "baseline_first_delta_auroc_pp": {
+                "estimate": 8.555555555555555,
+                "ci95": [
+                  4.285714285714,
+                  13.3
+                ]
+              },
+              "checked_first_delta_auroc_pp": {
+                "estimate": 3.7777777777777777,
+                "ci95": [
+                  -8.40083333333335,
+                  18.75
+                ]
+              },
+              "order_gap_pp": {
+                "estimate": 4.777777777777778,
+                "ci95": [
+                  -11.50357142857145,
+                  19.5
+                ]
+              },
+              "valid_paired_draws": 9999
+            }
+          },
+          "pairs": 36
+        }
+      }
+    },
+    {
+      "excluded": [
+        "21",
+        "23"
+      ],
+      "pairs": 68,
+      "by_generator": {
+        "Qwen": {
+          "by_baseline_first_seed": {
+            "1729": {
+              "pairs": 20,
+              "question_model_groups": 10,
+              "baseline_first_delta_auroc_pp": {
+                "estimate": 4.3999999999999995,
+                "ci95": [
+                  -0.857142857143,
+                  10.0
+                ]
+              },
+              "checked_first_delta_auroc_pp": {
+                "estimate": -2.8000000000000007,
+                "ci95": [
+                  -8.333333333333,
+                  1.5
+                ]
+              },
+              "order_gap_pp": {
+                "estimate": 7.200000000000001,
+                "ci95": [
+                  1.7000000000000002,
+                  13.750000000000002
+                ]
+              },
+              "valid_paired_draws": 10000
+            },
+            "2718": {
+              "pairs": 14,
+              "question_model_groups": 7,
+              "baseline_first_delta_auroc_pp": {
+                "estimate": 1.285714285714286,
+                "ci95": [
+                  -2.142857142857,
+                  5.5
+                ]
+              },
+              "checked_first_delta_auroc_pp": {
+                "estimate": -0.7142857142857145,
+                "ci95": [
+                  -6.80499999999995,
+                  5.603749999999991
+                ]
+              },
+              "order_gap_pp": {
+                "estimate": 2.0000000000000004,
+                "ci95": [
+                  -6.0,
+                  9.666666666667
+                ]
+              },
+              "valid_paired_draws": 9995
+            }
+          },
+          "pairs": 34
+        },
+        "DeepSeek": {
+          "by_baseline_first_seed": {
+            "1729": {
+              "pairs": 18,
+              "question_model_groups": 9,
+              "baseline_first_delta_auroc_pp": {
+                "estimate": -0.7777777777777778,
+                "ci95": [
+                  -9.636363636363999,
+                  8.400833333333338
+                ]
+              },
+              "checked_first_delta_auroc_pp": {
+                "estimate": 2.444444444444445,
+                "ci95": [
+                  -1.8189393939395497,
+                  7.7142857142859995
+                ]
+              },
+              "order_gap_pp": {
+                "estimate": -3.2222222222222228,
+                "ci95": [
+                  -13.86708333333365,
+                  6.666666666667
+                ]
+              },
+              "valid_paired_draws": 9999
+            },
+            "2718": {
+              "pairs": 16,
+              "question_model_groups": 8,
+              "baseline_first_delta_auroc_pp": {
+                "estimate": 8.625,
+                "ci95": [
+                  4.0,
+                  14.000000000000002
+                ]
+              },
+              "checked_first_delta_auroc_pp": {
+                "estimate": -1.8749999999999996,
+                "ci95": [
+                  -11.5,
+                  7.11215277777766
+                ]
+              },
+              "order_gap_pp": {
+                "estimate": 10.499999999999998,
+                "ci95": [
+                  -1.5735714285718245,
+                  23.28928571428537
+                ]
+              },
+              "valid_paired_draws": 9998
+            }
+          },
+          "pairs": 34
+        }
+      }
+    }
+  ]
+}
