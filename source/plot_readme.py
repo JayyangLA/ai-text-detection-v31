@@ -407,6 +407,45 @@ def planner_identical_writer_contributions():
     save(fig, "planner-identical-writer-contributions.svg")
 
 
+def planner_identical_writer_order_exclusions():
+    data = read_result("planner/readme_identical_writer_order_exclusions.json")
+    rows = data["cumulative_exclusions"]
+    fig, (groups, gap) = plt.subplots(ncols=2, sharex=True, sharey=True, figsize=(10.7, 3.75),
+                                     layout="constrained")
+    fig.suptitle("SuperAnnotate · submission order after cumulative question exclusions",
+                 x=0, ha="left", fontweight="bold")
+    groups.set_title("AUROC change in each order group", loc="left", fontweight="bold", fontsize=11)
+    gap.set_title("Order gap · original SR first minus checked first", loc="left", fontweight="bold", fontsize=11)
+    labels = []
+    for i, row in enumerate(rows):
+        name = "Remove " + ", ".join(row["excluded"]) if row["excluded"] else "All questions"
+        counts = (row["baseline_sr_first"]["pairs"], row["checked_arm_first"]["pairs"])
+        labels.append(f"{name}  ({counts[0]}/{counts[1]})")
+        series = (
+            (groups, row["baseline_sr_first"]["delta_auroc_pp"], -.15, BASE, "o", "Original SR first"),
+            (groups, row["checked_arm_first"]["delta_auroc_pp"], .15, CHANGED, "s", "Checked arm first"),
+            (gap, row["order_gap_pp"], 0, "#664388", "D", None),
+        )
+        for ax, stat, offset, color, marker, label in series:
+            estimate = stat["estimate"]
+            lo, hi = stat["ci95"]
+            ax.errorbar(estimate, i + offset, xerr=[[estimate - lo], [hi - estimate]],
+                        color=color, marker=marker, markersize=5, capsize=3,
+                        label=label if i == 0 else None, zorder=3)
+    groups.set_yticks(range(len(labels)), labels)
+    groups.set_ylim(len(labels) - .5, -.5)
+    groups.legend(loc="lower center", bbox_to_anchor=(.5, -.32), ncols=2, frameon=False, fontsize=9)
+    groups.set_xlabel("Checked − original SR (pp) · 95% paired intervals")
+    gap.set_xlabel("Difference between order groups (pp) · 95% paired intervals")
+    for ax in (groups, gap):
+        ax.axvline(0, color=BASE, linewidth=1, linestyle="--")
+        ax.set_axisbelow(True)
+        ax.grid(axis="y", color="#dbe4eb", linewidth=.8)
+        ax.spines[["right", "top", "left"]].set_visible(False)
+        ax.tick_params(axis="y", length=0)
+    save(fig, "planner-identical-writer-order-exclusions.svg")
+
+
 if __name__ == "__main__":
     FIGURES.mkdir(parents=True, exist_ok=True)
     plt.rcParams.update({"text.color": INK, "axes.labelcolor": INK, "axes.titlecolor": INK,
@@ -425,3 +464,4 @@ if __name__ == "__main__":
     planner_evidence_groups()
     planner_identical_writer_diagnostic()
     planner_identical_writer_contributions()
+    planner_identical_writer_order_exclusions()

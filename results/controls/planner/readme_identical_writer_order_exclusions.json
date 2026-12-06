@@ -1,0 +1,162 @@
+{
+  "source": "results/controls/planner/live_analysis/identical_writer_audit.json",
+  "source_sha256": "074eb890049b94317876ee0a09c8a885fad99a8c2636bdfffe68c857b9906d08",
+  "archive_hashes": {
+    "route_b31/results/controls/planner/live_analysis/paired_analysis_incomplete.json": "5039bd4b3b60e1079a9a03204da510166282354d25244373028d57d607cdfa16",
+    "route_b31/results/controls/planner/live_analysis/evidence_decomposition.json": "1e37a623b70b79e2cbb8ea746e231064bdd9472183261d6201d976c42229a2aa",
+    "route_b31/results/controls/planner/live_analysis/generation_verification.json": "1f54d40ab9881d4979d3b73cfe3703725efcb17b13c79d64f44f5029ea0d2957",
+    "route_b3/formal/module_transfer_40/data/design.json": "60fb61c851d35769d3604210dd994b2ebc962d451c4bbe8fef46cd9ad2c92a9e",
+    "route_b3/analysis/d_cross_domain/scores.json": "a8aa8dc99649d7408cf365eeb7087dc74cca2cee03f97cc2bb1ceb39b1ca0141"
+  },
+  "detector": "superannotate",
+  "view": "primary",
+  "scope": "same-batch, full Writer request equal, no fallback",
+  "human_answers": 100,
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 20261127,
+  "first_arm": "Writer attempt_started timestamp from the actual per-block transport journal",
+  "delta_direction": "evidence_sr minus baseline_sr",
+  "order_gap_direction": "original SR first group delta minus checked arm first group delta using common paired draws",
+  "interval": "95% unadjusted percentile, paired question/human resampling",
+  "provider_calls": 0,
+  "detector_runs": 0,
+  "cumulative_exclusions": [
+    {
+      "excluded": [],
+      "pairs": 99,
+      "baseline_sr_first": {
+        "pairs": 51,
+        "delta_auroc_pp": {
+          "estimate": 4.1764705882352935,
+          "ci95": [
+            1.345318181818625,
+            7.129722222222573
+          ]
+        }
+      },
+      "checked_arm_first": {
+        "pairs": 48,
+        "delta_auroc_pp": {
+          "estimate": 0.7083333333333335,
+          "ci95": [
+            -2.415341981132425,
+            4.229206730769549
+          ]
+        }
+      },
+      "order_gap_pp": {
+        "estimate": 3.4681372549019596,
+        "ci95": [
+          -0.97311538461545,
+          7.882911262671698
+        ]
+      },
+      "valid_paired_draws": 10000
+    },
+    {
+      "excluded": [
+        "21"
+      ],
+      "pairs": 95,
+      "baseline_sr_first": {
+        "pairs": 49,
+        "delta_auroc_pp": {
+          "estimate": 3.877551020408163,
+          "ci95": [
+            1.0208227040813,
+            6.8775950035185
+          ]
+        }
+      },
+      "checked_arm_first": {
+        "pairs": 46,
+        "delta_auroc_pp": {
+          "estimate": -0.32608695652173914,
+          "ci95": [
+            -3.021300236406925,
+            2.4091897233202486
+          ]
+        }
+      },
+      "order_gap_pp": {
+        "estimate": 4.203637976929903,
+        "ci95": [
+          -0.20362318840614993,
+          8.688208506166575
+        ]
+      },
+      "valid_paired_draws": 10000
+    },
+    {
+      "excluded": [
+        "21",
+        "22"
+      ],
+      "pairs": 93,
+      "baseline_sr_first": {
+        "pairs": 48,
+        "delta_auroc_pp": {
+          "estimate": 3.5833333333333335,
+          "ci95": [
+            0.734693877551,
+            6.607864450127974
+          ]
+        }
+      },
+      "checked_arm_first": {
+        "pairs": 45,
+        "delta_auroc_pp": {
+          "estimate": -0.5777777777777781,
+          "ci95": [
+            -3.279069767442,
+            2.127801418439623
+          ]
+        }
+      },
+      "order_gap_pp": {
+        "estimate": 4.161111111111111,
+        "ci95": [
+          -0.3174513888892497,
+          8.725270673486847
+        ]
+      },
+      "valid_paired_draws": 10000
+    },
+    {
+      "excluded": [
+        "21",
+        "22",
+        "23"
+      ],
+      "pairs": 89,
+      "baseline_sr_first": {
+        "pairs": 46,
+        "delta_auroc_pp": {
+          "estimate": 2.9130434782608696,
+          "ci95": [
+            0.19148936170199998,
+            5.608784383318623
+          ]
+        }
+      },
+      "checked_arm_first": {
+        "pairs": 43,
+        "delta_auroc_pp": {
+          "estimate": -0.39534883720930236,
+          "ci95": [
+            -3.14640633108495,
+            2.3947521419826
+          ]
+        }
+      },
+      "order_gap_pp": {
+        "estimate": 3.3083923154701718,
+        "ci95": [
+          -1.090930560667325,
+          7.540232371794772
+        ]
+      },
+      "valid_paired_draws": 10000
+    }
+  ]
+}
