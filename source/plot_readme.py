@@ -1,12 +1,15 @@
 """Render README charts directly from the completed paired-analysis JSON files."""
 from collections import Counter
+from itertools import groupby
 import json
 from pathlib import Path
+from textwrap import wrap
 
 import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from matplotlib.patches import Rectangle
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -584,6 +587,64 @@ def planner_q23_qwen_diagnostic():
     save(fig, "planner-q23-qwen-diagnostic.svg")
 
 
+def scored_text_card(ax, arm, highlight):
+    font_size = 9
+    axis_width = ax.get_position().width * ax.figure.get_figwidth()
+    char_width = .602 * font_size / (72 * axis_width)
+    length = int(.90 / char_width)
+    origin = .026
+    ax.set_axis_off()
+    ax.add_patch(Rectangle((0, 0), 1, 1, transform=ax.transAxes, facecolor="#f6f8fa",
+                           edgecolor="#dbe4eb", linewidth=.8))
+    header = f"{arm['order']}. {arm['arm_label']} · {arm['rank_win_percent']:.0f}% rank wins"
+    ax.text(origin, .92, header, transform=ax.transAxes, fontweight="bold", va="center")
+    tokens = f"{arm['scored_gpt2_tokens']}/{arm['full_gpt2_tokens']} tokens scored"
+    ax.text(.97, .92, tokens, transform=ax.transAxes, ha="right", va="center", fontsize=9)
+    text = arm["primary_text"]
+    marks = [f["changed"] for f in arm["fragments"] for _ in f["text"]]
+    offset = 0
+    for i, line in enumerate(wrap(text, width=length, break_long_words=False, break_on_hyphens=False)):
+        start = text.index(line, offset)
+        offset = start + len(line)
+        x, y = origin, .80 - i * .058
+        for changed, chars in groupby(zip(line, marks[start:offset]), key=lambda bit: bit[1]):
+            part = "".join(c for c, _ in chars)
+            advance = len(part) * char_width
+            if changed and part.strip():
+                ax.add_patch(Rectangle((x, y - .025), advance, .053, transform=ax.transAxes,
+                                       facecolor=highlight, linewidth=0))
+            x += advance
+        ax.text(origin, y, line, transform=ax.transAxes, fontsize=font_size,
+                fontfamily="DejaVu Sans Mono", va="center")
+    grades = arm["core_fact_grades"]
+    correct = ", ".join(f.upper() for f in grades["correct"])
+    partial = ", ".join(f.upper() for f in grades["partial"])
+    omitted = ", ".join(f.upper() for f in grades["omitted"])
+    parts = [f"Correct {correct}"]
+    if partial:
+        parts.append(f"Partial {partial}")
+    parts.extend((f"Omitted {omitted}", f"{len(arm['confirmed_errors'])} confirmed errors"))
+    ax.text(origin, .08, "  ·  ".join(parts), transform=ax.transAxes, fontsize=9, fontweight="bold")
+
+
+def planner_q23_qwen_text_comparison():
+    data = read_result("planner/readme_q23_qwen_text_comparison.json")
+    fig, axes = plt.subplots(nrows=2, ncols=2, figsize=(11.4, 7.3))
+    fig.subplots_adjust(left=.035, right=.965, top=.85, bottom=.05, wspace=.05, hspace=.075)
+    fig.text(.035, .96, f"Question {data['question']} · {data['model']} · '{data['question_text']}'",
+             fontweight="bold", fontsize=13, va="top")
+    fig.text(.035, .919,
+             "Exact scored text · Changed GPT-2 tokens highlighted: removed or rewritten (amber), added or rewritten (green)",
+             fontsize=9.5, va="top")
+    for column, pair in enumerate(data["pairs"]):
+        fig.text(axes[0, column].get_position().x0, .867, f"Seed {pair['seed']}",
+                 fontweight="bold", fontsize=11)
+        for row, (arm, highlight) in enumerate(zip(pair["arms"], ("#fae1b9", "#cce9dc"))):
+            scored_text_card(axes[row, column], arm, highlight)
+    with plt.rc_context({"text.hinting": "none"}):
+        save(fig, "planner-q23-qwen-text-comparison.svg")
+
+
 if __name__ == "__main__":
     FIGURES.mkdir(parents=True, exist_ok=True)
     plt.rcParams.update({"text.color": INK, "axes.labelcolor": INK, "axes.titlecolor": INK,
@@ -607,3 +668,4 @@ if __name__ == "__main__":
     planner_matched_order_by_seed()
     planner_question_order_attribution()
     planner_q23_qwen_diagnostic()
+    planner_q23_qwen_text_comparison()

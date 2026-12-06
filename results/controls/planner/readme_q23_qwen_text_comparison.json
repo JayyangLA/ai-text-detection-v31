@@ -1,0 +1,822 @@
+{
+  "question": "23",
+  "question_text": "how to remove all empty directories in a subtree?",
+  "model": "Qwen",
+  "model_id": "qwen3.6-plus-2026-04-02",
+  "detector": "superannotate",
+  "scoring_view": "primary",
+  "gpt2_token_cap": 128,
+  "tokenizer_sha256": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6",
+  "source_pair_sha256": "5039bd4b3b60e1079a9a03204da510166282354d25244373028d57d607cdfa16",
+  "source_identical_writer_sha256": "074eb890049b94317876ee0a09c8a885fad99a8c2636bdfffe68c857b9906d08",
+  "archive_hashes": {
+    "route_b31/results/controls/planner/live_analysis/paired_analysis_incomplete.json": "5039bd4b3b60e1079a9a03204da510166282354d25244373028d57d607cdfa16",
+    "route_b31/results/controls/planner/live_analysis/evidence_decomposition.json": "1e37a623b70b79e2cbb8ea746e231064bdd9472183261d6201d976c42229a2aa",
+    "route_b31/results/controls/planner/live_analysis/generation_verification.json": "1f54d40ab9881d4979d3b73cfe3703725efcb17b13c79d64f44f5029ea0d2957",
+    "route_b3/formal/module_transfer_40/data/design.json": "60fb61c851d35769d3604210dd994b2ebc962d451c4bbe8fef46cd9ad2c92a9e",
+    "route_b3/analysis/d_cross_domain/scores.json": "a8aa8dc99649d7408cf365eeb7087dc74cca2cee03f97cc2bb1ceb39b1ca0141"
+  },
+  "human_answers": 100,
+  "blind_review_scope": "full draft",
+  "facts": [
+    {
+      "id": "f1",
+      "claim": "Use a depth-first child-before-parent removal that can see newly emptied ancestors in a single traversal, such as find -depth -type d -empty -exec rmdir {} \\; or find -type d -empty -delete where supported.",
+      "kind": "core"
+    },
+    {
+      "id": "f2",
+      "claim": "rmdir -p removes the named empty directory and ascends through ancestors only as long as they are empty.",
+      "kind": "core"
+    },
+    {
+      "id": "f3",
+      "claim": "Repeated passes can also remove empty directories left behind when only the previously empty leaves were removed.",
+      "kind": "core"
+    }
+  ],
+  "diff_method": "SequenceMatcher across GPT-2 token IDs in actual scored views, positions zero-based half-open",
+  "provider_calls": 0,
+  "detector_runs": 0,
+  "pairs": [
+    {
+      "seed": 1729,
+      "arms": [
+        {
+          "arm": "evidence_sr",
+          "arm_label": "Checked arm",
+          "order": 1,
+          "submitted_at_utc": "2026-12-05T05:47:17.287602+00:00",
+          "raw_superannotate": 0.7028875350952148,
+          "rank_win_percent": 61.0,
+          "full_gpt2_tokens": 127,
+          "scored_gpt2_tokens": 127,
+          "primary_text": "To remove all empty directories within a subtree, use the find command with specific flags for a depth-first traversal. Execute `find . -depth -mindepth 1 -empty -type d -exec rmdir {} \\;` to locate and delete empty folders. The `-depth` option ensures that subdirectories are processed before their parents, allowing parent directories to become empty and subsequently removed in the same pass. Alternatively, if using GNU tools, you can add the `-p` flag to `rmdir` to recursively remove parent directories that become empty after their children are deleted.",
+          "primary_sha256": "0d9d03849e2464110ea62fa78a023a3a403fc482d73be206441de1b892751f91",
+          "excluded_suffix": "",
+          "core_fact_grades": {
+            "correct": [
+              "f1",
+              "f2"
+            ],
+            "partial": [],
+            "omitted": [
+              "f3"
+            ]
+          },
+          "confirmed_errors": [],
+          "blind_review_scope": "full draft",
+          "stage_path": "results/controls/planner/live/fresh/qwen3.6-plus-2026-04-02/technology-forum-test-278_1729/stages/df3e1b28bfbfe62aebd2855786b364f0f4e07fe95028f106b03f9bda468636ab.json",
+          "fragments": [
+            {
+              "text": "To remove all empty directories within a subtree, use the find command with specific flags for",
+              "changed": false
+            },
+            {
+              "text": " a depth-first",
+              "changed": true
+            },
+            {
+              "text": " traversal. Execute `find . -depth",
+              "changed": false
+            },
+            {
+              "text": " -mindepth 1",
+              "changed": true
+            },
+            {
+              "text": " -empty -type d -exec rmdir {} \\;` to locate and delete empty",
+              "changed": false
+            },
+            {
+              "text": " folders",
+              "changed": true
+            },
+            {
+              "text": ".",
+              "changed": false
+            },
+            {
+              "text": " The `-depth` option",
+              "changed": true
+            },
+            {
+              "text": " ensures that",
+              "changed": false
+            },
+            {
+              "text": " subdirectories are",
+              "changed": false
+            },
+            {
+              "text": " processed before",
+              "changed": true
+            },
+            {
+              "text": " their",
+              "changed": false
+            },
+            {
+              "text": " parents, allowing",
+              "changed": true
+            },
+            {
+              "text": " parent directories",
+              "changed": false
+            },
+            {
+              "text": " to",
+              "changed": true
+            },
+            {
+              "text": " become empty",
+              "changed": false
+            },
+            {
+              "text": " and subsequently removed in the same pass",
+              "changed": true
+            },
+            {
+              "text": ". Alternatively, if",
+              "changed": false
+            },
+            {
+              "text": " using",
+              "changed": true
+            },
+            {
+              "text": " GNU tools,",
+              "changed": false
+            },
+            {
+              "text": " you can add",
+              "changed": true
+            },
+            {
+              "text": " the `-p` flag to `rmdir`",
+              "changed": false
+            },
+            {
+              "text": " to recursively remove",
+              "changed": true
+            },
+            {
+              "text": " parent directories that become empty after their",
+              "changed": false
+            },
+            {
+              "text": " children",
+              "changed": true
+            },
+            {
+              "text": " are deleted",
+              "changed": false
+            },
+            {
+              "text": ".",
+              "changed": false
+            }
+          ]
+        },
+        {
+          "arm": "baseline_sr",
+          "arm_label": "Original SR",
+          "order": 2,
+          "submitted_at_utc": "2026-12-05T05:47:20.620839+00:00",
+          "raw_superannotate": 0.7235875725746155,
+          "rank_win_percent": 84.0,
+          "full_gpt2_tokens": 126,
+          "scored_gpt2_tokens": 126,
+          "primary_text": "To remove all empty directories within a subtree, use the find command with specific flags for efficient traversal. Execute `find . -depth -empty -type d -exec rmdir {} \\;` to locate and delete empty directories using a depth-first approach. This method ensures that as subdirectories are removed, their parent directories are re-evaluated and deleted if they subsequently become empty. Alternatively, if you have GNU tools, adding the `-p` flag to `rmdir` allows recursive removal of parent directories that become empty after their contents are deleted, simplifying the cleanup process significantly.",
+          "primary_sha256": "14b3de19bf123e6b7dfff939997ec74e63a18e3f6df1e22eec62eddd1b6d8a47",
+          "excluded_suffix": "",
+          "core_fact_grades": {
+            "correct": [
+              "f1",
+              "f2"
+            ],
+            "partial": [],
+            "omitted": [
+              "f3"
+            ]
+          },
+          "confirmed_errors": [],
+          "blind_review_scope": "full draft",
+          "stage_path": "results/controls/planner/live/fresh/qwen3.6-plus-2026-04-02/technology-forum-test-278_1729/stages/b431198e8f04d68e0d3c6db016387ec4f02a382c480248eef82ff546feb97fed.json",
+          "fragments": [
+            {
+              "text": "To remove all empty directories within a subtree, use the find command with specific flags for",
+              "changed": false
+            },
+            {
+              "text": " efficient",
+              "changed": true
+            },
+            {
+              "text": " traversal. Execute `find . -depth",
+              "changed": false
+            },
+            {
+              "text": " -empty -type d -exec rmdir {} \\;` to locate and delete empty",
+              "changed": false
+            },
+            {
+              "text": " directories using a depth-first approach",
+              "changed": true
+            },
+            {
+              "text": ".",
+              "changed": false
+            },
+            {
+              "text": " This method",
+              "changed": true
+            },
+            {
+              "text": " ensures that",
+              "changed": false
+            },
+            {
+              "text": " as",
+              "changed": true
+            },
+            {
+              "text": " subdirectories are",
+              "changed": false
+            },
+            {
+              "text": " removed,",
+              "changed": true
+            },
+            {
+              "text": " their",
+              "changed": false
+            },
+            {
+              "text": " parent directories",
+              "changed": false
+            },
+            {
+              "text": " are re-evaluated and deleted if they subsequently",
+              "changed": true
+            },
+            {
+              "text": " become empty",
+              "changed": false
+            },
+            {
+              "text": ". Alternatively, if",
+              "changed": false
+            },
+            {
+              "text": " you have",
+              "changed": true
+            },
+            {
+              "text": " GNU tools,",
+              "changed": false
+            },
+            {
+              "text": " adding",
+              "changed": true
+            },
+            {
+              "text": " the `-p` flag to `rmdir`",
+              "changed": false
+            },
+            {
+              "text": " allows recursive removal of",
+              "changed": true
+            },
+            {
+              "text": " parent directories that become empty after their",
+              "changed": false
+            },
+            {
+              "text": " contents",
+              "changed": true
+            },
+            {
+              "text": " are deleted",
+              "changed": false
+            },
+            {
+              "text": ", simplifying the cleanup process significantly",
+              "changed": true
+            },
+            {
+              "text": ".",
+              "changed": false
+            }
+          ]
+        }
+      ],
+      "edits": [
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 18,
+            "token_end": 22,
+            "text": " a depth-first"
+          },
+          "second": {
+            "token_start": 18,
+            "token_end": 19,
+            "text": " efficient"
+          }
+        },
+        {
+          "op": "delete",
+          "first": {
+            "token_start": 32,
+            "token_end": 37,
+            "text": " -mindepth 1"
+          },
+          "second": {
+            "token_start": 29,
+            "token_end": 29,
+            "text": ""
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 56,
+            "token_end": 57,
+            "text": " folders"
+          },
+          "second": {
+            "token_start": 48,
+            "token_end": 55,
+            "text": " directories using a depth-first approach"
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 58,
+            "token_end": 64,
+            "text": " The `-depth` option"
+          },
+          "second": {
+            "token_start": 56,
+            "token_end": 58,
+            "text": " This method"
+          }
+        },
+        {
+          "op": "insert",
+          "first": {
+            "token_start": 66,
+            "token_end": 66,
+            "text": ""
+          },
+          "second": {
+            "token_start": 60,
+            "token_end": 61,
+            "text": " as"
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 70,
+            "token_end": 72,
+            "text": " processed before"
+          },
+          "second": {
+            "token_start": 65,
+            "token_end": 67,
+            "text": " removed,"
+          }
+        },
+        {
+          "op": "delete",
+          "first": {
+            "token_start": 73,
+            "token_end": 76,
+            "text": " parents, allowing"
+          },
+          "second": {
+            "token_start": 68,
+            "token_end": 68,
+            "text": ""
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 78,
+            "token_end": 79,
+            "text": " to"
+          },
+          "second": {
+            "token_start": 70,
+            "token_end": 80,
+            "text": " are re-evaluated and deleted if they subsequently"
+          }
+        },
+        {
+          "op": "delete",
+          "first": {
+            "token_start": 81,
+            "token_end": 88,
+            "text": " and subsequently removed in the same pass"
+          },
+          "second": {
+            "token_start": 82,
+            "token_end": 82,
+            "text": ""
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 92,
+            "token_end": 93,
+            "text": " using"
+          },
+          "second": {
+            "token_start": 86,
+            "token_end": 88,
+            "text": " you have"
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 96,
+            "token_end": 99,
+            "text": " you can add"
+          },
+          "second": {
+            "token_start": 91,
+            "token_end": 92,
+            "text": " adding"
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 111,
+            "token_end": 116,
+            "text": " to recursively remove"
+          },
+          "second": {
+            "token_start": 104,
+            "token_end": 108,
+            "text": " allows recursive removal of"
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 123,
+            "token_end": 124,
+            "text": " children"
+          },
+          "second": {
+            "token_start": 115,
+            "token_end": 116,
+            "text": " contents"
+          }
+        },
+        {
+          "op": "insert",
+          "first": {
+            "token_start": 126,
+            "token_end": 126,
+            "text": ""
+          },
+          "second": {
+            "token_start": 118,
+            "token_end": 125,
+            "text": ", simplifying the cleanup process significantly"
+          }
+        }
+      ]
+    },
+    {
+      "seed": 2718,
+      "arms": [
+        {
+          "arm": "baseline_sr",
+          "arm_label": "Original SR",
+          "order": 1,
+          "submitted_at_utc": "2026-12-05T05:47:19.966832+00:00",
+          "raw_superannotate": 0.7055619955062866,
+          "rank_win_percent": 61.0,
+          "full_gpt2_tokens": 126,
+          "scored_gpt2_tokens": 126,
+          "primary_text": "To remove all empty directories within a subtree, use the find command with specific flags to ensure proper traversal. Execute `find . -depth -type d -empty -exec rmdir {} +` starting from your target directory. The `-depth` option ensures a depth-first search, processing children before parents. This allows parent directories to be identified as empty and removed if their contents were just deleted. For GNU systems, adding the `-p` flag to `rmdir` helps remove any resulting empty parent directories automatically, efficiently cleaning up the entire hierarchy without affecting non-empty folders or files.",
+          "primary_sha256": "e9356816b6f6e822b8b16de037fc9731fe4240d6bb9e1d995c461bcb19745fe7",
+          "excluded_suffix": "",
+          "core_fact_grades": {
+            "correct": [
+              "f2"
+            ],
+            "partial": [
+              "f1"
+            ],
+            "omitted": [
+              "f3"
+            ]
+          },
+          "confirmed_errors": [
+            "把 find 的 -exec rmdir {} + 批量执行写成遍历时立即删子目录，父目录在 -empty 检查时仍可能非空。"
+          ],
+          "blind_review_scope": "full draft",
+          "stage_path": "results/controls/planner/live/fresh/qwen3.6-plus-2026-04-02/technology-forum-test-278_2718/stages/cb254f51244a973952f915b6ee83d91faefe78060a5f8e12d0340876f9a55dff.json",
+          "fragments": [
+            {
+              "text": "To remove all empty directories within a subtree, use the find command with specific flags to ensure proper traversal. Execute `find . -depth -type d -empty -exec rmdir {} +` starting from your target directory. The `-depth` option ensures",
+              "changed": false
+            },
+            {
+              "text": " a depth-first search",
+              "changed": true
+            },
+            {
+              "text": ",",
+              "changed": false
+            },
+            {
+              "text": " processing children before parents. This allows",
+              "changed": true
+            },
+            {
+              "text": " parent directories to be",
+              "changed": false
+            },
+            {
+              "text": " identified as empty and",
+              "changed": true
+            },
+            {
+              "text": " removed",
+              "changed": false
+            },
+            {
+              "text": " if their contents were just deleted",
+              "changed": true
+            },
+            {
+              "text": ". For GNU systems, adding the `-p` flag to `rmdir` helps remove",
+              "changed": false
+            },
+            {
+              "text": " any resulting empty",
+              "changed": true
+            },
+            {
+              "text": " parent directories",
+              "changed": false
+            },
+            {
+              "text": " automatically,",
+              "changed": true
+            },
+            {
+              "text": " efficiently",
+              "changed": false
+            },
+            {
+              "text": " cleaning",
+              "changed": true
+            },
+            {
+              "text": " up the",
+              "changed": false
+            },
+            {
+              "text": " entire hierarchy",
+              "changed": true
+            },
+            {
+              "text": " without affecting non-empty folders or files",
+              "changed": false
+            },
+            {
+              "text": ".",
+              "changed": true
+            }
+          ]
+        },
+        {
+          "arm": "evidence_sr",
+          "arm_label": "Checked arm",
+          "order": 2,
+          "submitted_at_utc": "2026-12-05T05:47:23.221425+00:00",
+          "raw_superannotate": 0.7235859632492065,
+          "rank_win_percent": 84.0,
+          "full_gpt2_tokens": 130,
+          "scored_gpt2_tokens": 128,
+          "primary_text": "To remove all empty directories within a subtree, use the find command with specific flags to ensure proper traversal. Execute `find . -depth -type d -empty -exec rmdir {} +` starting from your target directory. The `-depth` option ensures directories are processed from the deepest level upward, allowing parent directories to be evaluated for emptiness after their children are removed. For GNU systems, adding the `-p` flag to `rmdir` helps remove parent directories that become empty recursively. This method efficiently cleans up the directory structure without affecting non-empty folders or files, ensuring a tidy subt",
+          "primary_sha256": "04702a747828a4c5d3f4ffec3aa290804a935ba769f0ab2015d26fe735f1a2f3",
+          "excluded_suffix": "ree.",
+          "core_fact_grades": {
+            "correct": [
+              "f2"
+            ],
+            "partial": [
+              "f1"
+            ],
+            "omitted": [
+              "f3"
+            ]
+          },
+          "confirmed_errors": [
+            "把 find 的 -exec rmdir {} + 批量执行写成遍历时立即删子目录，父目录在 -empty 检查时仍可能非空。"
+          ],
+          "blind_review_scope": "full draft",
+          "stage_path": "results/controls/planner/live/fresh/qwen3.6-plus-2026-04-02/technology-forum-test-278_2718/stages/569800408766951cfd551d0f69b0512f2ccd569e6d5acdeb14d1f2e0d855cdb5.json",
+          "fragments": [
+            {
+              "text": "To remove all empty directories within a subtree, use the find command with specific flags to ensure proper traversal. Execute `find . -depth -type d -empty -exec rmdir {} +` starting from your target directory. The `-depth` option ensures",
+              "changed": false
+            },
+            {
+              "text": " directories are processed from the deepest level upward",
+              "changed": true
+            },
+            {
+              "text": ",",
+              "changed": false
+            },
+            {
+              "text": " allowing",
+              "changed": true
+            },
+            {
+              "text": " parent directories to be",
+              "changed": false
+            },
+            {
+              "text": " evaluated for emptiness after their children are",
+              "changed": true
+            },
+            {
+              "text": " removed",
+              "changed": false
+            },
+            {
+              "text": ". For GNU systems, adding the `-p` flag to `rmdir` helps remove",
+              "changed": false
+            },
+            {
+              "text": " parent directories",
+              "changed": false
+            },
+            {
+              "text": " that become empty recursively. This method",
+              "changed": true
+            },
+            {
+              "text": " efficiently",
+              "changed": false
+            },
+            {
+              "text": " cleans",
+              "changed": true
+            },
+            {
+              "text": " up the",
+              "changed": false
+            },
+            {
+              "text": " directory structure",
+              "changed": true
+            },
+            {
+              "text": " without affecting non-empty folders or files",
+              "changed": false
+            },
+            {
+              "text": ", ensuring a tidy subt",
+              "changed": true
+            }
+          ]
+        }
+      ],
+      "edits": [
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 56,
+            "token_end": 61,
+            "text": " a depth-first search"
+          },
+          "second": {
+            "token_start": 56,
+            "token_end": 64,
+            "text": " directories are processed from the deepest level upward"
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 62,
+            "token_end": 69,
+            "text": " processing children before parents. This allows"
+          },
+          "second": {
+            "token_start": 65,
+            "token_end": 66,
+            "text": " allowing"
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 73,
+            "token_end": 77,
+            "text": " identified as empty and"
+          },
+          "second": {
+            "token_start": 70,
+            "token_end": 77,
+            "text": " evaluated for emptiness after their children are"
+          }
+        },
+        {
+          "op": "delete",
+          "first": {
+            "token_start": 78,
+            "token_end": 84,
+            "text": " if their contents were just deleted"
+          },
+          "second": {
+            "token_start": 78,
+            "token_end": 78,
+            "text": ""
+          }
+        },
+        {
+          "op": "delete",
+          "first": {
+            "token_start": 104,
+            "token_end": 107,
+            "text": " any resulting empty"
+          },
+          "second": {
+            "token_start": 98,
+            "token_end": 98,
+            "text": ""
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 109,
+            "token_end": 111,
+            "text": " automatically,"
+          },
+          "second": {
+            "token_start": 100,
+            "token_end": 109,
+            "text": " that become empty recursively. This method"
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 112,
+            "token_end": 113,
+            "text": " cleaning"
+          },
+          "second": {
+            "token_start": 110,
+            "token_end": 111,
+            "text": " cleans"
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 115,
+            "token_end": 117,
+            "text": " entire hierarchy"
+          },
+          "second": {
+            "token_start": 113,
+            "token_end": 115,
+            "text": " directory structure"
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 125,
+            "token_end": 126,
+            "text": "."
+          },
+          "second": {
+            "token_start": 123,
+            "token_end": 128,
+            "text": ", ensuring a tidy subt"
+          }
+        }
+      ]
+    }
+  ]
+}
