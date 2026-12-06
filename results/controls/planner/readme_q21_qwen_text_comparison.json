@@ -1,0 +1,319 @@
+{
+  "question": "21",
+  "question_text": "homebrew: rollback from python 3.7 to python 3.6.5.x?",
+  "model": "Qwen",
+  "model_id": "qwen3.6-plus-2026-04-02",
+  "detector": "superannotate",
+  "scoring_view": "primary",
+  "gpt2_token_cap": 128,
+  "tokenizer_sha256": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6",
+  "source_pair_sha256": "5039bd4b3b60e1079a9a03204da510166282354d25244373028d57d607cdfa16",
+  "source_identical_writer_sha256": "074eb890049b94317876ee0a09c8a885fad99a8c2636bdfffe68c857b9906d08",
+  "archive_hashes": {
+    "route_b31/results/controls/planner/live_analysis/paired_analysis_incomplete.json": "5039bd4b3b60e1079a9a03204da510166282354d25244373028d57d607cdfa16",
+    "route_b31/results/controls/planner/live_analysis/evidence_decomposition.json": "1e37a623b70b79e2cbb8ea746e231064bdd9472183261d6201d976c42229a2aa",
+    "route_b31/results/controls/planner/live_analysis/generation_verification.json": "1f54d40ab9881d4979d3b73cfe3703725efcb17b13c79d64f44f5029ea0d2957",
+    "route_b3/formal/module_transfer_40/data/design.json": "60fb61c851d35769d3604210dd994b2ebc962d451c4bbe8fef46cd9ad2c92a9e",
+    "route_b3/analysis/d_cross_domain/scores.json": "a8aa8dc99649d7408cf365eeb7087dc74cca2cee03f97cc2bb1ceb39b1ca0141"
+  },
+  "human_answers": 100,
+  "human_scores_sha256": "a8aa8dc99649d7408cf365eeb7087dc74cca2cee03f97cc2bb1ceb39b1ca0141",
+  "blind_review_scope": "full draft",
+  "facts": [
+    {
+      "id": "f1",
+      "claim": "With the old Homebrew keg installed, historically use brew switch python 3.6.5_1 (or the exact installed revision).",
+      "kind": "core"
+    },
+    {
+      "id": "f2",
+      "claim": "If the old keg is absent, use the historical formula pinned to a commit for the target release.",
+      "kind": "core"
+    },
+    {
+      "id": "f3",
+      "claim": "An alternative version manager is asdf: install its Python plugin, then install and select a compatible Python 3.6.x build (the reference's example is 3.6.9).",
+      "kind": "core"
+    },
+    {
+      "id": "f4",
+      "claim": "Check locally installed Homebrew versions before attempting the switch, for example with brew info python.",
+      "kind": "supplement"
+    }
+  ],
+  "diff_method": "SequenceMatcher across GPT-2 token IDs in the scored views; token and byte positions zero-based half-open; highlights include any character touched by a changed token byte",
+  "provider_calls": 0,
+  "detector_runs": 0,
+  "pairs": [
+    {
+      "seed": 1729,
+      "checked_minus_original_rank_win_pp": 15.0,
+      "arms": [
+        {
+          "arm": "baseline_sr",
+          "arm_label": "Original SR",
+          "order": 1,
+          "submitted_at_utc": "2026-12-05T05:46:37.264780+00:00",
+          "raw_superannotate": 0.06098364666104317,
+          "rank_win_percent": 31.0,
+          "wins": 31,
+          "ties": 0,
+          "losses": 69,
+          "full_gpt2_tokens": 129,
+          "scored_gpt2_tokens": 128,
+          "primary_text": "To rollback from Python 3.7 to 3.6.5 using Homebrew, first check if version 3.6.5 is already installed by running brew info python. If available, simply execute brew switch python 3.6.5_1 to activate it. However, since official Homebrew core no longer maintains an explicit formula for Python 3.6, you may need a clean install. Unlink the current version with brew unlink python, then install the specific historical formula using the raw GitHub URL for Python 3.6.5. This method bypasses the lack of direct support for older minor versions in the current repository",
+          "primary_sha256": "b4023aeb7e1fa3937d1c4b4feebdc1a9a1e64310e611316f3fe840c095a138c0",
+          "excluded_suffix": ".",
+          "scored_commit_ids": [],
+          "full_commit_ids": [],
+          "core_fact_grades": {
+            "correct": [
+              "f1",
+              "f2"
+            ],
+            "partial": [],
+            "omitted": [
+              "f3"
+            ]
+          },
+          "confirmed_errors": [],
+          "blind_review_scope": "full draft",
+          "stage_path": "results/controls/planner/live/fresh/qwen3.6-plus-2026-04-02/technology-forum-test-1635_1729/stages/d925b7bd489527e58fd58bb3bcf67e63f7199a18eda8ad5f12e138ed946106a6.json",
+          "fragments": [
+            {
+              "text": "To rollback from Python 3.7 to 3.6.5 using Homebrew, first check if version 3.6.5 is already installed by running brew info python. If available, simply execute brew switch python 3.6.5_1 to activate it. However, since official Homebrew core no longer maintains an explicit formula for Python 3.6, you may need a clean install. Unlink the current version with brew unlink python, then install the specific historical formula",
+              "changed": false
+            },
+            {
+              "text": " using",
+              "changed": true
+            },
+            {
+              "text": " the raw GitHub URL for",
+              "changed": false
+            },
+            {
+              "text": " Python",
+              "changed": true
+            },
+            {
+              "text": " 3.6.5.",
+              "changed": false
+            },
+            {
+              "text": " This method bypasses the lack of direct support for older minor versions in the current repository",
+              "changed": true
+            }
+          ]
+        },
+        {
+          "arm": "evidence_sr",
+          "arm_label": "Checked arm",
+          "order": 2,
+          "submitted_at_utc": "2026-12-05T05:46:41.563600+00:00",
+          "raw_superannotate": 0.6174440383911133,
+          "rank_win_percent": 46.0,
+          "wins": 46,
+          "ties": 0,
+          "losses": 54,
+          "full_gpt2_tokens": 127,
+          "scored_gpt2_tokens": 127,
+          "primary_text": "To rollback from Python 3.7 to 3.6.5 using Homebrew, first check if version 3.6.5 is already installed by running brew info python. If available, simply execute brew switch python 3.6.5_1 to activate it. However, since official Homebrew core no longer maintains an explicit formula for Python 3.6, you may need a clean install. Unlink the current version with brew unlink python, then install the specific historical formula directly from the raw GitHub URL provided in older documentation. This bypasses the lack of current support for minor versions like 3.6.5.",
+          "primary_sha256": "c2d6679a0dc3f01f20dce673fe30aebbd170ed49661582368b4778e54711929e",
+          "excluded_suffix": "",
+          "scored_commit_ids": [],
+          "full_commit_ids": [],
+          "core_fact_grades": {
+            "correct": [
+              "f1"
+            ],
+            "partial": [
+              "f2"
+            ],
+            "omitted": [
+              "f3"
+            ]
+          },
+          "confirmed_errors": [],
+          "blind_review_scope": "full draft",
+          "stage_path": "results/controls/planner/live/fresh/qwen3.6-plus-2026-04-02/technology-forum-test-1635_1729/stages/17a1835712956b161eee217f298552ea8e274198df6cd1ba5c7e0502137198b8.json",
+          "fragments": [
+            {
+              "text": "To rollback from Python 3.7 to 3.6.5 using Homebrew, first check if version 3.6.5 is already installed by running brew info python. If available, simply execute brew switch python 3.6.5_1 to activate it. However, since official Homebrew core no longer maintains an explicit formula for Python 3.6, you may need a clean install. Unlink the current version with brew unlink python, then install the specific historical formula",
+              "changed": false
+            },
+            {
+              "text": " directly from",
+              "changed": true
+            },
+            {
+              "text": " the raw GitHub URL",
+              "changed": false
+            },
+            {
+              "text": " provided in older documentation. This bypasses the lack of current support",
+              "changed": true
+            },
+            {
+              "text": " for",
+              "changed": false
+            },
+            {
+              "text": " minor versions like",
+              "changed": true
+            },
+            {
+              "text": " 3.6.5.",
+              "changed": false
+            }
+          ]
+        }
+      ],
+      "edits": [
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 98,
+            "token_end": 99,
+            "byte_start": 424,
+            "byte_end": 430
+          },
+          "second": {
+            "token_start": 98,
+            "token_end": 100,
+            "byte_start": 424,
+            "byte_end": 438
+          }
+        },
+        {
+          "op": "insert",
+          "first": {
+            "token_start": 103,
+            "token_end": 103,
+            "byte_start": 449,
+            "byte_end": 449
+          },
+          "second": {
+            "token_start": 104,
+            "token_end": 117,
+            "byte_start": 457,
+            "byte_end": 532
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 104,
+            "token_end": 105,
+            "byte_start": 453,
+            "byte_end": 460
+          },
+          "second": {
+            "token_start": 118,
+            "token_end": 121,
+            "byte_start": 536,
+            "byte_end": 556
+          }
+        },
+        {
+          "op": "delete",
+          "first": {
+            "token_start": 111,
+            "token_end": 128,
+            "byte_start": 467,
+            "byte_end": 566
+          },
+          "second": {
+            "token_start": 127,
+            "token_end": 127,
+            "byte_start": 563,
+            "byte_end": 563
+          }
+        }
+      ]
+    },
+    {
+      "seed": 2718,
+      "checked_minus_original_rank_win_pp": 0.0,
+      "arms": [
+        {
+          "arm": "evidence_sr",
+          "arm_label": "Checked arm",
+          "order": 1,
+          "submitted_at_utc": "2026-12-05T05:46:36.850313+00:00",
+          "raw_superannotate": 0.6932076811790466,
+          "rank_win_percent": 56.0,
+          "wins": 56,
+          "ties": 0,
+          "losses": 44,
+          "full_gpt2_tokens": 121,
+          "scored_gpt2_tokens": 121,
+          "primary_text": "To rollback from Python 3.7 to 3.6.5 using Homebrew, first check if version 3.6.5 is already installed by running brew info python. If available, simply execute brew switch python 3.6.5_1 to activate it. However, since official repositories no longer maintain Python 3.6 formulas, you may need a clean install. Unlink the current version with brew unlink python, then install the specific historical formula directly via its raw GitHub URL. This method bypasses the lack of an explicit 3.6 formula in the current Homebrew core repository.",
+          "primary_sha256": "8e6b1c87819ed820168be85dd3fb2c6b58d9667eaffa01cc09ca1ffaee279a1a",
+          "excluded_suffix": "",
+          "scored_commit_ids": [],
+          "full_commit_ids": [],
+          "core_fact_grades": {
+            "correct": [
+              "f1"
+            ],
+            "partial": [
+              "f2"
+            ],
+            "omitted": [
+              "f3"
+            ]
+          },
+          "confirmed_errors": [],
+          "blind_review_scope": "full draft",
+          "stage_path": "results/controls/planner/live/fresh/qwen3.6-plus-2026-04-02/technology-forum-test-1635_2718/stages/8b358a35af676dc096830d458db69293d1d392b430f232e0156504150ece5c0f.json",
+          "fragments": [
+            {
+              "text": "To rollback from Python 3.7 to 3.6.5 using Homebrew, first check if version 3.6.5 is already installed by running brew info python. If available, simply execute brew switch python 3.6.5_1 to activate it. However, since official repositories no longer maintain Python 3.6 formulas, you may need a clean install. Unlink the current version with brew unlink python, then install the specific historical formula directly via its raw GitHub URL. This method bypasses the lack of an explicit 3.6 formula in the current Homebrew core repository.",
+              "changed": false
+            }
+          ]
+        },
+        {
+          "arm": "baseline_sr",
+          "arm_label": "Original SR",
+          "order": 2,
+          "submitted_at_utc": "2026-12-05T05:46:43.096099+00:00",
+          "raw_superannotate": 0.6932076811790466,
+          "rank_win_percent": 56.0,
+          "wins": 56,
+          "ties": 0,
+          "losses": 44,
+          "full_gpt2_tokens": 121,
+          "scored_gpt2_tokens": 121,
+          "primary_text": "To rollback from Python 3.7 to 3.6.5 using Homebrew, first check if version 3.6.5 is already installed by running brew info python. If available, simply execute brew switch python 3.6.5_1 to activate it. However, since official repositories no longer maintain Python 3.6 formulas, you may need a clean install. Unlink the current version with brew unlink python, then install the specific historical formula directly via its raw GitHub URL. This method bypasses the lack of an explicit 3.6 formula in the current Homebrew core repository.",
+          "primary_sha256": "8e6b1c87819ed820168be85dd3fb2c6b58d9667eaffa01cc09ca1ffaee279a1a",
+          "excluded_suffix": "",
+          "scored_commit_ids": [],
+          "full_commit_ids": [],
+          "core_fact_grades": {
+            "correct": [
+              "f1"
+            ],
+            "partial": [
+              "f2"
+            ],
+            "omitted": [
+              "f3"
+            ]
+          },
+          "confirmed_errors": [],
+          "blind_review_scope": "full draft",
+          "stage_path": "results/controls/planner/live/fresh/qwen3.6-plus-2026-04-02/technology-forum-test-1635_2718/stages/cd57870c3dff9e0863addd3b85a81f90d31ec5c88abf35874806aa7a1ba10b49.json",
+          "fragments": [
+            {
+              "text": "To rollback from Python 3.7 to 3.6.5 using Homebrew, first check if version 3.6.5 is already installed by running brew info python. If available, simply execute brew switch python 3.6.5_1 to activate it. However, since official repositories no longer maintain Python 3.6 formulas, you may need a clean install. Unlink the current version with brew unlink python, then install the specific historical formula directly via its raw GitHub URL. This method bypasses the lack of an explicit 3.6 formula in the current Homebrew core repository.",
+              "changed": false
+            }
+          ]
+        }
+      ],
+      "edits": []
+    }
+  ]
+}

@@ -673,3 +673,4 @@ if __name__ == "__main__":
     planner_question_text_comparison("23", "qwen")
     planner_question_text_comparison("23", "deepseek")
     planner_question_text_comparison("21", "deepseek")
+    planner_question_text_comparison("21", "qwen")
