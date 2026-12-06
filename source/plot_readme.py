@@ -446,6 +446,43 @@ def planner_identical_writer_order_exclusions():
     save(fig, "planner-identical-writer-order-exclusions.svg")
 
 
+def planner_matched_order_exclusions():
+    data = read_result("planner/readme_identical_writer_matched_order.json")
+    rows = data["cumulative_exclusions"]
+    fig, axes = plt.subplots(ncols=3, sharex=True, sharey=True, figsize=(11.2, 3.75),
+                            layout="constrained")
+    fig.suptitle(f"SuperAnnotate · {rows[0]['pairs']} matched opposite-order pairs",
+                 x=0, ha="left", fontweight="bold")
+    panels = (
+        ("Qwen", BASE, "o", [row["by_generator"]["Qwen"]["order_gap_pp"] for row in rows]),
+        ("DeepSeek", CHANGED, "s", [row["by_generator"]["DeepSeek"]["order_gap_pp"] for row in rows]),
+        ("Qwen − DeepSeek", "#664388", "D", [row["qwen_minus_deepseek_order_gap_pp"] for row in rows]),
+    )
+    for ax, (title, color, marker, stats) in zip(axes, panels):
+        ax.set_title(title, loc="left", fontweight="bold", fontsize=11)
+        ax.axvline(0, color=BASE, linewidth=1, linestyle="--")
+        for i, stat in enumerate(stats):
+            estimate = stat["estimate"]
+            lo, hi = stat["ci95"]
+            ax.errorbar(estimate, i, xerr=[[estimate - lo], [hi - estimate]],
+                        color=color, marker=marker, markersize=5, capsize=3, zorder=3)
+        ax.set_axisbelow(True)
+        ax.grid(axis="y", color="#dbe4eb", linewidth=.8)
+        ax.spines[["right", "top", "left"]].set_visible(False)
+        ax.tick_params(axis="y", length=0)
+        xlabel = "Difference in order gaps (pp)" if title == "Qwen − DeepSeek" else "Order gap (pp)"
+        ax.set_xlabel(xlabel)
+    labels = []
+    for row in rows:
+        name = "Remove " + ", ".join(row["excluded"]) if row["excluded"] else "All questions"
+        qwen, deepseek = [row["by_generator"][model]["pairs"] for model in ("Qwen", "DeepSeek")]
+        labels.append(f"{name}  ({qwen}/{deepseek})")
+    axes[0].set_yticks(range(len(labels)), labels)
+    axes[0].set_ylim(len(labels) - .5, -.5)
+    fig.supxlabel("95% paired intervals · counts in parentheses are Qwen / DeepSeek pairs", fontsize=9.5)
+    save(fig, "planner-matched-order-exclusions.svg")
+
+
 if __name__ == "__main__":
     FIGURES.mkdir(parents=True, exist_ok=True)
     plt.rcParams.update({"text.color": INK, "axes.labelcolor": INK, "axes.titlecolor": INK,
@@ -465,3 +502,4 @@ if __name__ == "__main__":
     planner_identical_writer_diagnostic()
     planner_identical_writer_contributions()
     planner_identical_writer_order_exclusions()
+    planner_matched_order_exclusions()
