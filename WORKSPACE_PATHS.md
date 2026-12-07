@@ -1,6 +1,6 @@
-# B31 工作区导航
+# AI Text Detection v31 工作区导航
 
-B31 复用 [B3 冻结基线](../route_b3/WORKSPACE_PATHS.md)。本轮的实现、判读、核验和报告都在这里。
+v31 复用 [AI Text Detection v3 冻结基线](https://github.com/JayyangLA/ai-text-detection-v3/blob/main/WORKSPACE_PATHS.md)。下方是源码、档案和报告入口。
 
 ## 报告
 
@@ -40,7 +40,7 @@ B31 复用 [B3 冻结基线](../route_b3/WORKSPACE_PATHS.md)。本轮的实现�
 在 PowerShell 执行。逐题判断来自定稿的人工盲评标注，命令重做归档连接、输入核验和统计。
 
 ```powershell
-Set-Location -LiteralPath 'F:/Codex_workspace/nlp_pre/route_b31'
+Set-Location -LiteralPath 'F:/Codex_workspace/nlp_pre/ai-text-detection-v31'
 & F:/Anaconda/envs/harness/python.exe -B source/audit.py
 & F:/Anaconda/envs/harness/python.exe -B source/planning_audit.py
 & F:/Anaconda/envs/harness/python.exe -B source/plan_gate.py
