@@ -4,7 +4,7 @@
 
 69 对修订已补齐，完整分析按生成批次报告，首批 57 对的同期结果可独立复算。 [M 完整实验报告](M_EMPTY_FEEDBACK_ZH.md) · [M 首批实验报告](M_EMPTY_FEEDBACK_INITIAL_ZH.md)
 
-B3 的 M−D 衡量从初稿到终稿的整体审阅工作流变化。M 比 D 多一次修订调用，修订模型同时看到通过校验的内容建议、初稿和由程序计算的长度报告。B3 缺少用同一修订提示保留长度报告而把建议置空的对照，因此从 M−D 的质量或检测差值无法分出内容建议的作用。B3 代码在两个 LFRQA 队列共用的 `generate.py:94–99` 中直接从 reviewer 进入 revision，`review_tools.py:45–49` 定义了包含内容建议、长度报告和固定注释的反馈 JSON。 [B3 生成入口](../../route_b3/formal/module_transfer/source/generate.py#L94) · [B3 反馈序列化](../../route_b3/source/review_tools.py#L45) · [B3 冻结修订提示](../../route_b3/source/protocol.json#L165)
+B3 的 M−D 衡量从初稿到终稿的整体审阅工作流变化。M 比 D 多一次修订调用，修订模型同时看到通过校验的内容建议、初稿和由程序计算的长度报告。B3 缺少用同一修订提示保留长度报告而把建议置空的对照，因此从 M−D 的质量或检测差值无法分出内容建议的作用。B3 代码在两个 LFRQA 队列共用的 `generate.py:94–99` 中直接从 reviewer 进入 revision，`review_tools.py:45–49` 定义了包含内容建议、长度报告和固定注释的反馈 JSON。 [B3 生成入口](https://github.com/JayyangLA/ai-text-detection-v3/blob/main/formal/module_transfer/source/generate.py#L94) · [B3 反馈序列化](https://github.com/JayyangLA/ai-text-detection-v3/blob/main/source/review_tools.py#L45) · [B3 冻结修订提示](https://github.com/JayyangLA/ai-text-detection-v3/blob/main/source/protocol.json#L165)
 
 B31 从 B3 的两批 M 归档追溯同题、同模型、同 seed 的 D 初稿，复算 reviewer 输入及建议校验，再重建两份修订请求。正常分支的请求与冻结归档完全一致。空反馈分支用 `[]` 替换反馈 JSON 的 `content_issues`。两份请求逐字段比较，初稿、参考证据、模型、seed、采样参数、系统与用户模板、输出上限、用词约束和权威长度报告相同。LFRQA 的 M 使用空参考证据，处理函数沿用归档证据字段。 [实现](../source/controls.py#L161) · [请求及归档路径索引](../results/controls/m_requests.json) · [核验结果](../results/controls/m_verification.json)
 
@@ -24,7 +24,7 @@ B31 从 B3 的两批 M 归档追溯同题、同模型、同 seed 的 D 初稿，
 
 四题的同期生成和后续评估已单独交付。 [R 同期实验报告](R_SWAP_ZH.md)
 
-B3 的 R 归档采用 LoTTE technology/test 的 BM25 top-3。B3 的 R−D 同时改变写作上下文中的全部三段证据，R−S 还改变是否有预写规划。B31 给 4 道 LFRQA 题预设一个同域内替换，以检验特定证据能否改变这题的事实覆盖、错误与检测结果。试验固定两种生成器与 seed 1729、2718，重用 B3 的 Writer 提示和原参考位置、标题、包裹标签及 ID，仅替换选中段落的正文。替代来源的实际 ID 单独记入记录，保留正文与来源的真实对应。 [B3 LoTTE 索引与切段](../../route_b3/formal/module_transfer/source/freeze_retrieval.py) · [B31 选段依据](../data/controls/r_design.json) · [替代原文、来源和哈希](../data/controls/r_swaps.json)
+B3 的 R 归档采用 LoTTE technology/test 的 BM25 top-3。B3 的 R−D 同时改变写作上下文中的全部三段证据，R−S 还改变是否有预写规划。B31 给 4 道 LFRQA 题预设一个同域内替换，以检验特定证据能否改变这题的事实覆盖、错误与检测结果。试验固定两种生成器与 seed 1729、2718，重用 B3 的 Writer 提示和原参考位置、标题、包裹标签及 ID，仅替换选中段落的正文。替代来源的实际 ID 单独记入记录，保留正文与来源的真实对应。 [B3 LoTTE 索引与切段](https://github.com/JayyangLA/ai-text-detection-v3/blob/main/formal/module_transfer/source/freeze_retrieval.py) · [B31 选段依据](../data/controls/r_design.json) · [替代原文、来源和哈希](../data/controls/r_swaps.json)
 
 | 题号 | 替换排名 | 替代来源 | 要检验的事实 |
 |---|---:|---|---|
