@@ -1,10 +1,10 @@
-# Route B31 · 检索、规划与审阅对照
+# AI Text Detection v31 · 检索、规划与审阅对照
 
-B31 沿用 B3 的生成流程和六个检测器，在 LFRQA 上逐题核对三个问题：检索片段支持了哪些事实，规划让初稿多答对或漏答了什么，审阅建议让同一份初稿改对或改错了什么。 [B3 基线](https://github.com/JayyangLA/route-b3-ai-text-detection) · [工作区导航](WORKSPACE_PATHS.md)
+AI Text Detection v31 原名 Route B31，沿用 AI Text Detection v3（原 Route B3）的生成流程和六个检测器，在 LFRQA 上逐题核对三个问题：检索片段支持了哪些事实，规划让初稿多答对或漏答了什么，审阅建议让同一份初稿改对或改错了什么。 [AI Text Detection v3 基线](https://github.com/JayyangLA/ai-text-detection-v3) · [工作区导航](WORKSPACE_PATHS.md)
 
-## 相对 B3 的改进
+## 相对 v3 的改进
 
-| 环节 | B31 的改动 | 核验证据 |
+| 环节 | v31 的改动 | 核验证据 |
 |---|---|---|
 | 检索 | 逐题标注 Writer 收到的 top-3 片段能支持哪些事实，再做一次只替换其中一段的对照。 | LFRQA 40 题中，10 题命中标注文档，21 题的片段完整支持至少一个关键事实。审计覆盖 480 份答案，含直接写作、规划后写作和检索后写作。 [逐题报告](deliverables/LFRQA_AUDIT_ZH.md) |
 | 规划 | Writer 收到规划前先检查结束状态、JSON 结构和来源 ID。规划无效或被截断时，Writer 直接根据原问题和证据作答。 | 复核 440 份 B3 规划。438 份有效规划对应的 Writer 请求与 B3 逐字段一致。另有 2 份非法 JSON，B31 会将它们从预写区移除。 [改动与验收](deliverables/DEFECTS_ZH.md) |
@@ -244,5 +244,5 @@ Qwen 四份初稿全文均未列出具体 commit ID。1729 的胜率从 31% 升�
 ## 阅读与复算
 
 - [工作区导航](WORKSPACE_PATHS.md)汇总源码、盲评标注、逐题表、检测分数和生成日志。
-- 用仓库内的归档 JSON 重画首页图表。安装 Matplotlib 后在 B31 根目录运行 `python -B source/plot_readme.py`。
-- 完整实验复算从同级 `route_b3` 读取冻结协议及归档，按报告中的输入哈希核对本地副本。 [复算入口](WORKSPACE_PATHS.md#离线复算)
+- 用仓库内的归档 JSON 重画首页图表。安装 Matplotlib 后在 v31 根目录运行 `python -B source/plot_readme.py`。
+- 完整实验复算使用同级目录中的 v3 完整本地归档，通过历史路径 `route_b3` 读取。按报告中的输入哈希核对本地副本。 [复算入口](WORKSPACE_PATHS.md#离线复算)
