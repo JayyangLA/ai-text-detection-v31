@@ -1,13 +1,13 @@
 # AI Text Detection v31 · 检索、规划与审阅对照
 
-AI Text Detection v31 原名 Route B31，沿用 AI Text Detection v3（原 Route B3）的生成流程和六个检测器，在 LFRQA 上逐题核对三个问题：检索片段支持了哪些事实，规划让初稿多答对或漏答了什么，审阅建议让同一份初稿改对或改错了什么。 [AI Text Detection v3 基线](https://github.com/JayyangLA/ai-text-detection-v3) · [工作区导航](WORKSPACE_PATHS.md)
+AI Text Detection v31 沿用 AI Text Detection v3的生成流程和六个检测器，在 LFRQA 上逐题核对三个问题：检索片段支持了哪些事实，规划让初稿多答对或漏答了什么，审阅建议让同一份初稿改对或改错了什么。 [AI Text Detection v3 基线](https://github.com/JayyangLA/ai-text-detection-v3) · [工作区导航](WORKSPACE_PATHS.md)
 
 ## 相对 v3 的改进
 
 | 环节 | v31 的改动 | 核验证据 |
 |---|---|---|
 | 检索 | 逐题标注 Writer 收到的 top-3 片段能支持哪些事实，再做一次只替换其中一段的对照。 | LFRQA 40 题中，10 题命中标注文档，21 题的片段完整支持至少一个关键事实。审计覆盖 480 份答案，含直接写作、规划后写作和检索后写作。 [逐题报告](deliverables/LFRQA_AUDIT_ZH.md) |
-| 规划 | Writer 收到规划前先检查结束状态、JSON 结构和来源 ID。规划无效或被截断时，Writer 直接根据原问题和证据作答。 | 复核 440 份 B3 规划。438 份有效规划对应的 Writer 请求与 B3 逐字段一致。另有 2 份非法 JSON，B31 会将它们从预写区移除。 [改动与验收](deliverables/DEFECTS_ZH.md) |
+| 规划 | Writer 收到规划前先检查结束状态、JSON 结构和来源 ID。规划无效或被截断时，Writer 直接根据原问题和证据作答。 | 复核 440 份 v3 规划。438 份有效规划对应的 Writer 请求与 v3 逐字段一致。另有 2 份非法 JSON，v31 会将它们从预写区移除。 [改动与验收](deliverables/DEFECTS_ZH.md) |
 | 审阅 | 同一份初稿都修订一轮，一臂保留内容建议，一臂清空建议。两臂使用相同的修订提示、长度约束和采样设置。 | 160 组归档请求中，69 组原本有内容建议，可用于两臂对照。同期、跨日补齐和两臂同次补发分别统计。 [完整结果](deliverables/M_EMPTY_FEEDBACK_ZH.md) |
 
 ## 三个对照测到了什么
@@ -42,7 +42,7 @@ AI Text Detection v31 原名 Route B31，沿用 AI Text Detection v3（原 Route
 
 ![R 的 16 对单段证据替换和 M 首批同期的 57 对，分别展示六个检测器在两臂的报警率。](deliverables/figures/rm-alarm-rates.svg)
 
-R 比较原段落和替换一段证据后的报警率，每臂 16 份答案。M 比较空反馈和保留建议后的报警率，每臂是首批同期的 57 份答案。条形长度表示该臂触发报警的答案占比，判定阈值沿用 B3 的冻结设定。两项对照里，Fast-GPT2 的报警率都上升，MAGE 都下降。 [R 报警数与翻转](deliverables/R_SWAP_ZH.md#六个检测器的报警变化) · [M 首批报警数与翻转](deliverables/M_EMPTY_FEEDBACK_INITIAL_ZH.md)
+R 比较原段落和替换一段证据后的报警率，每臂 16 份答案。M 比较空反馈和保留建议后的报警率，每臂是首批同期的 57 份答案。条形长度表示该臂触发报警的答案占比，判定阈值沿用 v3 的冻结设定。两项对照里，Fast-GPT2 的报警率都上升，MAGE 都下降。 [R 报警数与翻转](deliverables/R_SWAP_ZH.md#六个检测器的报警变化) · [M 首批报警数与翻转](deliverables/M_EMPTY_FEEDBACK_INITIAL_ZH.md)
 
 ![SR 相对 R 的 AUROC 差值。六个检测器各画两种生成器的点估计与区间。](deliverables/figures/sr-auroc.svg)
 
