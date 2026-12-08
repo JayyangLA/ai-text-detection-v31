@@ -1,0 +1,2651 @@
+{
+  "detector": "superannotate",
+  "view": "primary",
+  "delta_direction": "evidence_sr minus baseline_sr",
+  "initial_exclusions": [
+    "21",
+    "22",
+    "23"
+  ],
+  "bootstrap_seed": 20261127,
+  "bootstrap_replicates": 10000,
+  "human_answers": 100,
+  "contribution_denominator": "All remaining pairs, with the denominator resampled jointly for intervals",
+  "overall": {
+    "pairs": 89,
+    "questions": 34,
+    "net_rank_wins": 117.0,
+    "delta_auroc_pp": {
+      "estimate": 1.3146067415730338,
+      "ci95": [
+        -0.4023423894113522,
+        2.93618701007839
+      ]
+    },
+    "contribution_pp": {
+      "estimate": 1.3146067415730338,
+      "ci95": [
+        -0.4023423894113522,
+        2.93618701007839
+      ]
+    },
+    "valid_delta_draws": 10000
+  },
+  "by_model": {
+    "qwen3.6-plus-2026-04-02": {
+      "pairs": 43,
+      "questions": 26,
+      "net_rank_wins": 22.0,
+      "delta_auroc_pp": {
+        "estimate": 0.5116279069767442,
+        "ci95": [
+          -1.84615384615385,
+          2.552645576707728
+        ]
+      },
+      "contribution_pp": {
+        "estimate": 0.24719101123595505,
+        "ci95": [
+          -0.8829916339599302,
+          1.226217532467536
+        ]
+      },
+      "valid_delta_draws": 10000
+    },
+    "deepseek-v4-flash-0731": {
+      "pairs": 46,
+      "questions": 29,
+      "net_rank_wins": 95.0,
+      "delta_auroc_pp": {
+        "estimate": 2.0652173913043477,
+        "ci95": [
+          -0.791875000000003,
+          4.9583545918367316
+        ]
+      },
+      "contribution_pp": {
+        "estimate": 1.0674157303370786,
+        "ci95": [
+          -0.42157158043940424,
+          2.515816085156711
+        ]
+      },
+      "valid_delta_draws": 10000
+    }
+  },
+  "by_seed": {
+    "1729": {
+      "pairs": 42,
+      "questions": 29,
+      "net_rank_wins": 0.0,
+      "delta_auroc_pp": {
+        "estimate": 0.0,
+        "ci95": [
+          -3.4091200466200475,
+          3.3000581395348827
+        ]
+      },
+      "contribution_pp": {
+        "estimate": 0.0,
+        "ci95": [
+          -1.5957500537287832,
+          1.5454809725158605
+        ]
+      },
+      "valid_delta_draws": 10000
+    },
+    "2718": {
+      "pairs": 47,
+      "questions": 33,
+      "net_rank_wins": 117.0,
+      "delta_auroc_pp": {
+        "estimate": 2.4893617021276597,
+        "ci95": [
+          0.3749273255813953,
+          4.731747967479673
+        ]
+      },
+      "contribution_pp": {
+        "estimate": 1.3146067415730338,
+        "ci95": [
+          0.2,
+          2.480025316455696
+        ]
+      },
+      "valid_delta_draws": 10000
+    }
+  },
+  "by_order": {
+    "baseline_sr": {
+      "pairs": 46,
+      "questions": 31,
+      "net_rank_wins": 134.0,
+      "delta_auroc_pp": {
+        "estimate": 2.9130434782608696,
+        "ci95": [
+          0.19148936170213,
+          5.6087843833185405
+        ]
+      },
+      "contribution_pp": {
+        "estimate": 1.5056179775280898,
+        "ci95": [
+          0.09876108502869502,
+          2.86315789473684
+        ]
+      },
+      "valid_delta_draws": 10000
+    },
+    "evidence_sr": {
+      "pairs": 43,
+      "questions": 30,
+      "net_rank_wins": -17.0,
+      "delta_auroc_pp": {
+        "estimate": -0.3953488372093023,
+        "ci95": [
+          -3.146406331084583,
+          2.394752141982861
+        ]
+      },
+      "contribution_pp": {
+        "estimate": -0.19101123595505617,
+        "ci95": [
+          -1.5376550868486347,
+          1.1634889240506343
+        ]
+      },
+      "valid_delta_draws": 10000
+    }
+  },
+  "by_cell": [
+    {
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 1729,
+      "first_arm": "baseline_sr",
+      "pairs": 13,
+      "questions": 13,
+      "net_rank_wins": 41.0,
+      "delta_auroc_pp": {
+        "estimate": 3.1538461538461537,
+        "ci95": [
+          -0.9334374999999967,
+          7.764819004524885
+        ]
+      },
+      "contribution_pp": {
+        "estimate": 0.4606741573033708,
+        "ci95": [
+          -0.13096139971139872,
+          1.1354263117283983
+        ]
+      },
+      "valid_delta_draws": 10000
+    },
+    {
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 1729,
+      "first_arm": "evidence_sr",
+      "pairs": 8,
+      "questions": 8,
+      "net_rank_wins": -9.0,
+      "delta_auroc_pp": {
+        "estimate": -1.125,
+        "ci95": [
+          -6.66666666666667,
+          4.5
+        ]
+      },
+      "contribution_pp": {
+        "estimate": -0.10112359550561797,
+        "ci95": [
+          -0.6117767106842708,
+          0.37078651685393
+        ]
+      },
+      "valid_delta_draws": 9998
+    },
+    {
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 2718,
+      "first_arm": "baseline_sr",
+      "pairs": 10,
+      "questions": 10,
+      "net_rank_wins": 13.0,
+      "delta_auroc_pp": {
+        "estimate": 1.3,
+        "ci95": [
+          -1.33333333333333,
+          4.33392857142857
+        ]
+      },
+      "contribution_pp": {
+        "estimate": 0.14606741573033707,
+        "ci95": [
+          -0.125,
+          0.49473684210526
+        ]
+      },
+      "valid_delta_draws": 10000
+    },
+    {
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 2718,
+      "first_arm": "evidence_sr",
+      "pairs": 12,
+      "questions": 12,
+      "net_rank_wins": -23.0,
+      "delta_auroc_pp": {
+        "estimate": -1.9166666666666667,
+        "ci95": [
+          -6.75,
+          1.8
+        ]
+      },
+      "contribution_pp": {
+        "estimate": -0.25842696629213485,
+        "ci95": [
+          -0.8990151515151524,
+          0.2250201612903222
+        ]
+      },
+      "valid_delta_draws": 10000
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "seed": 1729,
+      "first_arm": "baseline_sr",
+      "pairs": 11,
+      "questions": 11,
+      "net_rank_wins": 6.0,
+      "delta_auroc_pp": {
+        "estimate": 0.5454545454545454,
+        "ci95": [
+          -7.16666666666666,
+          8.33333333333333
+        ]
+      },
+      "contribution_pp": {
+        "estimate": 0.06741573033707865,
+        "ci95": [
+          -0.8555584192439905,
+          0.9890139751552806
+        ]
+      },
+      "valid_delta_draws": 10000
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "seed": 1729,
+      "first_arm": "evidence_sr",
+      "pairs": 10,
+      "questions": 10,
+      "net_rank_wins": -38.0,
+      "delta_auroc_pp": {
+        "estimate": -3.8,
+        "ci95": [
+          -12.66666666666666,
+          4.3083333333333265
+        ]
+      },
+      "contribution_pp": {
+        "estimate": -0.42696629213483145,
+        "ci95": [
+          -1.4204987373737419,
+          0.44444444444444
+        ]
+      },
+      "valid_delta_draws": 10000
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "seed": 2718,
+      "first_arm": "baseline_sr",
+      "pairs": 12,
+      "questions": 12,
+      "net_rank_wins": 74.0,
+      "delta_auroc_pp": {
+        "estimate": 6.166666666666667,
+        "ci95": [
+          2.16666666666667,
+          10.55555555555556
+        ]
+      },
+      "contribution_pp": {
+        "estimate": 0.8314606741573034,
+        "ci95": [
+          0.24444444444444,
+          1.5
+        ]
+      },
+      "valid_delta_draws": 10000
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "seed": 2718,
+      "first_arm": "evidence_sr",
+      "pairs": 13,
+      "questions": 13,
+      "net_rank_wins": 53.0,
+      "delta_auroc_pp": {
+        "estimate": 4.076923076923077,
+        "ci95": [
+          -0.5,
+          9.384722222222216
+        ]
+      },
+      "contribution_pp": {
+        "estimate": 0.5955056179775281,
+        "ci95": [
+          -0.06316122584943175,
+          1.4487500000000009
+        ]
+      },
+      "valid_delta_draws": 10000
+    }
+  ],
+  "by_question": [
+    {
+      "question": "01",
+      "pairs": 2,
+      "questions": 1,
+      "net_rank_wins": 2.0,
+      "delta_auroc_pp": {
+        "estimate": 1.0,
+        "ci95": [
+          -3.0,
+          5.5
+        ]
+      },
+      "contribution_pp": {
+        "estimate": 0.02247191011235955,
+        "ci95": [
+          -0.07058823529412,
+          0.26086956521739
+        ]
+      },
+      "valid_delta_draws": 6387,
+      "remaining": {
+        "pairs": 87,
+        "questions": 33,
+        "net_rank_wins": 115.0,
+        "delta_auroc_pp": {
+          "estimate": 1.3218390804597702,
+          "ci95": [
+            -0.44681476846057777,
+            2.9468085106383
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 1.2921348314606742,
+          "ci95": [
+            -0.4367816091954,
+            2.883009518477048
+          ]
+        },
+        "valid_delta_draws": 10000
+      }
+    },
+    {
+      "question": "02",
+      "pairs": 1,
+      "questions": 1,
+      "net_rank_wins": -5.0,
+      "delta_auroc_pp": {
+        "estimate": -5.0,
+        "ci95": [
+          -9.0,
+          -1.0
+        ]
+      },
+      "contribution_pp": {
+        "estimate": -0.056179775280898875,
+        "ci95": [
+          -0.22222222222222,
+          0.0
+        ]
+      },
+      "valid_delta_draws": 6354,
+      "remaining": {
+        "pairs": 88,
+        "questions": 33,
+        "net_rank_wins": 122.0,
+        "delta_auroc_pp": {
+          "estimate": 1.3863636363636365,
+          "ci95": [
+            -0.3293699186991899,
+            3.0375118670886074
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 1.3707865168539326,
+          "ci95": [
+            -0.3259109149277654,
+            2.9873457278481026
+          ]
+        },
+        "valid_delta_draws": 10000
+      }
+    },
+    {
+      "question": "03",
+      "pairs": 2,
+      "questions": 1,
+      "net_rank_wins": 13.0,
+      "delta_auroc_pp": {
+        "estimate": 6.5,
+        "ci95": [
+          2.5,
+          11.5
+        ]
+      },
+      "contribution_pp": {
+        "estimate": 0.14606741573033707,
+        "ci95": [
+          0.0,
+          0.56756756756757
+        ]
+      },
+      "valid_delta_draws": 6333,
+      "remaining": {
+        "pairs": 87,
+        "questions": 33,
+        "net_rank_wins": 104.0,
+        "delta_auroc_pp": {
+          "estimate": 1.1954022988505748,
+          "ci95": [
+            -0.5580098684210572,
+            2.844487179487184
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 1.1685393258426966,
+          "ci95": [
+            -0.5405686936936932,
+            2.79780898876405
+          ]
+        },
+        "valid_delta_draws": 10000
+      }
+    },
+    {
+      "question": "05",
+      "pairs": 3,
+      "questions": 1,
+      "net_rank_wins": 7.0,
+      "delta_auroc_pp": {
+        "estimate": 2.3333333333333335,
+        "ci95": [
+          0.66666666666667,
+          4.0
+        ]
+      },
+      "contribution_pp": {
+        "estimate": 0.07865168539325842,
+        "ci95": [
+          0.0,
+          0.29333695652173597
+        ]
+      },
+      "valid_delta_draws": 6310,
+      "remaining": {
+        "pairs": 86,
+        "questions": 33,
+        "net_rank_wins": 110.0,
+        "delta_auroc_pp": {
+          "estimate": 1.2790697674418605,
+          "ci95": [
+            -0.5001436781609193,
+            2.955579710144932
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 1.2359550561797752,
+          "ci95": [
+            -0.48390654648956793,
+            2.87096774193549
+          ]
+        },
+        "valid_delta_draws": 10000
+      }
+    },
+    {
+      "question": "06",
+      "pairs": 2,
+      "questions": 1,
+      "net_rank_wins": -5.0,
+      "delta_auroc_pp": {
+        "estimate": -2.5,
+        "ci95": [
+          -5.0,
+          -0.5
+        ]
+      },
+      "contribution_pp": {
+        "estimate": -0.056179775280898875,
+        "ci95": [
+          -0.22785842047330498,
+          0.0
+        ]
+      },
+      "valid_delta_draws": 6455,
+      "remaining": {
+        "pairs": 87,
+        "questions": 33,
+        "net_rank_wins": 122.0,
+        "delta_auroc_pp": {
+          "estimate": 1.4022988505747127,
+          "ci95": [
+            -0.3522894385026765,
+            3.045467607105542
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 1.3707865168539326,
+          "ci95": [
+            -0.337353162650601,
+            2.9695037105751365
+          ]
+        },
+        "valid_delta_draws": 10000
+      }
+    },
+    {
+      "question": "07",
+      "pairs": 4,
+      "questions": 1,
+      "net_rank_wins": 22.0,
+      "delta_auroc_pp": {
+        "estimate": 5.5,
+        "ci95": [
+          2.5,
+          8.75
+        ]
+      },
+      "contribution_pp": {
+        "estimate": 0.24719101123595505,
+        "ci95": [
+          0.0,
+          0.8969144426245346
+        ]
+      },
+      "valid_delta_draws": 6507,
+      "remaining": {
+        "pairs": 85,
+        "questions": 33,
+        "net_rank_wins": 95.0,
+        "delta_auroc_pp": {
+          "estimate": 1.1176470588235294,
+          "ci95": [
+            -0.6385697428890823,
+            2.76666666666667
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 1.0674157303370786,
+          "ci95": [
+            -0.5924271844660214,
+            2.638312647754141
+          ]
+        },
+        "valid_delta_draws": 10000
+      }
+    },
+    {
+      "question": "08",
+      "pairs": 4,
+      "questions": 1,
+      "net_rank_wins": 20.0,
+      "delta_auroc_pp": {
+        "estimate": 5.0,
+        "ci95": [
+          2.75,
+          7.75
+        ]
+      },
+      "contribution_pp": {
+        "estimate": 0.2247191011235955,
+        "ci95": [
+          0.0,
+          0.869600280504904
+        ]
+      },
+      "valid_delta_draws": 6397,
+      "remaining": {
+        "pairs": 85,
+        "questions": 33,
+        "net_rank_wins": 97.0,
+        "delta_auroc_pp": {
+          "estimate": 1.1411764705882352,
+          "ci95": [
+            -0.6235661764705922,
+            2.7613771645021674
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 1.0898876404494382,
+          "ci95": [
+            -0.588925702811246,
+            2.6186190992946297
+          ]
+        },
+        "valid_delta_draws": 10000
+      }
+    },
+    {
+      "question": "09",
+      "pairs": 3,
+      "questions": 1,
+      "net_rank_wins": -10.0,
+      "delta_auroc_pp": {
+        "estimate": -3.3333333333333335,
+        "ci95": [
+          -7.0,
+          0.33333333333333
+        ]
+      },
+      "contribution_pp": {
+        "estimate": -0.11235955056179775,
+        "ci95": [
+          -0.4898797875314539,
+          0.0
+        ]
+      },
+      "valid_delta_draws": 6246,
+      "remaining": {
+        "pairs": 86,
+        "questions": 33,
+        "net_rank_wins": 127.0,
+        "delta_auroc_pp": {
+          "estimate": 1.4767441860465116,
+          "ci95": [
+            -0.23918665667166544,
+            3.0964149280047066
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 1.4269662921348314,
+          "ci95": [
+            -0.22787479030043947,
+            3.02197802197802
+          ]
+        },
+        "valid_delta_draws": 10000
+      }
+    },
+    {
+      "question": "11",
+      "pairs": 2,
+      "questions": 1,
+      "net_rank_wins": 17.0,
+      "delta_auroc_pp": {
+        "estimate": 8.5,
+        "ci95": [
+          5.0,
+          12.400000000000091
+        ]
+      },
+      "contribution_pp": {
+        "estimate": 0.19101123595505617,
+        "ci95": [
+          0.0,
+          0.66666666666667
+        ]
+      },
+      "valid_delta_draws": 6369,
+      "remaining": {
+        "pairs": 87,
+        "questions": 33,
+        "net_rank_wins": 100.0,
+        "delta_auroc_pp": {
+          "estimate": 1.1494252873563218,
+          "ci95": [
+            -0.5769366197183127,
+            2.771114159608734
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 1.1235955056179776,
+          "ci95": [
+            -0.563836606655753,
+            2.7037037037037006
+          ]
+        },
+        "valid_delta_draws": 10000
+      }
+    },
+    {
+      "question": "12",
+      "pairs": 3,
+      "questions": 1,
+      "net_rank_wins": 7.0,
+      "delta_auroc_pp": {
+        "estimate": 2.3333333333333335,
+        "ci95": [
+          -1.66666666666667,
+          6.33333333333333
+        ]
+      },
+      "contribution_pp": {
+        "estimate": 0.07865168539325842,
+        "ci95": [
+          -0.06025009127418599,
+          0.41379310344828
+        ]
+      },
+      "valid_delta_draws": 6407,
+      "remaining": {
+        "pairs": 86,
+        "questions": 33,
+        "net_rank_wins": 110.0,
+        "delta_auroc_pp": {
+          "estimate": 1.2790697674418605,
+          "ci95": [
+            -0.4694387755102032,
+            2.9468225083986583
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 1.2359550561797752,
+          "ci95": [
+            -0.457843875502013,
+            2.858702619843921
+          ]
+        },
+        "valid_delta_draws": 10000
+      }
+    },
+    {
+      "question": "13",
+      "pairs": 4,
+      "questions": 1,
+      "net_rank_wins": 5.0,
+      "delta_auroc_pp": {
+        "estimate": 1.25,
+        "ci95": [
+          -1.75,
+          4.25
+        ]
+      },
+      "contribution_pp": {
+        "estimate": 0.056179775280898875,
+        "ci95": [
+          -0.09195402298851,
+          0.34567901234568
+        ]
+      },
+      "valid_delta_draws": 6429,
+      "remaining": {
+        "pairs": 85,
+        "questions": 33,
+        "net_rank_wins": 112.0,
+        "delta_auroc_pp": {
+          "estimate": 1.3176470588235294,
+          "ci95": [
+            -0.4605300118273175,
+            2.9855174525413335
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 1.2584269662921348,
+          "ci95": [
+            -0.44086021505376,
+            2.8737171052631614
+          ]
+        },
+        "valid_delta_draws": 10000
+      }
+    },
+    {
+      "question": "14",
+      "pairs": 1,
+      "questions": 1,
+      "net_rank_wins": -1.0,
+      "delta_auroc_pp": {
+        "estimate": -1.0,
+        "ci95": [
+          -3.0,
+          0.0
+        ]
+      },
+      "contribution_pp": {
+        "estimate": -0.011235955056179775,
+        "ci95": [
+          -0.06818181818182,
+          0.0
+        ]
+      },
+      "valid_delta_draws": 6314,
+      "remaining": {
+        "pairs": 88,
+        "questions": 33,
+        "net_rank_wins": 118.0,
+        "delta_auroc_pp": {
+          "estimate": 1.3409090909090908,
+          "ci95": [
+            -0.394744964262505,
+            2.9780451127819565
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 1.3258426966292134,
+          "ci95": [
+            -0.3902704135737065,
+            2.9445512820512763
+          ]
+        },
+        "valid_delta_draws": 10000
+      }
+    },
+    {
+      "question": "15",
+      "pairs": 4,
+      "questions": 1,
+      "net_rank_wins": 4.0,
+      "delta_auroc_pp": {
+        "estimate": 1.0,
+        "ci95": [
+          -2.25,
+          3.5
+        ]
+      },
+      "contribution_pp": {
+        "estimate": 0.0449438202247191,
+        "ci95": [
+          -0.1818458980044327,
+          0.21952439024390108
+        ]
+      },
+      "valid_delta_draws": 6337,
+      "remaining": {
+        "pairs": 85,
+        "questions": 33,
+        "net_rank_wins": 113.0,
+        "delta_auroc_pp": {
+          "estimate": 1.3294117647058823,
+          "ci95": [
+            -0.45,
+            3.0537707061900656
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 1.2696629213483146,
+          "ci95": [
+            -0.432998281786942,
+            2.9012389149713145
+          ]
+        },
+        "valid_delta_draws": 10000
+      }
+    },
+    {
+      "question": "16",
+      "pairs": 2,
+      "questions": 1,
+      "net_rank_wins": -1.0,
+      "delta_auroc_pp": {
+        "estimate": -0.5,
+        "ci95": [
+          -1.5,
+          0.0
+        ]
+      },
+      "contribution_pp": {
+        "estimate": -0.011235955056179775,
+        "ci95": [
+          -0.06593406593407,
+          0.0
+        ]
+      },
+      "valid_delta_draws": 6355,
+      "remaining": {
+        "pairs": 87,
+        "questions": 33,
+        "net_rank_wins": 118.0,
+        "delta_auroc_pp": {
+          "estimate": 1.3563218390804597,
+          "ci95": [
+            -0.39473684210526,
+            3.010644079555966
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 1.3258426966292134,
+          "ci95": [
+            -0.38317437026168205,
+            2.9468085106383
+          ]
+        },
+        "valid_delta_draws": 10000
+      }
+    },
+    {
+      "question": "17",
+      "pairs": 4,
+      "questions": 1,
+      "net_rank_wins": 20.0,
+      "delta_auroc_pp": {
+        "estimate": 5.0,
+        "ci95": [
+          3.0,
+          7.0
+        ]
+      },
+      "contribution_pp": {
+        "estimate": 0.2247191011235955,
+        "ci95": [
+          0.0,
+          0.7419437978051233
+        ]
+      },
+      "valid_delta_draws": 6415,
+      "remaining": {
+        "pairs": 85,
+        "questions": 33,
+        "net_rank_wins": 97.0,
+        "delta_auroc_pp": {
+          "estimate": 1.1411764705882352,
+          "ci95": [
+            -0.60674157303371,
+            2.838718946978129
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 1.0898876404494382,
+          "ci95": [
+            -0.5748185117967322,
+            2.7407516339869273
+          ]
+        },
+        "valid_delta_draws": 10000
+      }
+    },
+    {
+      "question": "18",
+      "pairs": 2,
+      "questions": 1,
+      "net_rank_wins": 5.0,
+      "delta_auroc_pp": {
+        "estimate": 2.5,
+        "ci95": [
+          -0.5,
+          6.0
+        ]
+      },
+      "contribution_pp": {
+        "estimate": 0.056179775280898875,
+        "ci95": [
+          -0.01123595505618,
+          0.26002173913043447
+        ]
+      },
+      "valid_delta_draws": 6425,
+      "remaining": {
+        "pairs": 87,
+        "questions": 33,
+        "net_rank_wins": 112.0,
+        "delta_auroc_pp": {
+          "estimate": 1.2873563218390804,
+          "ci95": [
+            -0.4627173411294055,
+            2.9347896668548823
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 1.2584269662921348,
+          "ci95": [
+            -0.45833333333333,
+            2.8607830595206067
+          ]
+        },
+        "valid_delta_draws": 10000
+      }
+    },
+    {
+      "question": "19",
+      "pairs": 3,
+      "questions": 1,
+      "net_rank_wins": 28.0,
+      "delta_auroc_pp": {
+        "estimate": 9.333333333333334,
+        "ci95": [
+          6.33333333333333,
+          12.33333333333334
+        ]
+      },
+      "contribution_pp": {
+        "estimate": 0.3146067415730337,
+        "ci95": [
+          0.0,
+          1.0357473544973583
+        ]
+      },
+      "valid_delta_draws": 6375,
+      "remaining": {
+        "pairs": 86,
+        "questions": 33,
+        "net_rank_wins": 89.0,
+        "delta_auroc_pp": {
+          "estimate": 1.0348837209302326,
+          "ci95": [
+            -0.6552404718693252,
+            2.62001724137931
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 1.0,
+          "ci95": [
+            -0.63098316912972,
+            2.541188725490201
+          ]
+        },
+        "valid_delta_draws": 10000
+      }
+    },
+    {
+      "question": "20",
+      "pairs": 1,
+      "questions": 1,
+      "net_rank_wins": -4.0,
+      "delta_auroc_pp": {
+        "estimate": -4.0,
+        "ci95": [
+          -8.0,
+          -1.0
+        ]
+      },
+      "contribution_pp": {
+        "estimate": -0.0449438202247191,
+        "ci95": [
+          -0.1875,
+          0.0
+        ]
+      },
+      "valid_delta_draws": 6316,
+      "remaining": {
+        "pairs": 88,
+        "questions": 33,
+        "net_rank_wins": 121.0,
+        "delta_auroc_pp": {
+          "estimate": 1.375,
+          "ci95": [
+            -0.35618884540117046,
+            3.01136363636364
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 1.3595505617977528,
+          "ci95": [
+            -0.3473045532646027,
+            2.9861676356589126
+          ]
+        },
+        "valid_delta_draws": 10000
+      }
+    },
+    {
+      "question": "24",
+      "pairs": 4,
+      "questions": 1,
+      "net_rank_wins": -29.0,
+      "delta_auroc_pp": {
+        "estimate": -7.25,
+        "ci95": [
+          -9.75,
+          -5.0
+        ]
+      },
+      "contribution_pp": {
+        "estimate": -0.3258426966292135,
+        "ci95": [
+          -1.0526894158473121,
+          0.0
+        ]
+      },
+      "valid_delta_draws": 6402,
+      "remaining": {
+        "pairs": 85,
+        "questions": 33,
+        "net_rank_wins": 146.0,
+        "delta_auroc_pp": {
+          "estimate": 1.7176470588235293,
+          "ci95": [
+            0.15516634288489226,
+            3.2473790322580642
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 1.6404494382022472,
+          "ci95": [
+            0.14506486676016783,
+            3.109789972899733
+          ]
+        },
+        "valid_delta_draws": 10000
+      }
+    },
+    {
+      "question": "25",
+      "pairs": 4,
+      "questions": 1,
+      "net_rank_wins": -9.0,
+      "delta_auroc_pp": {
+        "estimate": -2.25,
+        "ci95": [
+          -4.0,
+          -1.0
+        ]
+      },
+      "contribution_pp": {
+        "estimate": -0.10112359550561797,
+        "ci95": [
+          -0.43427759325498266,
+          0.0
+        ]
+      },
+      "valid_delta_draws": 6230,
+      "remaining": {
+        "pairs": 85,
+        "questions": 33,
+        "net_rank_wins": 126.0,
+        "delta_auroc_pp": {
+          "estimate": 1.4823529411764707,
+          "ci95": [
+            -0.2740198393953747,
+            3.116297624938147
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 1.4157303370786516,
+          "ci95": [
+            -0.2626448170731706,
+            3.0
+          ]
+        },
+        "valid_delta_draws": 10000
+      }
+    },
+    {
+      "question": "26",
+      "pairs": 3,
+      "questions": 1,
+      "net_rank_wins": 5.0,
+      "delta_auroc_pp": {
+        "estimate": 1.6666666666666667,
+        "ci95": [
+          0.66666666666667,
+          3.33333333333333
+        ]
+      },
+      "contribution_pp": {
+        "estimate": 0.056179775280898875,
+        "ci95": [
+          0.0,
+          0.28915662650602
+        ]
+      },
+      "valid_delta_draws": 6303,
+      "remaining": {
+        "pairs": 86,
+        "questions": 33,
+        "net_rank_wins": 112.0,
+        "delta_auroc_pp": {
+          "estimate": 1.302325581395349,
+          "ci95": [
+            -0.48612938596491123,
+            2.9687659438775507
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 1.2584269662921348,
+          "ci95": [
+            -0.46675000000000316,
+            2.849475806451615
+          ]
+        },
+        "valid_delta_draws": 10000
+      }
+    },
+    {
+      "question": "27",
+      "pairs": 1,
+      "questions": 1,
+      "net_rank_wins": -1.0,
+      "delta_auroc_pp": {
+        "estimate": -1.0,
+        "ci95": [
+          -3.0,
+          0.0
+        ]
+      },
+      "contribution_pp": {
+        "estimate": -0.011235955056179775,
+        "ci95": [
+          -0.06666666666667,
+          0.0
+        ]
+      },
+      "valid_delta_draws": 6405,
+      "remaining": {
+        "pairs": 88,
+        "questions": 33,
+        "net_rank_wins": 118.0,
+        "delta_auroc_pp": {
+          "estimate": 1.3409090909090908,
+          "ci95": [
+            -0.4000515463917525,
+            2.978903206472878
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 1.3258426966292134,
+          "ci95": [
+            -0.3948174006444652,
+            2.9505421970768495
+          ]
+        },
+        "valid_delta_draws": 10000
+      }
+    },
+    {
+      "question": "28",
+      "pairs": 1,
+      "questions": 1,
+      "net_rank_wins": 5.0,
+      "delta_auroc_pp": {
+        "estimate": 5.0,
+        "ci95": [
+          1.0,
+          9.0
+        ]
+      },
+      "contribution_pp": {
+        "estimate": 0.056179775280898875,
+        "ci95": [
+          0.0,
+          0.22826863354037513
+        ]
+      },
+      "valid_delta_draws": 6314,
+      "remaining": {
+        "pairs": 88,
+        "questions": 33,
+        "net_rank_wins": 112.0,
+        "delta_auroc_pp": {
+          "estimate": 1.2727272727272727,
+          "ci95": [
+            -0.46996048710972993,
+            2.9168055555555568
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 1.2584269662921348,
+          "ci95": [
+            -0.46428571428571,
+            2.896560611446853
+          ]
+        },
+        "valid_delta_draws": 10000
+      }
+    },
+    {
+      "question": "29",
+      "pairs": 3,
+      "questions": 1,
+      "net_rank_wins": 1.0,
+      "delta_auroc_pp": {
+        "estimate": 0.3333333333333333,
+        "ci95": [
+          -1.0,
+          2.0
+        ]
+      },
+      "contribution_pp": {
+        "estimate": 0.011235955056179775,
+        "ci95": [
+          -0.04819277108434,
+          0.10390286796536416
+        ]
+      },
+      "valid_delta_draws": 6298,
+      "remaining": {
+        "pairs": 86,
+        "questions": 33,
+        "net_rank_wins": 116.0,
+        "delta_auroc_pp": {
+          "estimate": 1.3488372093023255,
+          "ci95": [
+            -0.44582276474318266,
+            3.012198885877748
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 1.303370786516854,
+          "ci95": [
+            -0.430009493670886,
+            2.929415907207951
+          ]
+        },
+        "valid_delta_draws": 10000
+      }
+    },
+    {
+      "question": "31",
+      "pairs": 2,
+      "questions": 1,
+      "net_rank_wins": -9.0,
+      "delta_auroc_pp": {
+        "estimate": -4.5,
+        "ci95": [
+          -8.5,
+          -1.0
+        ]
+      },
+      "contribution_pp": {
+        "estimate": -0.10112359550561797,
+        "ci95": [
+          -0.41253232758620695,
+          0.0
+        ]
+      },
+      "valid_delta_draws": 6385,
+      "remaining": {
+        "pairs": 87,
+        "questions": 33,
+        "net_rank_wins": 126.0,
+        "delta_auroc_pp": {
+          "estimate": 1.4482758620689655,
+          "ci95": [
+            -0.29072189922480174,
+            3.09195402298851
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 1.4157303370786516,
+          "ci95": [
+            -0.28424812030075247,
+            3.03536113179449
+          ]
+        },
+        "valid_delta_draws": 10000
+      }
+    },
+    {
+      "question": "32",
+      "pairs": 2,
+      "questions": 1,
+      "net_rank_wins": 6.0,
+      "delta_auroc_pp": {
+        "estimate": 3.0,
+        "ci95": [
+          0.0,
+          6.0
+        ]
+      },
+      "contribution_pp": {
+        "estimate": 0.06741573033707865,
+        "ci95": [
+          0.0,
+          0.27586206896552
+        ]
+      },
+      "valid_delta_draws": 6361,
+      "remaining": {
+        "pairs": 87,
+        "questions": 33,
+        "net_rank_wins": 111.0,
+        "delta_auroc_pp": {
+          "estimate": 1.2758620689655173,
+          "ci95": [
+            -0.486858552631581,
+            2.930843464093242
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 1.247191011235955,
+          "ci95": [
+            -0.47826086956522,
+            2.8735687981252145
+          ]
+        },
+        "valid_delta_draws": 10000
+      }
+    },
+    {
+      "question": "33",
+      "pairs": 2,
+      "questions": 1,
+      "net_rank_wins": -19.0,
+      "delta_auroc_pp": {
+        "estimate": -9.5,
+        "ci95": [
+          -14.187500000000007,
+          -5.0
+        ]
+      },
+      "contribution_pp": {
+        "estimate": -0.21348314606741572,
+        "ci95": [
+          -0.76595744680851,
+          0.0
+        ]
+      },
+      "valid_delta_draws": 6346,
+      "remaining": {
+        "pairs": 87,
+        "questions": 33,
+        "net_rank_wins": 136.0,
+        "delta_auroc_pp": {
+          "estimate": 1.5632183908045978,
+          "ci95": [
+            -0.09461068211067775,
+            3.1386295275097145
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 1.5280898876404494,
+          "ci95": [
+            -0.09212221920780873,
+            3.0679778221968457
+          ]
+        },
+        "valid_delta_draws": 10000
+      }
+    },
+    {
+      "question": "34",
+      "pairs": 3,
+      "questions": 1,
+      "net_rank_wins": 2.0,
+      "delta_auroc_pp": {
+        "estimate": 0.6666666666666666,
+        "ci95": [
+          -1.66666666666667,
+          2.33333333333333
+        ]
+      },
+      "contribution_pp": {
+        "estimate": 0.02247191011235955,
+        "ci95": [
+          -0.10129099539700798,
+          0.12
+        ]
+      },
+      "valid_delta_draws": 6366,
+      "remaining": {
+        "pairs": 86,
+        "questions": 33,
+        "net_rank_wins": 115.0,
+        "delta_auroc_pp": {
+          "estimate": 1.3372093023255813,
+          "ci95": [
+            -0.4421637426900537,
+            3.0375493421052626
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 1.2921348314606742,
+          "ci95": [
+            -0.425,
+            2.9091791703442187
+          ]
+        },
+        "valid_delta_draws": 10000
+      }
+    },
+    {
+      "question": "35",
+      "pairs": 2,
+      "questions": 1,
+      "net_rank_wins": -5.0,
+      "delta_auroc_pp": {
+        "estimate": -2.5,
+        "ci95": [
+          -7.5,
+          2.5
+        ]
+      },
+      "contribution_pp": {
+        "estimate": -0.056179775280898875,
+        "ci95": [
+          -0.3255940343781625,
+          0.06741573033708
+        ]
+      },
+      "valid_delta_draws": 6457,
+      "remaining": {
+        "pairs": 87,
+        "questions": 33,
+        "net_rank_wins": 122.0,
+        "delta_auroc_pp": {
+          "estimate": 1.4022988505747127,
+          "ci95": [
+            -0.33333333333333,
+            3.0714285714285703
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 1.3707865168539326,
+          "ci95": [
+            -0.325007530120482,
+            3.0
+          ]
+        },
+        "valid_delta_draws": 10000
+      }
+    },
+    {
+      "question": "36",
+      "pairs": 4,
+      "questions": 1,
+      "net_rank_wins": 7.0,
+      "delta_auroc_pp": {
+        "estimate": 1.75,
+        "ci95": [
+          -0.5,
+          4.0
+        ]
+      },
+      "contribution_pp": {
+        "estimate": 0.07865168539325842,
+        "ci95": [
+          -0.01204819277108,
+          0.3396320754716941
+        ]
+      },
+      "valid_delta_draws": 6348,
+      "remaining": {
+        "pairs": 85,
+        "questions": 33,
+        "net_rank_wins": 110.0,
+        "delta_auroc_pp": {
+          "estimate": 1.2941176470588236,
+          "ci95": [
+            -0.5111382113821127,
+            3.011661884627006
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 1.2359550561797752,
+          "ci95": [
+            -0.487514880952381,
+            2.8642218060757405
+          ]
+        },
+        "valid_delta_draws": 10000
+      }
+    },
+    {
+      "question": "37",
+      "pairs": 3,
+      "questions": 1,
+      "net_rank_wins": 27.0,
+      "delta_auroc_pp": {
+        "estimate": 9.0,
+        "ci95": [
+          6.0,
+          12.0
+        ]
+      },
+      "contribution_pp": {
+        "estimate": 0.30337078651685395,
+        "ci95": [
+          0.0,
+          1.012071663276478
+        ]
+      },
+      "valid_delta_draws": 6406,
+      "remaining": {
+        "pairs": 86,
+        "questions": 33,
+        "net_rank_wins": 90.0,
+        "delta_auroc_pp": {
+          "estimate": 1.0465116279069768,
+          "ci95": [
+            -0.6364184008762357,
+            2.6145458237444132
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 1.0112359550561798,
+          "ci95": [
+            -0.6163612234580363,
+            2.5106564313346222
+          ]
+        },
+        "valid_delta_draws": 10000
+      }
+    },
+    {
+      "question": "38",
+      "pairs": 2,
+      "questions": 1,
+      "net_rank_wins": 1.0,
+      "delta_auroc_pp": {
+        "estimate": 0.5,
+        "ci95": [
+          0.0,
+          1.5
+        ]
+      },
+      "contribution_pp": {
+        "estimate": 0.011235955056179775,
+        "ci95": [
+          0.0,
+          0.06741573033708
+        ]
+      },
+      "valid_delta_draws": 6329,
+      "remaining": {
+        "pairs": 87,
+        "questions": 33,
+        "net_rank_wins": 116.0,
+        "delta_auroc_pp": {
+          "estimate": 1.3333333333333333,
+          "ci95": [
+            -0.42395351526364394,
+            2.976211001642039
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 1.303370786516854,
+          "ci95": [
+            -0.41177986658580673,
+            2.931856060606058
+          ]
+        },
+        "valid_delta_draws": 10000
+      }
+    },
+    {
+      "question": "39",
+      "pairs": 4,
+      "questions": 1,
+      "net_rank_wins": 15.0,
+      "delta_auroc_pp": {
+        "estimate": 3.75,
+        "ci95": [
+          1.25,
+          6.5
+        ]
+      },
+      "contribution_pp": {
+        "estimate": 0.16853932584269662,
+        "ci95": [
+          0.0,
+          0.6041787790697706
+        ]
+      },
+      "valid_delta_draws": 6370,
+      "remaining": {
+        "pairs": 85,
+        "questions": 33,
+        "net_rank_wins": 102.0,
+        "delta_auroc_pp": {
+          "estimate": 1.2,
+          "ci95": [
+            -0.5666891891891924,
+            2.87341772151899
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 1.146067415730337,
+          "ci95": [
+            -0.5244525308156317,
+            2.769277108433735
+          ]
+        },
+        "valid_delta_draws": 10000
+      }
+    },
+    {
+      "question": "40",
+      "pairs": 2,
+      "questions": 1,
+      "net_rank_wins": -4.0,
+      "delta_auroc_pp": {
+        "estimate": -2.0,
+        "ci95": [
+          -4.0,
+          -0.5
+        ]
+      },
+      "contribution_pp": {
+        "estimate": -0.0449438202247191,
+        "ci95": [
+          -0.18556701030928,
+          0.0
+        ]
+      },
+      "valid_delta_draws": 6365,
+      "remaining": {
+        "pairs": 87,
+        "questions": 33,
+        "net_rank_wins": 121.0,
+        "delta_auroc_pp": {
+          "estimate": 1.3908045977011494,
+          "ci95": [
+            -0.3565363803822277,
+            3.011511774600511
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 1.3595505617977528,
+          "ci95": [
+            -0.34885414314744173,
+            2.9570228494623674
+          ]
+        },
+        "valid_delta_draws": 10000
+      }
+    }
+  ],
+  "cumulative_exclusions": [
+    {
+      "excluded": [
+        "19"
+      ],
+      "removed": {
+        "pairs": 3,
+        "questions": 1,
+        "net_rank_wins": 28.0,
+        "delta_auroc_pp": {
+          "estimate": 9.333333333333334,
+          "ci95": [
+            6.33333333333333,
+            12.33333333333334
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 0.3146067415730337,
+          "ci95": [
+            0.0,
+            1.0357473544973583
+          ]
+        },
+        "valid_delta_draws": 6375
+      },
+      "remaining": {
+        "pairs": 86,
+        "questions": 33,
+        "net_rank_wins": 89.0,
+        "delta_auroc_pp": {
+          "estimate": 1.0348837209302326,
+          "ci95": [
+            -0.6552404718693252,
+            2.62001724137931
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 1.0,
+          "ci95": [
+            -0.63098316912972,
+            2.541188725490201
+          ]
+        },
+        "valid_delta_draws": 10000
+      }
+    },
+    {
+      "excluded": [
+        "19",
+        "37"
+      ],
+      "removed": {
+        "pairs": 6,
+        "questions": 2,
+        "net_rank_wins": 55.0,
+        "delta_auroc_pp": {
+          "estimate": 9.166666666666666,
+          "ci95": [
+            6.33333333333333,
+            12.0
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 0.6179775280898876,
+          "ci95": [
+            0.0,
+            1.5667405063291162
+          ]
+        },
+        "valid_delta_draws": 8747
+      },
+      "remaining": {
+        "pairs": 83,
+        "questions": 32,
+        "net_rank_wins": 62.0,
+        "delta_auroc_pp": {
+          "estimate": 0.7469879518072289,
+          "ci95": [
+            -0.903659231520682,
+            2.26315789473684
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 0.6966292134831461,
+          "ci95": [
+            -0.8454887218045157,
+            2.1154255319148976
+          ]
+        },
+        "valid_delta_draws": 10000
+      }
+    },
+    {
+      "excluded": [
+        "19",
+        "37",
+        "07"
+      ],
+      "removed": {
+        "pairs": 10,
+        "questions": 3,
+        "net_rank_wins": 77.0,
+        "delta_auroc_pp": {
+          "estimate": 7.7,
+          "ci95": [
+            4.25,
+            11.33333333333334
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 0.8651685393258427,
+          "ci95": [
+            0.0,
+            1.91578947368421
+          ]
+        },
+        "valid_delta_draws": 9567
+      },
+      "remaining": {
+        "pairs": 79,
+        "questions": 31,
+        "net_rank_wins": 40.0,
+        "delta_auroc_pp": {
+          "estimate": 0.5063291139240507,
+          "ci95": [
+            -1.15922756041427,
+            2.0
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 0.449438202247191,
+          "ci95": [
+            -1.025,
+            1.7931128185907024
+          ]
+        },
+        "valid_delta_draws": 10000
+      }
+    },
+    {
+      "excluded": [
+        "19",
+        "37",
+        "07",
+        "08",
+        "17"
+      ],
+      "removed": {
+        "pairs": 18,
+        "questions": 5,
+        "net_rank_wins": 117.0,
+        "delta_auroc_pp": {
+          "estimate": 6.5,
+          "ci95": [
+            4.2,
+            9.5
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 1.3146067415730338,
+          "ci95": [
+            0.31955248359887606,
+            2.516137894363706
+          ]
+        },
+        "valid_delta_draws": 9949
+      },
+      "remaining": {
+        "pairs": 71,
+        "questions": 29,
+        "net_rank_wins": 0.0,
+        "delta_auroc_pp": {
+          "estimate": 0.0,
+          "ci95": [
+            -1.7031605113636366,
+            1.5270697421559514
+          ]
+        },
+        "contribution_pp": {
+          "estimate": 0.0,
+          "ci95": [
+            -1.3407212885154054,
+            1.211783088235291
+          ]
+        },
+        "valid_delta_draws": 10000
+      }
+    }
+  ],
+  "pair_deltas": [
+    {
+      "pair_id": "technology-forum-test-1491|deepseek-v4-flash-0731|1729",
+      "question": "01",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 1729,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": -8.0
+    },
+    {
+      "pair_id": "technology-forum-test-1491|deepseek-v4-flash-0731|2718",
+      "question": "01",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 2718,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": 10.0
+    },
+    {
+      "pair_id": "technology-forum-test-310|deepseek-v4-flash-0731|2718",
+      "question": "02",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 2718,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": -5.0
+    },
+    {
+      "pair_id": "technology-forum-test-1914|deepseek-v4-flash-0731|1729",
+      "question": "03",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 1729,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": 7.0
+    },
+    {
+      "pair_id": "technology-forum-test-1914|deepseek-v4-flash-0731|2718",
+      "question": "03",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 2718,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": 6.0
+    },
+    {
+      "pair_id": "technology-forum-test-1228|deepseek-v4-flash-0731|2718",
+      "question": "05",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 2718,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": 7.0
+    },
+    {
+      "pair_id": "technology-forum-test-1228|qwen3.6-plus-2026-04-02|1729",
+      "question": "05",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 1729,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": 0.0
+    },
+    {
+      "pair_id": "technology-forum-test-1228|qwen3.6-plus-2026-04-02|2718",
+      "question": "05",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 2718,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": 0.0
+    },
+    {
+      "pair_id": "technology-forum-test-1656|deepseek-v4-flash-0731|1729",
+      "question": "06",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 1729,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": -3.0
+    },
+    {
+      "pair_id": "technology-forum-test-1656|deepseek-v4-flash-0731|2718",
+      "question": "06",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 2718,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": -2.0
+    },
+    {
+      "pair_id": "technology-forum-test-1480|deepseek-v4-flash-0731|1729",
+      "question": "07",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 1729,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": 15.0
+    },
+    {
+      "pair_id": "technology-forum-test-1480|deepseek-v4-flash-0731|2718",
+      "question": "07",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 2718,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": 9.0
+    },
+    {
+      "pair_id": "technology-forum-test-1480|qwen3.6-plus-2026-04-02|1729",
+      "question": "07",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 1729,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": 3.0
+    },
+    {
+      "pair_id": "technology-forum-test-1480|qwen3.6-plus-2026-04-02|2718",
+      "question": "07",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 2718,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": -5.0
+    },
+    {
+      "pair_id": "technology-forum-test-239|deepseek-v4-flash-0731|1729",
+      "question": "08",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 1729,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": 7.0
+    },
+    {
+      "pair_id": "technology-forum-test-239|deepseek-v4-flash-0731|2718",
+      "question": "08",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 2718,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": -6.0
+    },
+    {
+      "pair_id": "technology-forum-test-239|qwen3.6-plus-2026-04-02|1729",
+      "question": "08",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 1729,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": 19.0
+    },
+    {
+      "pair_id": "technology-forum-test-239|qwen3.6-plus-2026-04-02|2718",
+      "question": "08",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 2718,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": 0.0
+    },
+    {
+      "pair_id": "technology-search-test-532|deepseek-v4-flash-0731|1729",
+      "question": "09",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 1729,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": -21.0
+    },
+    {
+      "pair_id": "technology-search-test-532|deepseek-v4-flash-0731|2718",
+      "question": "09",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 2718,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": 10.0
+    },
+    {
+      "pair_id": "technology-search-test-532|qwen3.6-plus-2026-04-02|1729",
+      "question": "09",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 1729,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": 1.0
+    },
+    {
+      "pair_id": "technology-forum-test-1764|deepseek-v4-flash-0731|1729",
+      "question": "11",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 1729,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": 17.0
+    },
+    {
+      "pair_id": "technology-forum-test-1764|deepseek-v4-flash-0731|2718",
+      "question": "11",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 2718,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": 0.0
+    },
+    {
+      "pair_id": "technology-forum-test-1428|deepseek-v4-flash-0731|2718",
+      "question": "12",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 2718,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": 22.0
+    },
+    {
+      "pair_id": "technology-forum-test-1428|qwen3.6-plus-2026-04-02|1729",
+      "question": "12",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 1729,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": -14.0
+    },
+    {
+      "pair_id": "technology-forum-test-1428|qwen3.6-plus-2026-04-02|2718",
+      "question": "12",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 2718,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": -1.0
+    },
+    {
+      "pair_id": "technology-forum-test-531|deepseek-v4-flash-0731|1729",
+      "question": "13",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 1729,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": 19.0
+    },
+    {
+      "pair_id": "technology-forum-test-531|deepseek-v4-flash-0731|2718",
+      "question": "13",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 2718,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": 2.0
+    },
+    {
+      "pair_id": "technology-forum-test-531|qwen3.6-plus-2026-04-02|1729",
+      "question": "13",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 1729,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": 1.0
+    },
+    {
+      "pair_id": "technology-forum-test-531|qwen3.6-plus-2026-04-02|2718",
+      "question": "13",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 2718,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": -17.0
+    },
+    {
+      "pair_id": "technology-forum-test-1585|deepseek-v4-flash-0731|2718",
+      "question": "14",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 2718,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": -1.0
+    },
+    {
+      "pair_id": "technology-forum-test-1833|deepseek-v4-flash-0731|1729",
+      "question": "15",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 1729,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": 0.0
+    },
+    {
+      "pair_id": "technology-forum-test-1833|deepseek-v4-flash-0731|2718",
+      "question": "15",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 2718,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": 15.0
+    },
+    {
+      "pair_id": "technology-forum-test-1833|qwen3.6-plus-2026-04-02|1729",
+      "question": "15",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 1729,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": -6.0
+    },
+    {
+      "pair_id": "technology-forum-test-1833|qwen3.6-plus-2026-04-02|2718",
+      "question": "15",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 2718,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": -5.0
+    },
+    {
+      "pair_id": "technology-search-test-336|deepseek-v4-flash-0731|1729",
+      "question": "16",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 1729,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": 0.0
+    },
+    {
+      "pair_id": "technology-search-test-336|qwen3.6-plus-2026-04-02|2718",
+      "question": "16",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 2718,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": -1.0
+    },
+    {
+      "pair_id": "technology-forum-test-1376|deepseek-v4-flash-0731|1729",
+      "question": "17",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 1729,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": -3.0
+    },
+    {
+      "pair_id": "technology-forum-test-1376|deepseek-v4-flash-0731|2718",
+      "question": "17",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 2718,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": 16.0
+    },
+    {
+      "pair_id": "technology-forum-test-1376|qwen3.6-plus-2026-04-02|1729",
+      "question": "17",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 1729,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": -1.0
+    },
+    {
+      "pair_id": "technology-forum-test-1376|qwen3.6-plus-2026-04-02|2718",
+      "question": "17",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 2718,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": 8.0
+    },
+    {
+      "pair_id": "technology-forum-test-1676|qwen3.6-plus-2026-04-02|1729",
+      "question": "18",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 1729,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": -3.0
+    },
+    {
+      "pair_id": "technology-forum-test-1676|qwen3.6-plus-2026-04-02|2718",
+      "question": "18",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 2718,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": 8.0
+    },
+    {
+      "pair_id": "technology-forum-test-1818|deepseek-v4-flash-0731|2718",
+      "question": "19",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 2718,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": 15.0
+    },
+    {
+      "pair_id": "technology-forum-test-1818|qwen3.6-plus-2026-04-02|1729",
+      "question": "19",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 1729,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": 13.0
+    },
+    {
+      "pair_id": "technology-forum-test-1818|qwen3.6-plus-2026-04-02|2718",
+      "question": "19",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 2718,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": 0.0
+    },
+    {
+      "pair_id": "technology-forum-test-12|qwen3.6-plus-2026-04-02|1729",
+      "question": "20",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 1729,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": -4.0
+    },
+    {
+      "pair_id": "technology-forum-test-1604|deepseek-v4-flash-0731|1729",
+      "question": "24",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 1729,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": -20.0
+    },
+    {
+      "pair_id": "technology-forum-test-1604|deepseek-v4-flash-0731|2718",
+      "question": "24",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 2718,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": -6.0
+    },
+    {
+      "pair_id": "technology-forum-test-1604|qwen3.6-plus-2026-04-02|1729",
+      "question": "24",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 1729,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": 0.0
+    },
+    {
+      "pair_id": "technology-forum-test-1604|qwen3.6-plus-2026-04-02|2718",
+      "question": "24",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 2718,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": -3.0
+    },
+    {
+      "pair_id": "technology-search-test-302|deepseek-v4-flash-0731|1729",
+      "question": "25",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 1729,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": -2.0
+    },
+    {
+      "pair_id": "technology-search-test-302|deepseek-v4-flash-0731|2718",
+      "question": "25",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 2718,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": 0.0
+    },
+    {
+      "pair_id": "technology-search-test-302|qwen3.6-plus-2026-04-02|1729",
+      "question": "25",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 1729,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": 2.0
+    },
+    {
+      "pair_id": "technology-search-test-302|qwen3.6-plus-2026-04-02|2718",
+      "question": "25",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 2718,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": -9.0
+    },
+    {
+      "pair_id": "technology-search-test-412|deepseek-v4-flash-0731|1729",
+      "question": "26",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 1729,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": 0.0
+    },
+    {
+      "pair_id": "technology-search-test-412|deepseek-v4-flash-0731|2718",
+      "question": "26",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 2718,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": 5.0
+    },
+    {
+      "pair_id": "technology-search-test-412|qwen3.6-plus-2026-04-02|1729",
+      "question": "26",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 1729,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": 0.0
+    },
+    {
+      "pair_id": "technology-forum-test-527|deepseek-v4-flash-0731|2718",
+      "question": "27",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 2718,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": -1.0
+    },
+    {
+      "pair_id": "technology-search-test-320|qwen3.6-plus-2026-04-02|2718",
+      "question": "28",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 2718,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": 5.0
+    },
+    {
+      "pair_id": "technology-forum-test-593|deepseek-v4-flash-0731|2718",
+      "question": "29",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 2718,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": 3.0
+    },
+    {
+      "pair_id": "technology-forum-test-593|qwen3.6-plus-2026-04-02|1729",
+      "question": "29",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 1729,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": -1.0
+    },
+    {
+      "pair_id": "technology-forum-test-593|qwen3.6-plus-2026-04-02|2718",
+      "question": "29",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 2718,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": -1.0
+    },
+    {
+      "pair_id": "technology-forum-test-1695|qwen3.6-plus-2026-04-02|1729",
+      "question": "31",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 1729,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": -6.0
+    },
+    {
+      "pair_id": "technology-forum-test-1695|qwen3.6-plus-2026-04-02|2718",
+      "question": "31",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 2718,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": -3.0
+    },
+    {
+      "pair_id": "technology-forum-test-411|qwen3.6-plus-2026-04-02|1729",
+      "question": "32",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 1729,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": 8.0
+    },
+    {
+      "pair_id": "technology-forum-test-411|qwen3.6-plus-2026-04-02|2718",
+      "question": "32",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 2718,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": -2.0
+    },
+    {
+      "pair_id": "technology-forum-test-440|deepseek-v4-flash-0731|1729",
+      "question": "33",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 1729,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": -23.0
+    },
+    {
+      "pair_id": "technology-forum-test-440|qwen3.6-plus-2026-04-02|2718",
+      "question": "33",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 2718,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": 4.0
+    },
+    {
+      "pair_id": "technology-forum-test-1444|deepseek-v4-flash-0731|1729",
+      "question": "34",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 1729,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": 5.0
+    },
+    {
+      "pair_id": "technology-forum-test-1444|deepseek-v4-flash-0731|2718",
+      "question": "34",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 2718,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": 1.0
+    },
+    {
+      "pair_id": "technology-forum-test-1444|qwen3.6-plus-2026-04-02|1729",
+      "question": "34",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 1729,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": -4.0
+    },
+    {
+      "pair_id": "technology-forum-test-1948|deepseek-v4-flash-0731|1729",
+      "question": "35",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 1729,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": -16.0
+    },
+    {
+      "pair_id": "technology-forum-test-1948|deepseek-v4-flash-0731|2718",
+      "question": "35",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 2718,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": 11.0
+    },
+    {
+      "pair_id": "technology-forum-test-251|deepseek-v4-flash-0731|1729",
+      "question": "36",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 1729,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": -15.0
+    },
+    {
+      "pair_id": "technology-forum-test-251|deepseek-v4-flash-0731|2718",
+      "question": "36",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 2718,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": 10.0
+    },
+    {
+      "pair_id": "technology-forum-test-251|qwen3.6-plus-2026-04-02|1729",
+      "question": "36",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 1729,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": 14.0
+    },
+    {
+      "pair_id": "technology-forum-test-251|qwen3.6-plus-2026-04-02|2718",
+      "question": "36",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 2718,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": -2.0
+    },
+    {
+      "pair_id": "technology-forum-test-1028|deepseek-v4-flash-0731|1729",
+      "question": "37",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 1729,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": 13.0
+    },
+    {
+      "pair_id": "technology-forum-test-1028|qwen3.6-plus-2026-04-02|1729",
+      "question": "37",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 1729,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": 5.0
+    },
+    {
+      "pair_id": "technology-forum-test-1028|qwen3.6-plus-2026-04-02|2718",
+      "question": "37",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 2718,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": 9.0
+    },
+    {
+      "pair_id": "technology-forum-test-963|deepseek-v4-flash-0731|1729",
+      "question": "38",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 1729,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": 0.0
+    },
+    {
+      "pair_id": "technology-forum-test-963|qwen3.6-plus-2026-04-02|2718",
+      "question": "38",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 2718,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": 1.0
+    },
+    {
+      "pair_id": "technology-forum-test-1433|deepseek-v4-flash-0731|1729",
+      "question": "39",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 1729,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": -4.0
+    },
+    {
+      "pair_id": "technology-forum-test-1433|deepseek-v4-flash-0731|2718",
+      "question": "39",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 2718,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": 10.0
+    },
+    {
+      "pair_id": "technology-forum-test-1433|qwen3.6-plus-2026-04-02|1729",
+      "question": "39",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 1729,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": 5.0
+    },
+    {
+      "pair_id": "technology-forum-test-1433|qwen3.6-plus-2026-04-02|2718",
+      "question": "39",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 2718,
+      "first_arm": "evidence_sr",
+      "net_rank_wins": 4.0
+    },
+    {
+      "pair_id": "technology-forum-test-328|deepseek-v4-flash-0731|2718",
+      "question": "40",
+      "model": "deepseek-v4-flash-0731",
+      "seed": 2718,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": -4.0
+    },
+    {
+      "pair_id": "technology-forum-test-328|qwen3.6-plus-2026-04-02|2718",
+      "question": "40",
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 2718,
+      "first_arm": "baseline_sr",
+      "net_rank_wins": 0.0
+    }
+  ],
+  "source_hashes": {
+    "ai-text-detection-v31/results/controls/planner/live_analysis/identical_writer_audit.json": "074eb890049b94317876ee0a09c8a885fad99a8c2636bdfffe68c857b9906d08",
+    "route_b3/analysis/d_cross_domain/scores.json": "a8aa8dc99649d7408cf365eeb7087dc74cca2cee03f97cc2bb1ceb39b1ca0141"
+  },
+  "provider_calls": 0,
+  "detector_runs": 0
+}
