@@ -198,6 +198,16 @@ Qwen 剔除前两种排法的点估计接近。剔除这三题后，1729 先的�
 
 两种生成器的实际提交顺序相同，1729 是核对臂先，2718 是原版 SR 先。**Qwen 两对都是后提交的稿胜率更高**，所以核对臂减原版 SR 在 1729 为 −23、2718 为 +23，顺序差为 **+46 个百分点**。**DeepSeek 两对都是核对臂胜率更高**，1729 为 +14、2718 为 +15，顺序差只有 **+1 个百分点**。1729 的 DeepSeek 后稿多完整覆盖一项事实，也多一项错误，排序胜率下降。2718 的事实和错误标签相同，排序胜率上升。这些是整段评分视图的差异，高亮对应文字改动。 [DeepSeek 实际评分文本、token 位置与原盲评](results/controls/planner/readme_q23_deepseek_text_comparison.json)
 
+#### 第 21 题四对同请求初稿
+
+![四对同请求初稿的对照图。每行展示实际提交顺序、GPT-2 主视图和 SuperAnnotate 的 RoBERTa token 差异、原始分数、排序胜率及全文盲评。高亮 DeepSeek 1729，核对臂先提交，胜率 8% 到 57%，关键事实完整覆盖 2 到 1。](deliverables/figures/planner-q21-pair-diagnostic.svg)
+
+第 21 题的四对初稿按核对臂减原版 SR 计算，排序胜率分别变化 **+49、+8、+15、0 个百分点**。每份初稿与同一组 100 份人类分数比较，同分计半。四对在 99 对总体中的固定分母贡献为 **(49 + 8 + 15 + 0) / 99 = +0.727 个百分点**，占原净差的约 29%。四对共失去 2 次 F2 的完整覆盖，8 份全文都没有确认错误，也都低于冻结报警阈值。 [四对请求、实际时间、分数与 token 明细](results/controls/planner/readme_q21_pair_diagnostic.json)
+
+**最大变化出现在 DeepSeek、seed 1729，核对臂先提交。** 按原版 SR → 核对臂读图，原始分从 0.012348 到 0.694348，胜率从 8% 到 57%。两份全文分别为 158 和 149 个 GPT-2 token，送检主视图都只取前 128 个。按冻结的后端预处理与分词复算，RoBERTa 输入为 122 → 125 个 token，其中 33 个旧 token 被删除或替换，36 个新 token 被加入或替换。原版的具体 commit ID 留在后端输入里，核对稿只说是旧文档中的提交，F2 由完整变为部分覆盖。这是整段送检文本对应的分数变化，定位的是同请求重跑中的文本差异。 [逐题原稿与全文盲评](deliverables/LFRQA_PLANNER_Q21_Q22_REVIEW_ZH.md#q21)
+
+图里的 GPT-2 列对应归档主视图。RoBERTa 列使用原后端预处理和冻结的本地分词器复算，含两个特殊 token。两列的 −/+ 分别统计对齐中删改和增改的 token。沿用归档分数，本次新增模型调用与检测推理均为 0。 [完整本地归档的复算脚本](source/planner_q21_diagnostic.py)
+
 #### 第 21 题 DeepSeek 的评分文本对照
 
 ![同输入的 DeepSeek 第 21 题初稿，按 seed 并排。上排先提交，下排后提交，底色标出实际评分文本的 GPT-2 token 改动。各稿注明排序胜率、关键事实与确认错误。](deliverables/figures/planner-q21-deepseek-text-comparison.svg)
@@ -223,6 +233,18 @@ Qwen 剔除前两种排法的点估计接近。剔除这三题后，1729 先的�
 | 2718 | 核对臂 56% → 原版 SR 56% | 两份全文、实际评分的 121 个 token 和 SuperAnnotate 分数完全相同。 | F1 均完整、F2 均部分覆盖、F3 均遗漏，确认错误均为 0 项。 |
 
 Qwen 四份初稿全文均未列出具体 commit ID。1729 的胜率从 31% 升至 46%，同时对目标历史公式的指向变得更笼统。具体 commit ID 与较低胜率同时出现的案例来自 DeepSeek 1729。Qwen 的原版先组是 1729，核对先组是 2718，顺序差为 **+15 − 0 = +15 个百分点**。DeepSeek 的原版先组是 2718，顺序差为 **+8 − (+49) = −41 个百分点**。 [Qwen 实际评分文本、token 位置与原盲评](results/controls/planner/readme_q21_qwen_text_comparison.json)
+
+#### 第 22 题两对同请求初稿
+
+![第 22 题按生成器和 seed 展示两对同请求初稿的提交顺序、送检 token、SuperAnnotate 分数和排序胜率，以及全文关键事实和错误。图下标出另两个 seed 的回退原因。](deliverables/figures/planner-q22-pair-diagnostic.svg)
+
+DeepSeek 2718 是原版 SR 先提交，SuperAnnotate 排序胜率 **52% → 70%**。Qwen 1729 是核对臂先提交，按同样的原版 SR → 核对臂方向读数，胜率 **70% → 81%**。两对用同一组 100 份人类答案，分别多胜 18 和 11 份，对 99 对整体 AUROC 净差的固定分母贡献为 **(18 + 11) / 99 = +0.293 个百分点**。四份初稿均低于冻结报警阈值。 [实际提交时间、送检文本、token 与胜负记录](results/controls/planner/readme_q22_pair_diagnostic.json)
+
+四份全文都进入了 GPT-2 主评分视图。按冻结的后端预处理和分词器复算，DeepSeek 的 RoBERTa token 数为 **128 → 121**，删改 56 个、增改 49 个。Qwen 为 **106 → 112**，删改 16 个、增改 22 个。四份都完整覆盖 F1（原版 Android 5.0 没有一键清除），也都给出逐张划走任务卡片的补充说明。DeepSeek 核对稿泛提自定义 ROM，F3 从遗漏变为部分覆盖。Qwen 在两稿中都只部分覆盖 F3。两对均无新增或失去的完整关键事实，确认错误均为 0。 [全文盲评](deliverables/LFRQA_PLANNER_Q21_Q22_REVIEW_ZH.md#q22)
+
+**第 22 题没有进入 76 对双 seed 顺序互换样本。** 该子集要求同一题、同一生成器的 1729 和 2718 都是同请求、未回退，并且提交先后互换。DeepSeek 1729 的核对把作答点标为支持却未给出引文，触发回退。Qwen 2718 删光两个规划点，也触发回退。两对都有同期初稿，但核对臂使用了无规划请求。因此 DeepSeek 只剩 2718、Qwen 只剩 1729，两个合格配对分属不同生成器。 [四个 seed 的入组记录](results/controls/planner/readme_q22_pair_diagnostic.json)
+
+沿用归档分数，新增模型调用及检测推理均为 0。用 `python -B source/planner_q21_diagnostic.py --question 22` 可从完整本地冻结归档重建图表数据。 [复算脚本](source/planner_q21_diagnostic.py)
 
 #### 跨批次补齐
 

@@ -647,6 +647,103 @@ def planner_question_text_comparison(question, model):
         save(fig, f"planner-q{question}-{model}-text-comparison.svg")
 
 
+def planner_writer_pair_diagnostic(question):
+    data = read_result(f"planner/readme_q{question}_pair_diagnostic.json")
+    q21 = question == "21"
+    topics = {
+        "21": "Homebrew downgrade from Python 3.7 to 3.6.5.x",
+        "22": "Closing background apps on Android 5.0 Lollipop",
+    }
+    fig = plt.figure(figsize=(11.8, {"21": 5.05, "22": 4.30}[question]))
+    ax = fig.add_axes((0, 0, 1, 1))
+    ax.set(xlim=(0, 1), ylim=(0, 1))
+    ax.set_axis_off()
+    xs = (.036, .163, .341, .552, .793)
+    arms = {"baseline_sr": "Original SR", "evidence_sr": "Checked"}
+    count = "Four" if len(data["pairs"]) == 4 else "Two"
+    ax.text(xs[0], .947, f"Q{question} · {count} same-request Writer pairs", fontsize=18,
+            fontweight="bold", va="center", color=INK)
+    ax.text(xs[0], .887, topics[question], fontsize=10.5, color=BASE)
+    ax.text(.961, .947, f"{data['contribution_pp']:+.3f} pp", ha="right", va="center",
+            fontsize=19, fontweight="bold", color=CHANGED)
+    ax.text(.961, .887, f"Contribution across all {data['overall_pair_count']} pairs",
+            ha="right", fontsize=10, color=BASE)
+    for pos, label in zip(xs, ("Model · seed", "Submission order", "Scored input tokens",
+                               "SuperAnnotate score / rank", "Core facts / errors"), strict=True):
+        ax.text(pos, .808, label, fontsize=10, fontweight="bold", color=INK)
+    ax.hlines(.771, .032, .965, color="#b5c4d2", linewidth=.9)
+
+    for i, row in enumerate(data["pairs"]):
+        y = .727 - .117 * i
+        before, after = row["before"], row["after"]
+        if i == 0:
+            ax.add_patch(Rectangle((.031, y - .075), .934, .108, facecolor="#eaf3f7", edgecolor="none"))
+        ax.hlines(y - .075, .032, .965, color="#dbe4eb", linewidth=.75)
+        ax.text(xs[0], y, row["model"], fontsize=11, weight="bold")
+        ax.text(xs[0], y - .044, f"seed {row['seed']}", fontsize=9.5, color=BASE)
+        order = f"{arms[row['first_arm']]} → {arms[row['second_arm']]}"
+        ax.text(xs[1], y, order, fontsize=10)
+        ax.text(xs[1], y - .044, f"{row['start_gap_seconds']:.3f} s apart", fontsize=9.5, color=BASE)
+        for j, (label, field, diff_key) in enumerate((
+            ("GPT-2", "primary_gpt2_tokens", "prefix_edits"), ("RoBERTa", "backend_tokens", "backend_edits"),
+        )):
+            diff = row[diff_key]
+            tokens = f"{before[field]} → {after[field]}"
+            changes = f"−{diff['removed_or_replaced']} / +{diff['added_or_replaced']}"
+            ax.text(xs[2], y - .044 * j, f"{label}  {tokens}   ({changes})", fontsize=9.5,
+                    color=[INK, BASE][j])
+        ax.text(xs[3], y, f"{before['raw_score']:.6f} → {after['raw_score']:.6f}", fontsize=10)
+        ranked = f"{before['rank_win_percent']:.0f}% → {after['rank_win_percent']:.0f}%"
+        ax.text(xs[3], y - .044, f"{ranked}   ({row['rank_win_delta_pp']:+.0f} pp)",
+                fontsize=10, color=CHANGED, fontweight="bold")
+        facts = [" + ".join(k.upper() for k, v in arm["core_grades"].items() if v == "correct")
+                 for arm in (before, after)]
+        ax.text(xs[4], y, f"{' → '.join(facts)}", fontsize=10)
+        counts = [len(arm["judgment"]["errors"]) for arm in (before, after)]
+        focus_fact = "f2" if q21 else "f3"
+        partial = ""
+        if after["core_grades"][focus_fact] == "partial":
+            timing = "in both" if before["core_grades"][focus_fact] == "partial" else "after"
+            partial = f"  ·  {focus_fact.upper()} partial {timing}"
+        ax.text(xs[4], y - .044, f"Errors {counts[0]} → {counts[1]}{partial}", fontsize=8.7, color=BASE)
+
+    if q21:
+        ax.text(xs[0], .197, "DeepSeek · seed 1729", fontsize=11, fontweight="bold")
+        focus = data["pairs"][0]
+        commit = focus["before"]["backend_commit_ids"][0]
+        inference = "the commit provided in older documentation"
+        assert inference in focus["after"]["backend_text"]
+        ax.text(xs[0], .153, f"Original SR: commit {commit}", fontsize=9, color=INK)
+        ax.text(.530, .153, f"Checked: {inference}", fontsize=9, color=INK)
+    elif question == "22":
+        membership = data["seed_membership"]
+        ax.text(xs[0], .453, f"Q{question} in the {membership['total_pairs']}-pair both-seed subset: "
+                f"{membership['question_pairs']} pairs", fontsize=11, fontweight="bold")
+        ax.text(xs[0], .402, "Each generator needs both eligible seeds with opposite submission order.",
+                fontsize=9.5, color=BASE)
+        ax.text(.311, .341, "Seed 1729", fontsize=9.5, fontweight="bold")
+        ax.text(.641, .341, "Seed 2718", fontsize=9.5, fontweight="bold")
+        models = {p["model_id"]: p["model"] for p in data["pairs"]}
+        for i, model in enumerate(sorted(membership["by_model"], key=lambda r: models[r["model"]])):
+            y = .280 - .071 * i
+            ax.text(xs[0], y, models[model["model"]], fontsize=10, fontweight="bold")
+            for seed, left in (("1729", .311), ("2718", .641)):
+                entry = model["seeds"][seed]
+                if entry["eligible"]:
+                    reason = f"Eligible · {arms[entry['first_arm']]} first"
+                elif entry["supported_without_quote"]:
+                    reason = "Fallback · support claim has no quote"
+                else:
+                    reason = f"Fallback · all {len(entry['deleted_points'])} points dropped"
+                ax.text(left, y, reason, fontsize=9.5, color=INK if entry["eligible"] else BASE)
+    ax.text(xs[0], .084, "All values run Original SR → Checked except submission order. Rank wins use 100 frozen human scores.",
+            fontsize=9, color=BASE)
+    fact_note = "F3 is omitted in all eight drafts." if q21 else "F2 is omitted in all four drafts."
+    ax.text(xs[0], .044, f"−/+ count changed token spans. RoBERTa counts include special tokens. {fact_note}",
+            fontsize=9, color=BASE)
+    save(fig, f"planner-q{question}-pair-diagnostic.svg")
+
+
 if __name__ == "__main__":
     FIGURES.mkdir(parents=True, exist_ok=True)
     plt.rcParams.update({"text.color": INK, "axes.labelcolor": INK, "axes.titlecolor": INK,
@@ -674,3 +771,5 @@ if __name__ == "__main__":
     planner_question_text_comparison("23", "deepseek")
     planner_question_text_comparison("21", "deepseek")
     planner_question_text_comparison("21", "qwen")
+    planner_writer_pair_diagnostic("21")
+    planner_writer_pair_diagnostic("22")

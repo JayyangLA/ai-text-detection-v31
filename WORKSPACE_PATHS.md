@@ -34,6 +34,8 @@ v31 复用 [AI Text Detection v3 冻结基线](https://github.com/JayyangLA/ai-t
 | SR−R 同期结果 | [生成入口](source/sr_live_run.py) · [验收和匿名视图](source/sr_live_archive.py) · [生成验收](results/controls/sr/live_analysis/generation_verification.json) · [评分和统计](source/sr_live_analysis.py) · [40 题逐题表](results/controls/sr/live_analysis/QUESTION_PAIRS_ZH.html) · [160 对完整数据](results/controls/sr/live_analysis/paired_analysis.json) |
 | SR−R 关键事实追溯 | [复算入口](source/sr_fact_trace.py) · [69 次变化逐条表](results/controls/sr/fact_trace/FACT_TRACE_ZH.html) · [完整数据](results/controls/sr/fact_trace/audit.json) · [机制计数与输入哈希](results/controls/sr/fact_trace/summary.json) |
 | Planner 改进对照 | [离线入口](source/planner_controls.py) · [逐项证据核对](source/planner_evidence_gate.py) · [归档用例](data/controls/planner_archived_cases.json) · [联合输入](results/controls/planner/requests.json) · [联合核验](results/controls/planner/verification.json) · [仅先列要求](results/controls/planner/requirements/verification.json) · [仅逐项核对](results/controls/planner/evidence/verification.json) |
+| Planner 第 21 题四对初稿 | [README 对照](README.md#第-21-题四对同请求初稿) · [逐对数据](results/controls/planner/readme_q21_pair_diagnostic.json) · [复算源码](source/planner_q21_diagnostic.py) · [原稿和盲评](deliverables/LFRQA_PLANNER_Q21_Q22_REVIEW_ZH.md#q21) |
+| Planner 第 22 题两对初稿 | [README 对照](README.md#第-22-题两对同请求初稿) · [逐对数据和双 seed 入组记录](results/controls/planner/readme_q22_pair_diagnostic.json) · [原稿和盲评](deliverables/LFRQA_PLANNER_Q21_Q22_REVIEW_ZH.md#q22) |
 
 ## 离线复算
 

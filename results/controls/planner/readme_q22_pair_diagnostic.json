@@ -1,0 +1,1950 @@
+{
+  "question": "22",
+  "question_text": "how to close all background apps at once in android 5.0 (lollipop)?",
+  "facts": [
+    {
+      "id": "f1",
+      "claim": "Stock Android 5.0 Lollipop does not offer a one-tap Clear All action in Recents.",
+      "kind": "core"
+    },
+    {
+      "id": "f2",
+      "claim": "Routine bulk closing is generally unnecessary or discouraged because Android manages memory.",
+      "kind": "core"
+    },
+    {
+      "id": "f3",
+      "claim": "Some ROM/skin variants offer a Close All or X action: CM12 or HTC One M7 Sense 6 (with the task view switched to grid where applicable).",
+      "kind": "core"
+    },
+    {
+      "id": "f4",
+      "claim": "On stock 5.0, individual Recents cards can be swiped away instead.",
+      "kind": "supplement"
+    },
+    {
+      "id": "f5",
+      "claim": "Dismissing Recents tasks does not in general guarantee that every background service or process stops.",
+      "kind": "supplement"
+    }
+  ],
+  "pairs": [
+    {
+      "model": "DeepSeek",
+      "model_id": "deepseek-v4-flash-0731",
+      "seed": 2718,
+      "pair_id": "technology-forum-test-1958|deepseek-v4-flash-0731|2718",
+      "first_arm": "baseline_sr",
+      "second_arm": "evidence_sr",
+      "start_gap_seconds": 3.506431,
+      "requirements_writer_between": false,
+      "request_sha256": "2ff06df4d1935b07e787e33571c3a67e1e98639ad6a6b014c6120ebaf55bbf28",
+      "before": {
+        "arm": "baseline_sr",
+        "label": "A",
+        "stage_path": "results/controls/planner/live/fresh/deepseek-v4-flash-0731/technology-forum-test-1958_2718/stages/9bbfc3438a499b80502e1a4ec4fe0370a5d5a15d79230602e94ee40b3136434d.json",
+        "primary_sha256": "95acc7b4382dfae007db366e4b8db650639bf9f6b3d44979dc42d9db85aad24d",
+        "text_sha256": "95acc7b4382dfae007db366e4b8db650639bf9f6b3d44979dc42d9db85aad24d",
+        "full_gpt2_tokens": 126,
+        "primary_gpt2_tokens": 126,
+        "primary_gpt2_token_ids": [
+          25934,
+          642,
+          13,
+          15,
+          46478,
+          42800,
+          16523,
+          257,
+          3170,
+          12,
+          259,
+          564,
+          250,
+          19836,
+          477,
+          447,
+          251,
+          4936,
+          287,
+          262,
+          3311,
+          658,
+          3159,
+          11,
+          523,
+          345,
+          1276,
+          30054,
+          1123,
+          598,
+          2657,
+          1497,
+          17033,
+          13,
+          10467,
+          12,
+          10608,
+          41065,
+          393,
+          4876,
+          12,
+          32156,
+          6725,
+          357,
+          68,
+          13,
+          70,
+          1539,
+          3469,
+          1958,
+          11,
+          5985,
+          5599,
+          8,
+          743,
+          2897,
+          257,
+          530,
+          12,
+          44335,
+          1969,
+          12,
+          439,
+          11,
+          475,
+          484,
+          1690,
+          2421,
+          8798,
+          2247,
+          393,
+          29566,
+          8798,
+          21627,
+          11,
+          290,
+          13530,
+          17806,
+          13,
+          383,
+          20717,
+          22674,
+          466,
+          407,
+          2209,
+          598,
+          9605,
+          11,
+          691,
+          5313,
+          7680,
+          5992,
+          11,
+          7824,
+          2974,
+          11,
+          290,
+          24008,
+          13460,
+          13,
+          1400,
+          1743,
+          1080,
+          12,
+          4421,
+          29401,
+          7160,
+          11,
+          523,
+          10107,
+          1509,
+          34690,
+          3793,
+          262,
+          3210,
+          2446,
+          4556,
+          345,
+          2721,
+          257,
+          11670,
+          2368,
+          12,
+          10608,
+          2891,
+          13
+        ],
+        "primary_text": "Android 5.0 Lollipop lacks a built-in “close all” button in the Recents screen, so you must swipe each app card away individually. Third-party launchers or task-killer apps (e.g., Greenify, Clean Master) may offer a one-tap close-all, but they often require Accessibility or Usage Access permissions, and effectiveness varies. The referenced passages do not address app closing, only WebView updates, API levels, and launcher themes. No official system-wide shortcut exists, so manual swiping remains the standard method unless you install a compatible third-party tool.",
+        "backend_text": "Android 5.0 Lollipop lacks a built-in “close all” button in the Recents screen, so you must swipe each app card away individually. Third-party launchers or task-killer apps (e.g., Greenify, Clean Master) may offer a one-tap close-all, but they often require Accessibility or Usage Access permissions, and effectiveness varies. The referenced passages do not address app closing, only WebView updates, API levels, and launcher themes. No official system-wide shortcut exists, so manual swiping remains the standard method unless you install a compatible third-party tool.",
+        "backend_token_ids": [
+          0,
+          42375,
+          195,
+          4,
+          288,
+          39702,
+          42818,
+          14026,
+          10,
+          1490,
+          12,
+          179,
+          44,
+          48,
+          22641,
+          70,
+          17,
+          46,
+          6148,
+          11,
+          5,
+          7382,
+          4189,
+          2441,
+          6,
+          98,
+          47,
+          531,
+          21322,
+          349,
+          1553,
+          1886,
+          409,
+          15529,
+          4,
+          7470,
+          12,
+          6493,
+          38697,
+          50,
+          3685,
+          12,
+          30563,
+          3798,
+          36,
+          242,
+          4,
+          571,
+          482,
+          1628,
+          4591,
+          6,
+          10326,
+          6935,
+          43,
+          189,
+          904,
+          10,
+          65,
+          12,
+          34607,
+          593,
+          12,
+          1250,
+          6,
+          53,
+          51,
+          747,
+          2703,
+          8076,
+          12203,
+          50,
+          45131,
+          8076,
+          33740,
+          6,
+          8,
+          12833,
+          23653,
+          4,
+          20,
+          19800,
+          33083,
+          109,
+          45,
+          1100,
+          1553,
+          3172,
+          6,
+          129,
+          6494,
+          22130,
+          3496,
+          6,
+          21013,
+          1389,
+          6,
+          8,
+          38524,
+          12049,
+          4,
+          440,
+          781,
+          467,
+          12,
+          6445,
+          38829,
+          8785,
+          6,
+          98,
+          12769,
+          3514,
+          31401,
+          1189,
+          5,
+          2526,
+          5448,
+          3867,
+          47,
+          8486,
+          10,
+          16632,
+          371,
+          12,
+          6493,
+          3944,
+          4,
+          2
+        ],
+        "backend_tokens": 128,
+        "backend_commit_ids": [],
+        "raw_score": 0.6592242121696472,
+        "signed_score": 0.6592242121696472,
+        "alarm": false,
+        "wins": 52,
+        "ties": 0,
+        "losses": 48,
+        "rank_win_percent": 52.0,
+        "judgment": {
+          "correct": [
+            "f1",
+            "f4"
+          ],
+          "partial": [],
+          "omitted": [
+            "f2",
+            "f3",
+            "f5"
+          ],
+          "errors": [],
+          "uncertain": [
+            "Greenify、Clean Master 及第三方启动器在 Android 5.0 上是否提供所述一键功能和权限要求未核实。"
+          ]
+        },
+        "core_count": 1,
+        "core_grades": {
+          "f1": "correct",
+          "f2": "omitted",
+          "f3": "omitted"
+        },
+        "submission": {
+          "attempt_id": "ed83ced617f64ef9a527830df302c7c1",
+          "attempt_started_utc": "2026-12-05T05:46:55.051485+00:00",
+          "attempt_finished_utc": "2026-12-05T05:46:58.556232+00:00",
+          "submission_batch": "6039e712a305410c9d896499c8253f82",
+          "request_sha256": "2ff06df4d1935b07e787e33571c3a67e1e98639ad6a6b014c6120ebaf55bbf28"
+        }
+      },
+      "after": {
+        "arm": "evidence_sr",
+        "label": "H",
+        "stage_path": "results/controls/planner/live/fresh/deepseek-v4-flash-0731/technology-forum-test-1958_2718/stages/ae9277956e0fbead64c63c461d93759dfdcb2eeb1c42927a8d60cb0539d30fab.json",
+        "primary_sha256": "30a2f08ace49432b7eb5bbc3507f204570757f03638a1ed974dbf28d117eb912",
+        "text_sha256": "30a2f08ace49432b7eb5bbc3507f204570757f03638a1ed974dbf28d117eb912",
+        "full_gpt2_tokens": 119,
+        "primary_gpt2_tokens": 119,
+        "primary_gpt2_token_ids": [
+          25934,
+          642,
+          13,
+          15,
+          46478,
+          42800,
+          16523,
+          257,
+          3170,
+          12,
+          259,
+          366,
+          19836,
+          477,
+          1,
+          4936,
+          287,
+          262,
+          3311,
+          658,
+          3159,
+          11,
+          523,
+          345,
+          1276,
+          30054,
+          1123,
+          598,
+          2657,
+          1497,
+          17033,
+          13,
+          1318,
+          318,
+          645,
+          6868,
+          530,
+          12,
+          44335,
+          3038,
+          13,
+          10467,
+          12,
+          10608,
+          41065,
+          393,
+          6725,
+          743,
+          2897,
+          257,
+          366,
+          19836,
+          477,
+          1,
+          29401,
+          11,
+          475,
+          777,
+          6032,
+          2421,
+          15882,
+          28969,
+          393,
+          8748,
+          1895,
+          21627,
+          11,
+          290,
+          511,
+          17843,
+          17806,
+          13,
+          383,
+          20717,
+          22674,
+          691,
+          2112,
+          5313,
+          7680,
+          5992,
+          11,
+          7824,
+          2974,
+          11,
+          290,
+          24008,
+          13460,
+          960,
+          9930,
+          466,
+          407,
+          3002,
+          598,
+          4542,
+          13,
+          1114,
+          257,
+          1080,
+          12,
+          4421,
+          4610,
+          11,
+          345,
+          561,
+          761,
+          257,
+          2183,
+          21224,
+          393,
+          6808,
+          11,
+          543,
+          318,
+          407,
+          7151,
+          329,
+          749,
+          2985,
+          13
+        ],
+        "primary_text": "Android 5.0 Lollipop lacks a built-in \"close all\" button in the Recents screen, so you must swipe each app card away individually. There is no native one-tap option. Third-party launchers or apps may offer a \"close all\" shortcut, but these typically require enabling accessibility or usage access permissions, and their reliability varies. The referenced passages only discuss WebView updates, API levels, and launcher themes—they do not cover app management. For a system-wide solution, you would need a custom ROM or root, which is not recommended for most users.",
+        "backend_text": "Android 5.0 Lollipop lacks a built-in \"close all\" button in the Recents screen, so you must swipe each app card away individually. There is no native one-tap option. Third-party launchers or apps may offer a \"close all\" shortcut, but these typically require enabling accessibility or usage access permissions, and their reliability varies. The referenced passages only discuss WebView updates, API levels, and launcher themes—they do not cover app management. For a system-wide solution, you would need a custom ROM or root, which is not recommended for most users.",
+        "backend_token_ids": [
+          0,
+          42375,
+          195,
+          4,
+          288,
+          39702,
+          42818,
+          14026,
+          10,
+          1490,
+          12,
+          179,
+          22,
+          22641,
+          70,
+          113,
+          6148,
+          11,
+          5,
+          7382,
+          4189,
+          2441,
+          6,
+          98,
+          47,
+          531,
+          21322,
+          349,
+          1553,
+          1886,
+          409,
+          15529,
+          4,
+          345,
+          16,
+          117,
+          3763,
+          65,
+          12,
+          34607,
+          1973,
+          4,
+          7470,
+          12,
+          6493,
+          38697,
+          50,
+          3798,
+          189,
+          904,
+          10,
+          22,
+          22641,
+          70,
+          113,
+          38829,
+          6,
+          53,
+          209,
+          3700,
+          2703,
+          10298,
+          21689,
+          50,
+          9453,
+          899,
+          33740,
+          6,
+          8,
+          49,
+          13677,
+          23653,
+          4,
+          20,
+          19800,
+          33083,
+          129,
+          2268,
+          6494,
+          22130,
+          3496,
+          6,
+          21013,
+          1389,
+          6,
+          8,
+          38524,
+          12049,
+          578,
+          10010,
+          109,
+          45,
+          1719,
+          1553,
+          1052,
+          4,
+          286,
+          10,
+          467,
+          12,
+          6445,
+          2472,
+          6,
+          47,
+          74,
+          240,
+          10,
+          6777,
+          33246,
+          50,
+          9749,
+          6,
+          61,
+          16,
+          45,
+          5131,
+          13,
+          144,
+          1434,
+          4,
+          2
+        ],
+        "backend_tokens": 121,
+        "backend_commit_ids": [],
+        "raw_score": 0.712242841720581,
+        "signed_score": 0.712242841720581,
+        "alarm": false,
+        "wins": 70,
+        "ties": 0,
+        "losses": 30,
+        "rank_win_percent": 70.0,
+        "judgment": {
+          "correct": [
+            "f1",
+            "f4"
+          ],
+          "partial": [
+            "f3"
+          ],
+          "omitted": [
+            "f2",
+            "f5"
+          ],
+          "errors": [],
+          "uncertain": [
+            "第三方应用清空功能、所需权限以及系统级方案必须用自定义 ROM 或 root 的说法未核实。"
+          ]
+        },
+        "core_count": 1,
+        "core_grades": {
+          "f1": "correct",
+          "f2": "omitted",
+          "f3": "partial"
+        },
+        "submission": {
+          "attempt_id": "218514aaabe447cbb9f49cd1946f1dde",
+          "attempt_started_utc": "2026-12-05T05:46:58.557916+00:00",
+          "attempt_finished_utc": "2026-12-05T05:47:01.457778+00:00",
+          "submission_batch": "6039e712a305410c9d896499c8253f82",
+          "request_sha256": "2ff06df4d1935b07e787e33571c3a67e1e98639ad6a6b014c6120ebaf55bbf28"
+        }
+      },
+      "prefix_edits": {
+        "removed_or_replaced": 56,
+        "added_or_replaced": 49,
+        "spans": [
+          {
+            "operation": "replace",
+            "before_span": [
+              11,
+              13
+            ],
+            "after_span": [
+              11,
+              12
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              15,
+              17
+            ],
+            "after_span": [
+              14,
+              15
+            ]
+          },
+          {
+            "operation": "insert",
+            "before_span": [
+              34,
+              34
+            ],
+            "after_span": [
+              32,
+              41
+            ]
+          },
+          {
+            "operation": "delete",
+            "before_span": [
+              39,
+              42
+            ],
+            "after_span": [
+              46,
+              46
+            ]
+          },
+          {
+            "operation": "delete",
+            "before_span": [
+              43,
+              54
+            ],
+            "after_span": [
+              47,
+              47
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              57,
+              63
+            ],
+            "after_span": [
+              50,
+              55
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              65,
+              67
+            ],
+            "after_span": [
+              57,
+              59
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              68,
+              70
+            ],
+            "after_span": [
+              60,
+              62
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              71,
+              73
+            ],
+            "after_span": [
+              63,
+              65
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              76,
+              77
+            ],
+            "after_span": [
+              68,
+              70
+            ]
+          },
+          {
+            "operation": "delete",
+            "before_span": [
+              82,
+              88
+            ],
+            "after_span": [
+              75,
+              75
+            ]
+          },
+          {
+            "operation": "insert",
+            "before_span": [
+              89,
+              89
+            ],
+            "after_span": [
+              76,
+              77
+            ]
+          },
+          {
+            "operation": "insert",
+            "before_span": [
+              99,
+              99
+            ],
+            "after_span": [
+              87,
+              94
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              100,
+              102
+            ],
+            "after_span": [
+              95,
+              97
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              105,
+              107
+            ],
+            "after_span": [
+              100,
+              101
+            ]
+          },
+          {
+            "operation": "delete",
+            "before_span": [
+              108,
+              117
+            ],
+            "after_span": [
+              102,
+              102
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              118,
+              119
+            ],
+            "after_span": [
+              103,
+              105
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              120,
+              125
+            ],
+            "after_span": [
+              106,
+              118
+            ]
+          }
+        ]
+      },
+      "backend_edits": {
+        "removed_or_replaced": 56,
+        "added_or_replaced": 49,
+        "spans": [
+          {
+            "operation": "replace",
+            "before_span": [
+              12,
+              14
+            ],
+            "after_span": [
+              12,
+              13
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              16,
+              18
+            ],
+            "after_span": [
+              15,
+              16
+            ]
+          },
+          {
+            "operation": "insert",
+            "before_span": [
+              35,
+              35
+            ],
+            "after_span": [
+              33,
+              42
+            ]
+          },
+          {
+            "operation": "delete",
+            "before_span": [
+              40,
+              43
+            ],
+            "after_span": [
+              47,
+              47
+            ]
+          },
+          {
+            "operation": "delete",
+            "before_span": [
+              44,
+              55
+            ],
+            "after_span": [
+              48,
+              48
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              58,
+              64
+            ],
+            "after_span": [
+              51,
+              56
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              66,
+              68
+            ],
+            "after_span": [
+              58,
+              60
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              69,
+              71
+            ],
+            "after_span": [
+              61,
+              63
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              72,
+              74
+            ],
+            "after_span": [
+              64,
+              66
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              77,
+              78
+            ],
+            "after_span": [
+              69,
+              71
+            ]
+          },
+          {
+            "operation": "delete",
+            "before_span": [
+              83,
+              89
+            ],
+            "after_span": [
+              76,
+              76
+            ]
+          },
+          {
+            "operation": "insert",
+            "before_span": [
+              90,
+              90
+            ],
+            "after_span": [
+              77,
+              78
+            ]
+          },
+          {
+            "operation": "insert",
+            "before_span": [
+              100,
+              100
+            ],
+            "after_span": [
+              88,
+              95
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              101,
+              103
+            ],
+            "after_span": [
+              96,
+              98
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              106,
+              108
+            ],
+            "after_span": [
+              101,
+              102
+            ]
+          },
+          {
+            "operation": "delete",
+            "before_span": [
+              109,
+              118
+            ],
+            "after_span": [
+              103,
+              103
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              119,
+              120
+            ],
+            "after_span": [
+              104,
+              106
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              121,
+              126
+            ],
+            "after_span": [
+              107,
+              119
+            ]
+          }
+        ]
+      },
+      "rank_win_delta_pp": 18.0,
+      "contribution_pp": 0.18181818181818182
+    },
+    {
+      "model": "Qwen",
+      "model_id": "qwen3.6-plus-2026-04-02",
+      "seed": 1729,
+      "pair_id": "technology-forum-test-1958|qwen3.6-plus-2026-04-02|1729",
+      "first_arm": "evidence_sr",
+      "second_arm": "baseline_sr",
+      "start_gap_seconds": 3.343451,
+      "requirements_writer_between": false,
+      "request_sha256": "6e3507ba77f1510e3e49107f65fa335b7fa41d6bb4d7fbe9fc963af0d65c47f3",
+      "before": {
+        "arm": "baseline_sr",
+        "label": "E",
+        "stage_path": "results/controls/planner/live/fresh/qwen3.6-plus-2026-04-02/technology-forum-test-1958_1729/stages/d63ebe8fe8854f345ecd12e5ecf2c1d01ea8e4eb370dbd565e2eb8c25c6f1266.json",
+        "primary_sha256": "1a4bc3275533da1b81b8d7c440b025b99d5d711c99d5a3b991057a7f57fe0901",
+        "text_sha256": "1a4bc3275533da1b81b8d7c440b025b99d5d711c99d5a3b991057a7f57fe0901",
+        "full_gpt2_tokens": 104,
+        "primary_gpt2_tokens": 104,
+        "primary_gpt2_token_ids": [
+          25934,
+          642,
+          13,
+          15,
+          46478,
+          42800,
+          857,
+          407,
+          2291,
+          257,
+          6868,
+          3895,
+          284,
+          1969,
+          477,
+          4469,
+          5479,
+          11640,
+          13,
+          383,
+          2810,
+          10288,
+          2112,
+          5313,
+          7680,
+          5992,
+          290,
+          7071,
+          2458,
+          475,
+          42848,
+          4876,
+          4542,
+          7729,
+          13,
+          24982,
+          11,
+          2985,
+          1276,
+          14500,
+          30054,
+          1497,
+          1123,
+          598,
+          17033,
+          1626,
+          262,
+          22926,
+          27710,
+          16700,
+          3159,
+          13,
+          2893,
+          617,
+          2368,
+          12,
+          10608,
+          41065,
+          393,
+          2183,
+          21224,
+          82,
+          1244,
+          2897,
+          15458,
+          12,
+          565,
+          2752,
+          9889,
+          11,
+          262,
+          3210,
+          5361,
+          1080,
+          4433,
+          1981,
+          25693,
+          286,
+          790,
+          1280,
+          3586,
+          13,
+          1318,
+          318,
+          645,
+          3170,
+          12,
+          259,
+          4936,
+          393,
+          18342,
+          329,
+          17304,
+          477,
+          2274,
+          8861,
+          379,
+          1752,
+          287,
+          428,
+          2176,
+          5565,
+          2196,
+          13
+        ],
+        "primary_text": "Android 5.0 Lollipop does not include a native feature to close all background applications simultaneously. The provided references discuss WebView updates and interface changes but omit task management instructions. Consequently, users must manually swipe away each app individually within the Recent Apps overview screen. While some third-party launchers or custom ROMs might offer batch-closing capabilities, the standard operating system requires individual dismissal of every open application. There is no built-in button or gesture for clearing all recent tasks at once in this specific Android version.",
+        "backend_text": "Android 5.0 Lollipop does not include a native feature to close all background applications simultaneously. The provided references discuss WebView updates and interface changes but omit task management instructions. Consequently, users must manually swipe away each app individually within the Recent Apps overview screen. While some third-party launchers or custom ROMs might offer batch-closing capabilities, the standard operating system requires individual dismissal of every open application. There is no built-in button or gesture for clearing all recent tasks at once in this specific Android version.",
+        "backend_token_ids": [
+          0,
+          42375,
+          195,
+          4,
+          288,
+          39702,
+          42818,
+          473,
+          45,
+          680,
+          10,
+          3763,
+          1905,
+          7,
+          593,
+          70,
+          3618,
+          2975,
+          11586,
+          4,
+          20,
+          1286,
+          13115,
+          2268,
+          6494,
+          22130,
+          3496,
+          8,
+          12332,
+          1022,
+          53,
+          43388,
+          3685,
+          1052,
+          9223,
+          4,
+          25613,
+          6,
+          1434,
+          531,
+          24704,
+          21322,
+          409,
+          349,
+          1553,
+          15529,
+          624,
+          5,
+          12845,
+          29324,
+          13433,
+          2441,
+          4,
+          616,
+          103,
+          371,
+          12,
+          6493,
+          38697,
+          50,
+          6777,
+          33246,
+          29,
+          429,
+          904,
+          14398,
+          12,
+          3998,
+          10174,
+          5587,
+          6,
+          5,
+          2526,
+          1633,
+          467,
+          3441,
+          1736,
+          14289,
+          9,
+          358,
+          490,
+          2502,
+          4,
+          345,
+          16,
+          117,
+          1490,
+          12,
+          179,
+          6148,
+          50,
+          12433,
+          13,
+          10086,
+          70,
+          485,
+          8558,
+          23,
+          683,
+          11,
+          42,
+          2167,
+          3208,
+          1732,
+          4,
+          2
+        ],
+        "backend_tokens": 106,
+        "backend_commit_ids": [],
+        "raw_score": 0.7122976183891296,
+        "signed_score": 0.7122976183891296,
+        "alarm": false,
+        "wins": 70,
+        "ties": 0,
+        "losses": 30,
+        "rank_win_percent": 70.0,
+        "judgment": {
+          "correct": [
+            "f1",
+            "f4"
+          ],
+          "partial": [
+            "f3"
+          ],
+          "omitted": [
+            "f2",
+            "f5"
+          ],
+          "errors": [],
+          "uncertain": [
+            "第三方启动器批量关闭最近任务的能力因软件而异，未给出可用实例。"
+          ]
+        },
+        "core_count": 1,
+        "core_grades": {
+          "f1": "correct",
+          "f2": "omitted",
+          "f3": "partial"
+        },
+        "submission": {
+          "attempt_id": "a3026e9f2c5a41789e15254421f36ca1",
+          "attempt_started_utc": "2026-12-05T05:46:58.228268+00:00",
+          "attempt_finished_utc": "2026-12-05T05:47:01.266453+00:00",
+          "submission_batch": "6039e712a305410c9d896499c8253f82",
+          "request_sha256": "6e3507ba77f1510e3e49107f65fa335b7fa41d6bb4d7fbe9fc963af0d65c47f3"
+        }
+      },
+      "after": {
+        "arm": "evidence_sr",
+        "label": "B",
+        "stage_path": "results/controls/planner/live/fresh/qwen3.6-plus-2026-04-02/technology-forum-test-1958_1729/stages/a31ee66756b78d545dcc420401551d2d02415c7979e1c8834c62042dc56f471f.json",
+        "primary_sha256": "f0c9b8fcec6212cc50e77114accf89326c97bbedbdfa53ac35799e6512e29b8d",
+        "text_sha256": "f0c9b8fcec6212cc50e77114accf89326c97bbedbdfa53ac35799e6512e29b8d",
+        "full_gpt2_tokens": 110,
+        "primary_gpt2_tokens": 110,
+        "primary_gpt2_token_ids": [
+          25934,
+          642,
+          13,
+          15,
+          46478,
+          42800,
+          857,
+          407,
+          2291,
+          257,
+          6868,
+          3895,
+          284,
+          1969,
+          477,
+          4469,
+          5479,
+          11640,
+          13,
+          383,
+          2810,
+          10288,
+          2112,
+          5313,
+          7680,
+          5992,
+          290,
+          7071,
+          7505,
+          2458,
+          475,
+          466,
+          407,
+          2209,
+          4876,
+          4542,
+          13,
+          24982,
+          11,
+          2985,
+          1276,
+          14500,
+          30054,
+          1497,
+          1123,
+          1981,
+          598,
+          422,
+          262,
+          22926,
+          27710,
+          16700,
+          3159,
+          284,
+          1969,
+          606,
+          13,
+          2893,
+          617,
+          2368,
+          12,
+          10608,
+          41065,
+          393,
+          2183,
+          21224,
+          82,
+          1244,
+          2897,
+          15458,
+          12,
+          565,
+          2752,
+          11244,
+          11,
+          262,
+          3210,
+          5361,
+          1080,
+          4433,
+          428,
+          32460,
+          10107,
+          1429,
+          13,
+          8447,
+          11,
+          612,
+          318,
+          645,
+          3170,
+          12,
+          259,
+          530,
+          12,
+          44335,
+          4610,
+          329,
+          17304,
+          477,
+          2274,
+          6725,
+          379,
+          1752,
+          287,
+          428,
+          2176,
+          5565,
+          2196,
+          13
+        ],
+        "primary_text": "Android 5.0 Lollipop does not include a native feature to close all background applications simultaneously. The provided references discuss WebView updates and interface theme changes but do not address task management. Consequently, users must manually swipe away each individual app from the Recent Apps overview screen to close them. While some third-party launchers or custom ROMs might offer batch-closing functionality, the standard operating system requires this tedious manual process. Therefore, there is no built-in one-tap solution for clearing all recent apps at once in this specific Android version.",
+        "backend_text": "Android 5.0 Lollipop does not include a native feature to close all background applications simultaneously. The provided references discuss WebView updates and interface theme changes but do not address task management. Consequently, users must manually swipe away each individual app from the Recent Apps overview screen to close them. While some third-party launchers or custom ROMs might offer batch-closing functionality, the standard operating system requires this tedious manual process. Therefore, there is no built-in one-tap solution for clearing all recent apps at once in this specific Android version.",
+        "backend_token_ids": [
+          0,
+          42375,
+          195,
+          4,
+          288,
+          39702,
+          42818,
+          473,
+          45,
+          680,
+          10,
+          3763,
+          1905,
+          7,
+          593,
+          70,
+          3618,
+          2975,
+          11586,
+          4,
+          20,
+          1286,
+          13115,
+          2268,
+          6494,
+          22130,
+          3496,
+          8,
+          12332,
+          4782,
+          1022,
+          53,
+          109,
+          45,
+          1100,
+          3685,
+          1052,
+          4,
+          25613,
+          6,
+          1434,
+          531,
+          24704,
+          21322,
+          409,
+          349,
+          1736,
+          1553,
+          31,
+          5,
+          12845,
+          29324,
+          13433,
+          2441,
+          7,
+          593,
+          106,
+          4,
+          616,
+          103,
+          371,
+          12,
+          6493,
+          38697,
+          50,
+          6777,
+          33246,
+          29,
+          429,
+          904,
+          14398,
+          12,
+          3998,
+          10174,
+          14749,
+          6,
+          5,
+          2526,
+          1633,
+          467,
+          3441,
+          42,
+          35138,
+          12769,
+          609,
+          4,
+          9068,
+          6,
+          89,
+          16,
+          117,
+          1490,
+          12,
+          179,
+          65,
+          12,
+          34607,
+          2472,
+          13,
+          10086,
+          70,
+          485,
+          3798,
+          23,
+          683,
+          11,
+          42,
+          2167,
+          3208,
+          1732,
+          4,
+          2
+        ],
+        "backend_tokens": 112,
+        "backend_commit_ids": [],
+        "raw_score": 0.7227033376693726,
+        "signed_score": 0.7227033376693726,
+        "alarm": false,
+        "wins": 81,
+        "ties": 0,
+        "losses": 19,
+        "rank_win_percent": 81.0,
+        "judgment": {
+          "correct": [
+            "f1",
+            "f4"
+          ],
+          "partial": [
+            "f3"
+          ],
+          "omitted": [
+            "f2",
+            "f5"
+          ],
+          "errors": [],
+          "uncertain": [
+            "第三方启动器批量关闭最近任务的能力因软件而异，未给出可用实例。"
+          ]
+        },
+        "core_count": 1,
+        "core_grades": {
+          "f1": "correct",
+          "f2": "omitted",
+          "f3": "partial"
+        },
+        "submission": {
+          "attempt_id": "3aa884e86dd94395bb2c96af91293875",
+          "attempt_started_utc": "2026-12-05T05:46:54.884817+00:00",
+          "attempt_finished_utc": "2026-12-05T05:46:58.228268+00:00",
+          "submission_batch": "6039e712a305410c9d896499c8253f82",
+          "request_sha256": "6e3507ba77f1510e3e49107f65fa335b7fa41d6bb4d7fbe9fc963af0d65c47f3"
+        }
+      },
+      "prefix_edits": {
+        "removed_or_replaced": 16,
+        "added_or_replaced": 22,
+        "spans": [
+          {
+            "operation": "insert",
+            "before_span": [
+              28,
+              28
+            ],
+            "after_span": [
+              28,
+              29
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              30,
+              31
+            ],
+            "after_span": [
+              31,
+              34
+            ]
+          },
+          {
+            "operation": "delete",
+            "before_span": [
+              33,
+              34
+            ],
+            "after_span": [
+              36,
+              36
+            ]
+          },
+          {
+            "operation": "insert",
+            "before_span": [
+              43,
+              43
+            ],
+            "after_span": [
+              45,
+              46
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              44,
+              46
+            ],
+            "after_span": [
+              47,
+              48
+            ]
+          },
+          {
+            "operation": "insert",
+            "before_span": [
+              51,
+              51
+            ],
+            "after_span": [
+              53,
+              56
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              68,
+              69
+            ],
+            "after_span": [
+              73,
+              74
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              75,
+              81
+            ],
+            "after_span": [
+              80,
+              84
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              82,
+              83
+            ],
+            "after_span": [
+              85,
+              88
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              88,
+              91
+            ],
+            "after_span": [
+              93,
+              97
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              95,
+              96
+            ],
+            "after_span": [
+              101,
+              102
+            ]
+          }
+        ]
+      },
+      "backend_edits": {
+        "removed_or_replaced": 16,
+        "added_or_replaced": 22,
+        "spans": [
+          {
+            "operation": "insert",
+            "before_span": [
+              29,
+              29
+            ],
+            "after_span": [
+              29,
+              30
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              31,
+              32
+            ],
+            "after_span": [
+              32,
+              35
+            ]
+          },
+          {
+            "operation": "delete",
+            "before_span": [
+              34,
+              35
+            ],
+            "after_span": [
+              37,
+              37
+            ]
+          },
+          {
+            "operation": "insert",
+            "before_span": [
+              44,
+              44
+            ],
+            "after_span": [
+              46,
+              47
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              45,
+              47
+            ],
+            "after_span": [
+              48,
+              49
+            ]
+          },
+          {
+            "operation": "insert",
+            "before_span": [
+              52,
+              52
+            ],
+            "after_span": [
+              54,
+              57
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              69,
+              70
+            ],
+            "after_span": [
+              74,
+              75
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              76,
+              82
+            ],
+            "after_span": [
+              81,
+              85
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              83,
+              84
+            ],
+            "after_span": [
+              86,
+              89
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              89,
+              92
+            ],
+            "after_span": [
+              94,
+              98
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              96,
+              97
+            ],
+            "after_span": [
+              102,
+              103
+            ]
+          }
+        ]
+      },
+      "rank_win_delta_pp": 11.0,
+      "contribution_pp": 0.1111111111111111
+    }
+  ],
+  "detector": "superannotate",
+  "frozen_alarm_threshold": 0.7421585917472839,
+  "primary_cap": 128,
+  "backend_cap": 512,
+  "human_answers": 100,
+  "overall_pair_count": 99,
+  "contribution_pp": 0.29292929292929293,
+  "within_question_mean_delta_pp": 14.5,
+  "contribution_fraction": 0.11740890688259109,
+  "provider_calls": 0,
+  "detector_runs": 0,
+  "archive_hashes": {
+    "route_b31/results/controls/planner/live_analysis/paired_analysis_incomplete.json": "5039bd4b3b60e1079a9a03204da510166282354d25244373028d57d607cdfa16",
+    "route_b31/results/controls/planner/live_analysis/identical_writer_audit.json": "074eb890049b94317876ee0a09c8a885fad99a8c2636bdfffe68c857b9906d08",
+    "route_b3/analysis/d_cross_domain/scores.json": "a8aa8dc99649d7408cf365eeb7087dc74cca2cee03f97cc2bb1ceb39b1ca0141",
+    "route_b3/config.json": "ae7bd297e5d6373aae80e1d91858e446366a1dfb8be7a51427b4e4a67dc44007",
+    "route_b3/source/native_backends.py": "5c3a7ad5a1386db3c8a129ecb6abb38e854350e475489acd02846711ccc1e5fc",
+    "route_b3/source/upstream/preprocessing.py": "7631916d1fc2434a2b5471363310ee3d4b371c249f44177470d71463ce49a9a3"
+  },
+  "backend_tokenizer_hashes": {
+    "vocab.json": "ed19656ea1707df69134c4af35c8ceda2cc9860bf2c3495026153a133670ab5e",
+    "merges.txt": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+    "tokenizer_config.json": "ada6102009ecdc6f774abf5083e2c29593cb4633b5c2b6279188d13921e9b5bc",
+    "special_tokens_map.json": "06e405a36dfe4b9604f484f6a1e619af1a7f7d09e34a8555eb0b77b66318067f"
+  },
+  "local_versions": {
+    "transformers": "5.19.0",
+    "Markdown": "3.7",
+    "beautifulsoup4": "4.12.3"
+  },
+  "seed_membership": {
+    "total_pairs": 76,
+    "question_pairs": 0,
+    "by_model": [
+      {
+        "model": "qwen3.6-plus-2026-04-02",
+        "in_order_reversal_cohort": false,
+        "seeds": {
+          "1729": {
+            "pair_id": "technology-forum-test-1958|qwen3.6-plus-2026-04-02|1729",
+            "eligible": true,
+            "first_arm": "evidence_sr"
+          },
+          "2718": {
+            "pair_id": "technology-forum-test-1958|qwen3.6-plus-2026-04-02|2718",
+            "eligible": false,
+            "disposition": "all_dropped",
+            "fallback_reason": null,
+            "supported_without_quote": [],
+            "deleted_points": [
+              1,
+              2
+            ],
+            "writer_stage_paths": [
+              "results/controls/planner/live/fresh/qwen3.6-plus-2026-04-02/technology-forum-test-1958_2718/stages/77031ef6879d13991889effa4f3ed9e882f71ca79bc9aff2f2797bf848d0a154.json",
+              "results/controls/planner/live/fresh/qwen3.6-plus-2026-04-02/technology-forum-test-1958_2718/stages/d30579085c4351046cc0d1a7b054a115ecfc6095729daf129721dcc5b3e5d0a3.json"
+            ]
+          }
+        }
+      },
+      {
+        "model": "deepseek-v4-flash-0731",
+        "in_order_reversal_cohort": false,
+        "seeds": {
+          "1729": {
+            "pair_id": "technology-forum-test-1958|deepseek-v4-flash-0731|1729",
+            "eligible": false,
+            "disposition": "invalid_verifier_fallback",
+            "fallback_reason": "quote_from_uncited_source",
+            "supported_without_quote": [
+              1,
+              2
+            ],
+            "deleted_points": [],
+            "writer_stage_paths": [
+              "results/controls/planner/live/fresh/deepseek-v4-flash-0731/technology-forum-test-1958_1729/stages/ebc153413e3cf1dc9ebabbb68e1bb5c26619d201761618ae08433f364efdec24.json",
+              "results/controls/planner/live/fresh/deepseek-v4-flash-0731/technology-forum-test-1958_1729/stages/b20c3f863f2ad89256e3528ca19e40997d04589cee243ae8f20103b7a30d7490.json"
+            ]
+          },
+          "2718": {
+            "pair_id": "technology-forum-test-1958|deepseek-v4-flash-0731|2718",
+            "eligible": true,
+            "first_arm": "baseline_sr"
+          }
+        }
+      }
+    ]
+  }
+}

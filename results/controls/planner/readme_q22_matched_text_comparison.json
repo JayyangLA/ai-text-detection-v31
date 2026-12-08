@@ -1,0 +1,1060 @@
+{
+  "question": "22",
+  "question_text": "how to close all background apps at once in android 5.0 (lollipop)?",
+  "model": "Qwen and DeepSeek",
+  "detector": "superannotate",
+  "scoring_view": "primary",
+  "gpt2_token_cap": 128,
+  "tokenizer_sha256": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6",
+  "source_pair_sha256": "5039bd4b3b60e1079a9a03204da510166282354d25244373028d57d607cdfa16",
+  "source_identical_writer_sha256": "074eb890049b94317876ee0a09c8a885fad99a8c2636bdfffe68c857b9906d08",
+  "archive_hashes": {
+    "route_b31/results/controls/planner/live_analysis/paired_analysis_incomplete.json": "5039bd4b3b60e1079a9a03204da510166282354d25244373028d57d607cdfa16",
+    "route_b31/results/controls/planner/live_analysis/evidence_decomposition.json": "1e37a623b70b79e2cbb8ea746e231064bdd9472183261d6201d976c42229a2aa",
+    "route_b31/results/controls/planner/live_analysis/generation_verification.json": "1f54d40ab9881d4979d3b73cfe3703725efcb17b13c79d64f44f5029ea0d2957",
+    "route_b3/formal/module_transfer_40/data/design.json": "60fb61c851d35769d3604210dd994b2ebc962d451c4bbe8fef46cd9ad2c92a9e",
+    "route_b3/analysis/d_cross_domain/scores.json": "a8aa8dc99649d7408cf365eeb7087dc74cca2cee03f97cc2bb1ceb39b1ca0141"
+  },
+  "human_answers": 100,
+  "human_scores_sha256": "a8aa8dc99649d7408cf365eeb7087dc74cca2cee03f97cc2bb1ceb39b1ca0141",
+  "blind_review_scope": "full draft",
+  "facts": [
+    {
+      "id": "f1",
+      "claim": "Stock Android 5.0 Lollipop does not offer a one-tap Clear All action in Recents.",
+      "kind": "core"
+    },
+    {
+      "id": "f2",
+      "claim": "Routine bulk closing is generally unnecessary or discouraged because Android manages memory.",
+      "kind": "core"
+    },
+    {
+      "id": "f3",
+      "claim": "Some ROM/skin variants offer a Close All or X action: CM12 or HTC One M7 Sense 6 (with the task view switched to grid where applicable).",
+      "kind": "core"
+    },
+    {
+      "id": "f4",
+      "claim": "On stock 5.0, individual Recents cards can be swiped away instead.",
+      "kind": "supplement"
+    },
+    {
+      "id": "f5",
+      "claim": "Dismissing Recents tasks does not in general guarantee that every background service or process stops.",
+      "kind": "supplement"
+    }
+  ],
+  "diff_method": "SequenceMatcher across GPT-2 token IDs in the scored views; token and byte positions zero-based half-open; highlights include any character touched by a changed token byte",
+  "provider_calls": 0,
+  "detector_runs": 0,
+  "pairs": [
+    {
+      "model": "Qwen",
+      "model_id": "qwen3.6-plus-2026-04-02",
+      "seed": 1729,
+      "checked_minus_original_rank_win_pp": 11.0,
+      "arms": [
+        {
+          "arm": "evidence_sr",
+          "arm_label": "Checked arm",
+          "order": 1,
+          "submitted_at_utc": "2026-12-05T05:46:54.884817+00:00",
+          "raw_superannotate": 0.7227033376693726,
+          "rank_win_percent": 81.0,
+          "wins": 81,
+          "ties": 0,
+          "losses": 19,
+          "full_gpt2_tokens": 110,
+          "scored_gpt2_tokens": 110,
+          "primary_text": "Android 5.0 Lollipop does not include a native feature to close all background applications simultaneously. The provided references discuss WebView updates and interface theme changes but do not address task management. Consequently, users must manually swipe away each individual app from the Recent Apps overview screen to close them. While some third-party launchers or custom ROMs might offer batch-closing functionality, the standard operating system requires this tedious manual process. Therefore, there is no built-in one-tap solution for clearing all recent apps at once in this specific Android version.",
+          "primary_sha256": "f0c9b8fcec6212cc50e77114accf89326c97bbedbdfa53ac35799e6512e29b8d",
+          "excluded_suffix": "",
+          "core_fact_grades": {
+            "correct": [
+              "f1"
+            ],
+            "partial": [
+              "f3"
+            ],
+            "omitted": [
+              "f2"
+            ]
+          },
+          "confirmed_errors": [],
+          "blind_review_scope": "full draft",
+          "stage_path": "results/controls/planner/live/fresh/qwen3.6-plus-2026-04-02/technology-forum-test-1958_1729/stages/a31ee66756b78d545dcc420401551d2d02415c7979e1c8834c62042dc56f471f.json",
+          "fragments": [
+            {
+              "text": "Android 5.0 Lollipop does not include a native feature to close all background applications simultaneously. The provided references discuss WebView updates and interface",
+              "changed": false
+            },
+            {
+              "text": " theme",
+              "changed": true
+            },
+            {
+              "text": " changes but",
+              "changed": false
+            },
+            {
+              "text": " do not address",
+              "changed": true
+            },
+            {
+              "text": " task management. Consequently, users must manually swipe away each",
+              "changed": false
+            },
+            {
+              "text": " individual",
+              "changed": true
+            },
+            {
+              "text": " app",
+              "changed": false
+            },
+            {
+              "text": " from",
+              "changed": true
+            },
+            {
+              "text": " the Recent Apps overview screen",
+              "changed": false
+            },
+            {
+              "text": " to close them",
+              "changed": true
+            },
+            {
+              "text": ". While some third-party launchers or custom ROMs might offer batch-closing",
+              "changed": false
+            },
+            {
+              "text": " functionality",
+              "changed": true
+            },
+            {
+              "text": ", the standard operating system requires",
+              "changed": false
+            },
+            {
+              "text": " this tedious manual process",
+              "changed": true
+            },
+            {
+              "text": ".",
+              "changed": false
+            },
+            {
+              "text": " Therefore, there",
+              "changed": true
+            },
+            {
+              "text": " is no built-in",
+              "changed": false
+            },
+            {
+              "text": " one-tap solution",
+              "changed": true
+            },
+            {
+              "text": " for clearing all recent",
+              "changed": false
+            },
+            {
+              "text": " apps",
+              "changed": true
+            },
+            {
+              "text": " at once in this specific Android version.",
+              "changed": false
+            }
+          ]
+        },
+        {
+          "arm": "baseline_sr",
+          "arm_label": "Original SR",
+          "order": 2,
+          "submitted_at_utc": "2026-12-05T05:46:58.228268+00:00",
+          "raw_superannotate": 0.7122976183891296,
+          "rank_win_percent": 70.0,
+          "wins": 70,
+          "ties": 0,
+          "losses": 30,
+          "full_gpt2_tokens": 104,
+          "scored_gpt2_tokens": 104,
+          "primary_text": "Android 5.0 Lollipop does not include a native feature to close all background applications simultaneously. The provided references discuss WebView updates and interface changes but omit task management instructions. Consequently, users must manually swipe away each app individually within the Recent Apps overview screen. While some third-party launchers or custom ROMs might offer batch-closing capabilities, the standard operating system requires individual dismissal of every open application. There is no built-in button or gesture for clearing all recent tasks at once in this specific Android version.",
+          "primary_sha256": "1a4bc3275533da1b81b8d7c440b025b99d5d711c99d5a3b991057a7f57fe0901",
+          "excluded_suffix": "",
+          "core_fact_grades": {
+            "correct": [
+              "f1"
+            ],
+            "partial": [
+              "f3"
+            ],
+            "omitted": [
+              "f2"
+            ]
+          },
+          "confirmed_errors": [],
+          "blind_review_scope": "full draft",
+          "stage_path": "results/controls/planner/live/fresh/qwen3.6-plus-2026-04-02/technology-forum-test-1958_1729/stages/d63ebe8fe8854f345ecd12e5ecf2c1d01ea8e4eb370dbd565e2eb8c25c6f1266.json",
+          "fragments": [
+            {
+              "text": "Android 5.0 Lollipop does not include a native feature to close all background applications simultaneously. The provided references discuss WebView updates and interface changes but",
+              "changed": false
+            },
+            {
+              "text": " omit",
+              "changed": true
+            },
+            {
+              "text": " task management",
+              "changed": false
+            },
+            {
+              "text": " instructions",
+              "changed": true
+            },
+            {
+              "text": ". Consequently, users must manually swipe away each app",
+              "changed": false
+            },
+            {
+              "text": " individually within",
+              "changed": true
+            },
+            {
+              "text": " the Recent Apps overview screen. While some third-party launchers or custom ROMs might offer batch-closing",
+              "changed": false
+            },
+            {
+              "text": " capabilities",
+              "changed": true
+            },
+            {
+              "text": ", the standard operating system requires",
+              "changed": false
+            },
+            {
+              "text": " individual dismissal of every open application",
+              "changed": true
+            },
+            {
+              "text": ".",
+              "changed": false
+            },
+            {
+              "text": " There",
+              "changed": true
+            },
+            {
+              "text": " is no built-in",
+              "changed": false
+            },
+            {
+              "text": " button or gesture",
+              "changed": true
+            },
+            {
+              "text": " for clearing all recent",
+              "changed": false
+            },
+            {
+              "text": " tasks",
+              "changed": true
+            },
+            {
+              "text": " at once in this specific Android version.",
+              "changed": false
+            }
+          ]
+        }
+      ],
+      "edits": [
+        {
+          "op": "delete",
+          "first": {
+            "token_start": 28,
+            "token_end": 29,
+            "byte_start": 169,
+            "byte_end": 175
+          },
+          "second": {
+            "token_start": 28,
+            "token_end": 28,
+            "byte_start": 169,
+            "byte_end": 169
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 31,
+            "token_end": 34,
+            "byte_start": 187,
+            "byte_end": 202
+          },
+          "second": {
+            "token_start": 30,
+            "token_end": 31,
+            "byte_start": 181,
+            "byte_end": 186
+          }
+        },
+        {
+          "op": "insert",
+          "first": {
+            "token_start": 36,
+            "token_end": 36,
+            "byte_start": 218,
+            "byte_end": 218
+          },
+          "second": {
+            "token_start": 33,
+            "token_end": 34,
+            "byte_start": 202,
+            "byte_end": 215
+          }
+        },
+        {
+          "op": "delete",
+          "first": {
+            "token_start": 45,
+            "token_end": 46,
+            "byte_start": 269,
+            "byte_end": 280
+          },
+          "second": {
+            "token_start": 43,
+            "token_end": 43,
+            "byte_start": 266,
+            "byte_end": 266
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 47,
+            "token_end": 48,
+            "byte_start": 284,
+            "byte_end": 289
+          },
+          "second": {
+            "token_start": 44,
+            "token_end": 46,
+            "byte_start": 270,
+            "byte_end": 290
+          }
+        },
+        {
+          "op": "delete",
+          "first": {
+            "token_start": 53,
+            "token_end": 56,
+            "byte_start": 321,
+            "byte_end": 335
+          },
+          "second": {
+            "token_start": 51,
+            "token_end": 51,
+            "byte_start": 322,
+            "byte_end": 322
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 73,
+            "token_end": 74,
+            "byte_start": 410,
+            "byte_end": 424
+          },
+          "second": {
+            "token_start": 68,
+            "token_end": 69,
+            "byte_start": 397,
+            "byte_end": 410
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 80,
+            "token_end": 84,
+            "byte_start": 464,
+            "byte_end": 492
+          },
+          "second": {
+            "token_start": 75,
+            "token_end": 81,
+            "byte_start": 450,
+            "byte_end": 497
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 85,
+            "token_end": 88,
+            "byte_start": 493,
+            "byte_end": 510
+          },
+          "second": {
+            "token_start": 82,
+            "token_end": 83,
+            "byte_start": 498,
+            "byte_end": 504
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 93,
+            "token_end": 97,
+            "byte_start": 525,
+            "byte_end": 542
+          },
+          "second": {
+            "token_start": 88,
+            "token_end": 91,
+            "byte_start": 519,
+            "byte_end": 537
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 101,
+            "token_end": 102,
+            "byte_start": 566,
+            "byte_end": 571
+          },
+          "second": {
+            "token_start": 95,
+            "token_end": 96,
+            "byte_start": 561,
+            "byte_end": 567
+          }
+        }
+      ]
+    },
+    {
+      "model": "DeepSeek",
+      "model_id": "deepseek-v4-flash-0731",
+      "seed": 2718,
+      "checked_minus_original_rank_win_pp": 18.0,
+      "arms": [
+        {
+          "arm": "baseline_sr",
+          "arm_label": "Original SR",
+          "order": 1,
+          "submitted_at_utc": "2026-12-05T05:46:55.051485+00:00",
+          "raw_superannotate": 0.6592242121696472,
+          "rank_win_percent": 52.0,
+          "wins": 52,
+          "ties": 0,
+          "losses": 48,
+          "full_gpt2_tokens": 126,
+          "scored_gpt2_tokens": 126,
+          "primary_text": "Android 5.0 Lollipop lacks a built-in “close all” button in the Recents screen, so you must swipe each app card away individually. Third-party launchers or task-killer apps (e.g., Greenify, Clean Master) may offer a one-tap close-all, but they often require Accessibility or Usage Access permissions, and effectiveness varies. The referenced passages do not address app closing, only WebView updates, API levels, and launcher themes. No official system-wide shortcut exists, so manual swiping remains the standard method unless you install a compatible third-party tool.",
+          "primary_sha256": "95acc7b4382dfae007db366e4b8db650639bf9f6b3d44979dc42d9db85aad24d",
+          "excluded_suffix": "",
+          "core_fact_grades": {
+            "correct": [
+              "f1"
+            ],
+            "partial": [],
+            "omitted": [
+              "f2",
+              "f3"
+            ]
+          },
+          "confirmed_errors": [],
+          "blind_review_scope": "full draft",
+          "stage_path": "results/controls/planner/live/fresh/deepseek-v4-flash-0731/technology-forum-test-1958_2718/stages/9bbfc3438a499b80502e1a4ec4fe0370a5d5a15d79230602e94ee40b3136434d.json",
+          "fragments": [
+            {
+              "text": "Android 5.0 Lollipop lacks a built-in",
+              "changed": false
+            },
+            {
+              "text": " “",
+              "changed": true
+            },
+            {
+              "text": "close all",
+              "changed": false
+            },
+            {
+              "text": "”",
+              "changed": true
+            },
+            {
+              "text": " button in the Recents screen, so you must swipe each app card away individually. Third-party launchers or",
+              "changed": false
+            },
+            {
+              "text": " task-killer",
+              "changed": true
+            },
+            {
+              "text": " apps",
+              "changed": false
+            },
+            {
+              "text": " (e.g., Greenify, Clean Master)",
+              "changed": true
+            },
+            {
+              "text": " may offer a",
+              "changed": false
+            },
+            {
+              "text": " one-tap close-all",
+              "changed": true
+            },
+            {
+              "text": ", but",
+              "changed": false
+            },
+            {
+              "text": " they often",
+              "changed": true
+            },
+            {
+              "text": " require",
+              "changed": false
+            },
+            {
+              "text": " Accessibility",
+              "changed": true
+            },
+            {
+              "text": " or",
+              "changed": false
+            },
+            {
+              "text": " Usage Access",
+              "changed": true
+            },
+            {
+              "text": " permissions, and",
+              "changed": false
+            },
+            {
+              "text": " effectiveness",
+              "changed": true
+            },
+            {
+              "text": " varies. The referenced passages",
+              "changed": false
+            },
+            {
+              "text": " do not address app closing,",
+              "changed": true
+            },
+            {
+              "text": " only WebView updates, API levels, and launcher themes.",
+              "changed": false
+            },
+            {
+              "text": " No official",
+              "changed": true
+            },
+            {
+              "text": " system-wide",
+              "changed": false
+            },
+            {
+              "text": " shortcut exists",
+              "changed": true
+            },
+            {
+              "text": ",",
+              "changed": false
+            },
+            {
+              "text": " so manual swiping remains the standard method unless",
+              "changed": true
+            },
+            {
+              "text": " you",
+              "changed": false
+            },
+            {
+              "text": " install",
+              "changed": true
+            },
+            {
+              "text": " a",
+              "changed": false
+            },
+            {
+              "text": " compatible third-party tool",
+              "changed": true
+            },
+            {
+              "text": ".",
+              "changed": false
+            }
+          ]
+        },
+        {
+          "arm": "evidence_sr",
+          "arm_label": "Checked arm",
+          "order": 2,
+          "submitted_at_utc": "2026-12-05T05:46:58.557916+00:00",
+          "raw_superannotate": 0.712242841720581,
+          "rank_win_percent": 70.0,
+          "wins": 70,
+          "ties": 0,
+          "losses": 30,
+          "full_gpt2_tokens": 119,
+          "scored_gpt2_tokens": 119,
+          "primary_text": "Android 5.0 Lollipop lacks a built-in \"close all\" button in the Recents screen, so you must swipe each app card away individually. There is no native one-tap option. Third-party launchers or apps may offer a \"close all\" shortcut, but these typically require enabling accessibility or usage access permissions, and their reliability varies. The referenced passages only discuss WebView updates, API levels, and launcher themes—they do not cover app management. For a system-wide solution, you would need a custom ROM or root, which is not recommended for most users.",
+          "primary_sha256": "30a2f08ace49432b7eb5bbc3507f204570757f03638a1ed974dbf28d117eb912",
+          "excluded_suffix": "",
+          "core_fact_grades": {
+            "correct": [
+              "f1"
+            ],
+            "partial": [
+              "f3"
+            ],
+            "omitted": [
+              "f2"
+            ]
+          },
+          "confirmed_errors": [],
+          "blind_review_scope": "full draft",
+          "stage_path": "results/controls/planner/live/fresh/deepseek-v4-flash-0731/technology-forum-test-1958_2718/stages/ae9277956e0fbead64c63c461d93759dfdcb2eeb1c42927a8d60cb0539d30fab.json",
+          "fragments": [
+            {
+              "text": "Android 5.0 Lollipop lacks a built-in",
+              "changed": false
+            },
+            {
+              "text": " \"",
+              "changed": true
+            },
+            {
+              "text": "close all",
+              "changed": false
+            },
+            {
+              "text": "\"",
+              "changed": true
+            },
+            {
+              "text": " button in the Recents screen, so you must swipe each app card away individually.",
+              "changed": false
+            },
+            {
+              "text": " There is no native one-tap option.",
+              "changed": true
+            },
+            {
+              "text": " Third-party launchers or apps may offer a",
+              "changed": false
+            },
+            {
+              "text": " \"close all\" shortcut",
+              "changed": true
+            },
+            {
+              "text": ", but",
+              "changed": false
+            },
+            {
+              "text": " these typically",
+              "changed": true
+            },
+            {
+              "text": " require",
+              "changed": false
+            },
+            {
+              "text": " enabling accessibility",
+              "changed": true
+            },
+            {
+              "text": " or",
+              "changed": false
+            },
+            {
+              "text": " usage access",
+              "changed": true
+            },
+            {
+              "text": " permissions, and",
+              "changed": false
+            },
+            {
+              "text": " their reliability",
+              "changed": true
+            },
+            {
+              "text": " varies. The referenced passages only",
+              "changed": false
+            },
+            {
+              "text": " discuss",
+              "changed": true
+            },
+            {
+              "text": " WebView updates, API levels, and launcher themes",
+              "changed": false
+            },
+            {
+              "text": "—they do not cover app management",
+              "changed": true
+            },
+            {
+              "text": ".",
+              "changed": false
+            },
+            {
+              "text": " For a",
+              "changed": true
+            },
+            {
+              "text": " system-wide",
+              "changed": false
+            },
+            {
+              "text": " solution",
+              "changed": true
+            },
+            {
+              "text": ", you",
+              "changed": false
+            },
+            {
+              "text": " would need",
+              "changed": true
+            },
+            {
+              "text": " a",
+              "changed": false
+            },
+            {
+              "text": " custom ROM or root, which is not recommended for most users",
+              "changed": true
+            },
+            {
+              "text": ".",
+              "changed": false
+            }
+          ]
+        }
+      ],
+      "edits": [
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 11,
+            "token_end": 13,
+            "byte_start": 37,
+            "byte_end": 41
+          },
+          "second": {
+            "token_start": 11,
+            "token_end": 12,
+            "byte_start": 37,
+            "byte_end": 39
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 15,
+            "token_end": 17,
+            "byte_start": 50,
+            "byte_end": 53
+          },
+          "second": {
+            "token_start": 14,
+            "token_end": 15,
+            "byte_start": 48,
+            "byte_end": 49
+          }
+        },
+        {
+          "op": "insert",
+          "first": {
+            "token_start": 34,
+            "token_end": 34,
+            "byte_start": 134,
+            "byte_end": 134
+          },
+          "second": {
+            "token_start": 32,
+            "token_end": 41,
+            "byte_start": 130,
+            "byte_end": 165
+          }
+        },
+        {
+          "op": "delete",
+          "first": {
+            "token_start": 39,
+            "token_end": 42,
+            "byte_start": 159,
+            "byte_end": 171
+          },
+          "second": {
+            "token_start": 46,
+            "token_end": 46,
+            "byte_start": 190,
+            "byte_end": 190
+          }
+        },
+        {
+          "op": "delete",
+          "first": {
+            "token_start": 43,
+            "token_end": 54,
+            "byte_start": 176,
+            "byte_end": 207
+          },
+          "second": {
+            "token_start": 47,
+            "token_end": 47,
+            "byte_start": 195,
+            "byte_end": 195
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 57,
+            "token_end": 63,
+            "byte_start": 219,
+            "byte_end": 237
+          },
+          "second": {
+            "token_start": 50,
+            "token_end": 55,
+            "byte_start": 207,
+            "byte_end": 228
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 65,
+            "token_end": 67,
+            "byte_start": 242,
+            "byte_end": 253
+          },
+          "second": {
+            "token_start": 57,
+            "token_end": 59,
+            "byte_start": 233,
+            "byte_end": 249
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 68,
+            "token_end": 70,
+            "byte_start": 261,
+            "byte_end": 275
+          },
+          "second": {
+            "token_start": 60,
+            "token_end": 62,
+            "byte_start": 257,
+            "byte_end": 280
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 71,
+            "token_end": 73,
+            "byte_start": 278,
+            "byte_end": 291
+          },
+          "second": {
+            "token_start": 63,
+            "token_end": 65,
+            "byte_start": 283,
+            "byte_end": 296
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 76,
+            "token_end": 77,
+            "byte_start": 308,
+            "byte_end": 322
+          },
+          "second": {
+            "token_start": 68,
+            "token_end": 70,
+            "byte_start": 313,
+            "byte_end": 331
+          }
+        },
+        {
+          "op": "delete",
+          "first": {
+            "token_start": 82,
+            "token_end": 88,
+            "byte_start": 354,
+            "byte_end": 382
+          },
+          "second": {
+            "token_start": 75,
+            "token_end": 75,
+            "byte_start": 363,
+            "byte_end": 363
+          }
+        },
+        {
+          "op": "insert",
+          "first": {
+            "token_start": 89,
+            "token_end": 89,
+            "byte_start": 387,
+            "byte_end": 387
+          },
+          "second": {
+            "token_start": 76,
+            "token_end": 77,
+            "byte_start": 368,
+            "byte_end": 376
+          }
+        },
+        {
+          "op": "insert",
+          "first": {
+            "token_start": 99,
+            "token_end": 99,
+            "byte_start": 436,
+            "byte_end": 436
+          },
+          "second": {
+            "token_start": 87,
+            "token_end": 94,
+            "byte_start": 425,
+            "byte_end": 460
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 100,
+            "token_end": 102,
+            "byte_start": 437,
+            "byte_end": 449
+          },
+          "second": {
+            "token_start": 95,
+            "token_end": 97,
+            "byte_start": 461,
+            "byte_end": 467
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 105,
+            "token_end": 107,
+            "byte_start": 461,
+            "byte_end": 477
+          },
+          "second": {
+            "token_start": 100,
+            "token_end": 101,
+            "byte_start": 479,
+            "byte_end": 488
+          }
+        },
+        {
+          "op": "delete",
+          "first": {
+            "token_start": 108,
+            "token_end": 117,
+            "byte_start": 478,
+            "byte_end": 531
+          },
+          "second": {
+            "token_start": 102,
+            "token_end": 102,
+            "byte_start": 489,
+            "byte_end": 489
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 118,
+            "token_end": 119,
+            "byte_start": 535,
+            "byte_end": 543
+          },
+          "second": {
+            "token_start": 103,
+            "token_end": 105,
+            "byte_start": 493,
+            "byte_end": 504
+          }
+        },
+        {
+          "op": "replace",
+          "first": {
+            "token_start": 120,
+            "token_end": 125,
+            "byte_start": 545,
+            "byte_end": 573
+          },
+          "second": {
+            "token_start": 106,
+            "token_end": 118,
+            "byte_start": 506,
+            "byte_end": 566
+          }
+        }
+      ]
+    }
+  ],
+  "eligibility": [
+    {
+      "model": "deepseek-v4-flash-0731",
+      "seed": 1729,
+      "group": "fallback",
+      "treatment_disposition": "invalid_verifier_fallback",
+      "fallback_reason": "quote_from_uncited_source"
+    },
+    {
+      "model": "deepseek-v4-flash-0731",
+      "seed": 2718,
+      "group": "identical",
+      "treatment_disposition": "all_kept",
+      "fallback_reason": null
+    },
+    {
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 1729,
+      "group": "identical",
+      "treatment_disposition": "all_kept",
+      "fallback_reason": null
+    },
+    {
+      "model": "qwen3.6-plus-2026-04-02",
+      "seed": 2718,
+      "group": "fallback",
+      "treatment_disposition": "all_dropped",
+      "fallback_reason": null
+    }
+  ],
+  "source_decomposition_sha256": "1e37a623b70b79e2cbb8ea746e231064bdd9472183261d6201d976c42229a2aa",
+  "identical_cohort_pairs": 99,
+  "contribution_pp": 0.29292929292929293
+}
