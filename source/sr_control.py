@@ -170,7 +170,7 @@ def collect():
                         and manifest["workflow_sha256"] == hashes[workflow_path]
                         and manifest["review_tools_sha256"] == hashes[review_path]
                         and output["retrieved_ids"] == [p["id"] for p in evidence] == answers[key]["retrieved_ids"]
-                        and answers[key]["path"] == f"route_b3/{relative(archive / 'output.json')}"
+                        and answers[key]["path"].partition("/")[2] == relative(archive / "output.json")
                         and stage["request_sha256"] == digest(control), f"R request/provenance mismatch: {archive}")
                 planner = build_payload(protocol, "planner", seed,
                                         build_messages(protocol, "planner", question, evidence))

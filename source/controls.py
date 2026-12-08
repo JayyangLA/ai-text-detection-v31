@@ -11,7 +11,7 @@ from tempfile import TemporaryDirectory
 
 
 ROOT = Path(__file__).resolve().parents[1]
-B3 = ROOT.parent / "route_b3"
+B3 = ROOT.parent / "ai-text-detection-v3"
 TRANSFER = B3 / "formal/module_transfer"
 EXPANSION = B3 / "formal/module_transfer_40"
 D_ONLY = B3 / "analysis/d_cross_domain"
