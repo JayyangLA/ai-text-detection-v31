@@ -158,6 +158,16 @@ R 比较原段落和替换一段证据后的报警率，每臂 16 份答案。M 
 
 表内单位为百分点，区间为 10,000 次按题配对重抽的 95% 百分位区间，未作多重比较调整。沿用原 40 题的抽样框，同题保留的配对共享权重，两个 seed 一起抽。题目对应的人类参照跟随该题重抽，其余 60 份人类参照单独重抽。每次计算贡献时，分母为该次重抽中全部保留配对的权重。使用包含完整源码及冻结档案的本地 v31 工作区和 v3 基线时，运行 `python -B source/planner_residual_auroc.py` 可复算。 [八组、34 题留一和逐对数据](results/controls/planner/readme_identical_writer_residual.json) · [复算脚本](source/planner_residual_auroc.py)
 
+#### 第 19、37、07 题逐对初稿对照
+
+![三题的 10 对同请求初稿。每行展示实际先提交的臂和间隔、GPT-2 主视图与 RoBERTa 后端的 token 差异、SuperAnnotate 分数和排序胜率，以及全文关键事实与错误。高亮两对 DeepSeek 2718，共贡献 77 次净胜出中的 24 次。](deliverables/figures/planner-q19-q37-q07-pair-diagnostic.svg)
+
+**DeepSeek 2718 贡献 24 ÷ 77 = 31.2%。** 第 19 题为 **61% → 76%（+15）**，第 07 题为 **56% → 65%（+9）**，两对均由核对臂先提交，两稿的完整关键事实与确认错误数相同。第 37 题的 DeepSeek 2718 因核对引文校验失败而回退，未进入这 10 对。第 19 题的 DeepSeek 1729 因同类原因回退。其余八对合计净增 53 次。
+
+**盲评有变化的配对。** 第 37 题 Qwen 1729 和 2718 对 F3（检验单元是否符合预期行为）分别由部分变为完整、由完整变为部分，排序胜率分别上升 5 和 9 个百分点。第 07 题的两臂都遗漏了三个关键事实，DeepSeek 1729 的确认错误由 1 项降为 0 项。核对稿把“必须同网”改为建议，盲评把改写后的说法记为待定。
+
+图中各项变化按原版 SR → 核对臂显示，提交间隔取两次请求实际开始的时间差。GPT-2 列是送检主视图，RoBERTa 列按冻结的 SuperAnnotate 预处理和分词器复算，含两个特殊 token。−/+ 分别计入删改和增改的 token。运行 `python -B source/planner_residual_cases.py` 可用附带 JSON 重画图，持有完整本地 v31 与 v3 冻结档案时加 `--rebuild-data` 可重建 JSON。 [逐对分数、送检文本及全文盲评](results/controls/planner/readme_residual_q19_q37_q07.json) · [复算与绘图源码](source/planner_residual_cases.py)
+
 #### 双 seed 顺序互换的敏感性分析
 
 ![在同题、同生成器、双 seed 齐全且提交顺序互换的 76 对中，分别展示 Qwen 和 DeepSeek 在累积剔除前后的顺序差，以及两个生成器的顺序差之差。横线是 95% 按题配对区间。](deliverables/figures/planner-matched-order-exclusions.svg)
