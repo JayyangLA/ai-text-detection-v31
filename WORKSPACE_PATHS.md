@@ -36,6 +36,7 @@ v31 复用 [AI Text Detection v3 冻结基线](https://github.com/JayyangLA/ai-t
 | Planner 改进对照 | [离线入口](source/planner_controls.py) · [逐项证据核对](source/planner_evidence_gate.py) · [归档用例](data/controls/planner_archived_cases.json) · [联合输入](results/controls/planner/requests.json) · [联合核验](results/controls/planner/verification.json) · [仅先列要求](results/controls/planner/requirements/verification.json) · [仅逐项核对](results/controls/planner/evidence/verification.json) |
 | Planner 第 21 题四对初稿 | [README 对照](README.md#第-21-题四对同请求初稿) · [逐对数据](results/controls/planner/readme_q21_pair_diagnostic.json) · [复算源码](source/planner_q21_diagnostic.py) · [原稿和盲评](deliverables/LFRQA_PLANNER_Q21_Q22_REVIEW_ZH.md#q21) |
 | Planner 第 22 题两对初稿 | [README 对照](README.md#第-22-题两对同请求初稿) · [逐对数据和双 seed 入组记录](results/controls/planner/readme_q22_pair_diagnostic.json) · [原稿和盲评](deliverables/LFRQA_PLANNER_Q21_Q22_REVIEW_ZH.md#q22) |
+| Planner 第 23 题四对初稿 | [README 对照](README.md#第-23-题四对同请求初稿) · [逐对数据和留一](results/controls/planner/readme_q23_pair_diagnostic.json) · [全文盲评与复算](deliverables/LFRQA_PLANNER_Q23_REVIEW_ZH.md#q23) |
 
 ## 离线复算
 

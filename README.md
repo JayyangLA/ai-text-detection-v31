@@ -159,6 +159,16 @@ Qwen 剔除前两种排法的点估计接近。剔除这三题后，1729 先的�
 
 [题目归属与两种生成器的完整区间](results/controls/planner/readme_identical_writer_question_order_attribution.json)
 
+#### 第 23 题四对同请求初稿
+
+![第 23 题的四对同请求初稿合在一图。逐对显示实际提交先后、GPT-2 主视图和 SuperAnnotate 后端 token 差异、分数、排序胜率以及全文关键事实和错误。图下复算 Qwen 原版 SR 先提交的 seed 2718 组。](deliverables/figures/planner-q23-pair-diagnostic.svg)
+
+按原版 SR → 核对臂读数，DeepSeek 两对的 SuperAnnotate 排序胜率变化是 **+14、+15 个百分点**，Qwen 两对是 **−23、+23 个百分点**。每份初稿都与同一组 100 份人类分数比较。因此第 23 题对 99 对整体 AUROC 净差的固定分母贡献为 **(14 + 15 − 23 + 23) / 99 = +0.293 个百分点**，其中 Qwen 的两对在总差里抵消。八份初稿均低于冻结报警阈值。 [四对提交时间、分数与送检 token](results/controls/planner/readme_q23_pair_diagnostic.json)
+
+**Qwen 的 2718 原版先组为何从 +7.500 降到 +2.000。** 这个子组每道题都用 2718 的原版先配对差减去 1729 的核对先配对差，第 23 题在这里贡献的是 **+23 − (−23) = +46 个百分点**。原先 8 题的这种差相加为 60，再除以 8 得 +7.500。去掉第 23 题的两对后，剩下 7 题，**(60 − 46) / 7 = +2.000**。 [八题顺序差及留一记录](results/controls/planner/readme_q23_pair_diagnostic.json)
+
+图里的 GPT-2 token 对应实际送检主视图，四份较长的初稿只保留前 128 个 token。RoBERTa 一栏按冻结的 SuperAnnotate 预处理和本地分词器复算，含两个特殊 token。事实和确认错误按全文盲评展示。仅 DeepSeek 1729 的完整关键事实覆盖和错误计数发生变化，F2 从完整降为部分覆盖，原版中可能越出搜索根的错误从 1 项降到 0 项。Qwen 2718 的两稿均有 1 项错误，把批量执行当成遍历时立即删除。分数沿用归档，新增模型调用和检测推理均为 0。 [逐题全文盲评](deliverables/LFRQA_PLANNER_Q23_REVIEW_ZH.md#q23) · [GitHub 文件复算](deliverables/LFRQA_PLANNER_Q23_REVIEW_ZH.md#复算) · [完整本地归档复算脚本](source/planner_q21_diagnostic.py)
+
 #### 第 23 题 Qwen 的两对初稿
 
 ![第 23 题 Qwen 按 seed 展示两臂的实际提交顺序、SuperAnnotate 原始分数和相对 100 份人类答案的排序胜率。seed 1729 为 −23 个百分点，seed 2718 为 +23 个百分点。](deliverables/figures/planner-q23-qwen-diagnostic.svg)

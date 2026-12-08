@@ -1,5 +1,6 @@
-"""Rebuild Q21–Q22 README comparisons from frozen scores and local tokenizers."""
+"""Rebuild Q21–Q23 README comparisons from frozen scores and local tokenizers."""
 import argparse
+from collections import defaultdict
 from difflib import SequenceMatcher
 from importlib import metadata
 import json
@@ -104,6 +105,44 @@ def seed_membership(rows, eligible, blocks, design, total):
                 by_model=out)
 
 
+def qwen_seed_order_gap(audit_rows, humans, question):
+    """Rebuild the 2718-original-first stratum from the paired submit-order records."""
+    by_question = defaultdict(dict)
+    for row in audit_rows:
+        if row["model"].startswith("qwen"):
+            no, seed = row["number"], row["seed"]
+            require(seed not in by_question[no], (no, seed))
+            by_question[no][seed] = row
+
+    def rank_delta(row):
+        wins = []
+        for side in ("before", "after"):
+            score = row["superannotate"][f"signed_{side}"]
+            wins.append(float((score > humans).sum() + .5 * (score == humans).sum()))
+        return (wins[1] - wins[0]) * 100 / len(humans)
+
+    groups = []
+    for no, rows in sorted(by_question.items()):
+        if set(rows) != {1729, 2718}:
+            continue
+        other, first = rows[1729], rows[2718]
+        if (first["first_arm"], other["first_arm"]) != ARMS:
+            continue
+        first_delta, other_delta = rank_delta(first), rank_delta(other)
+        groups.append(dict(question=no, original_first_seed=2718, checked_first_seed=1729,
+                           original_first_delta_pp=first_delta, checked_first_delta_pp=other_delta,
+                           order_gap_pp=first_delta - other_delta))
+    withheld = next(row for row in groups if row["question"] == question)
+    kept = [row for row in groups if row["question"] != question]
+
+    def summarize(rows):
+        total = sum(row["order_gap_pp"] for row in rows)
+        return dict(questions=len(rows), pairs=2 * len(rows), order_gap_sum_pp=total,
+                    mean_order_gap_pp=total / len(rows))
+
+    return dict(full=summarize(groups), excluding_question=summarize(kept), within_question=withheld, groups=groups)
+
+
 def build(question=QUESTION):
     snapshot, audit = read(PAIRED), read(ORDER_AUDIT)
     config, specs, hashes = frozen_specifications()
@@ -177,12 +216,14 @@ def build(question=QUESTION):
     if question == "22":
         result["seed_membership"] = seed_membership(question_rows, archived_rows, blocks, design,
                                                    audit["two_seed_order_reversal"]["question_model_groups"])
+    if question == "23":
+        result["qwen_2718_original_first"] = qwen_seed_order_gap(audit["pairs"], humans, question)
     return result
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--question", default=QUESTION, choices=(QUESTION, "22"))
+    parser.add_argument("--question", default=QUESTION, choices=(QUESTION, "22", "23"))
     args = parser.parse_args()
     report = build(args.question)
     path = ROOT / "results/controls/planner" / f"readme_q{args.question}_pair_diagnostic.json"

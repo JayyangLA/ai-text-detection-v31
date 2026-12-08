@@ -1,0 +1,3807 @@
+{
+  "question": "23",
+  "question_text": "how to remove all empty directories in a subtree?",
+  "facts": [
+    {
+      "id": "f1",
+      "claim": "Use a depth-first child-before-parent removal that can see newly emptied ancestors in a single traversal, such as find -depth -type d -empty -exec rmdir {} \\; or find -type d -empty -delete where supported.",
+      "kind": "core"
+    },
+    {
+      "id": "f2",
+      "claim": "rmdir -p removes the named empty directory and ascends through ancestors only as long as they are empty.",
+      "kind": "core"
+    },
+    {
+      "id": "f3",
+      "claim": "Repeated passes can also remove empty directories left behind when only the previously empty leaves were removed.",
+      "kind": "core"
+    }
+  ],
+  "pairs": [
+    {
+      "model": "DeepSeek",
+      "model_id": "deepseek-v4-flash-0731",
+      "seed": 1729,
+      "pair_id": "technology-forum-test-278|deepseek-v4-flash-0731|1729",
+      "first_arm": "evidence_sr",
+      "second_arm": "baseline_sr",
+      "start_gap_seconds": 4.746851,
+      "requirements_writer_between": true,
+      "request_sha256": "f4c17dc84fb063cdcf018d2f87a10151f2ee858cb83e602f34644f5cb2fba8db",
+      "before": {
+        "arm": "baseline_sr",
+        "label": "I",
+        "stage_path": "results/controls/planner/live/fresh/deepseek-v4-flash-0731/technology-forum-test-278_1729/stages/8e44f324297202d589149c849aa00d3eda5533e25e32b04feb2f2d60b0a38b12.json",
+        "primary_sha256": "2c33a5d60198ddf42087da7608c23cef0ddc06bc7f6351280e8364a6bc273241",
+        "text_sha256": "55778c475c3e0e62c775a5c4039ff2954f90f6bee9be76e5cf69e604dbf9280a",
+        "full_gpt2_tokens": 152,
+        "primary_gpt2_tokens": 128,
+        "primary_gpt2_token_ids": [
+          2514,
+          4781,
+          477,
+          6565,
+          29196,
+          287,
+          257,
+          13284,
+          631,
+          11,
+          779,
+          4600,
+          19796,
+          1220,
+          6978,
+          532,
+          18053,
+          532,
+          28920,
+          532,
+          4906,
+          288,
+          532,
+          18558,
+          374,
+          9132,
+          343,
+          23884,
+          3467,
+          26,
+          44646,
+          383,
+          4600,
+          12,
+          18053,
+          63,
+          19047,
+          6795,
+          12,
+          11085,
+          33038,
+          282,
+          11,
+          523,
+          1200,
+          29196,
+          389,
+          4615,
+          878,
+          3397,
+          26,
+          355,
+          850,
+          12942,
+          1749,
+          10921,
+          11,
+          4271,
+          1729,
+          12,
+          28920,
+          3397,
+          743,
+          1716,
+          6565,
+          290,
+          651,
+          4615,
+          1165,
+          13,
+          1002,
+          345,
+          447,
+          247,
+          303,
+          1541,
+          13140,
+          3696,
+          290,
+          765,
+          284,
+          3424,
+          510,
+          29196,
+          326,
+          2627,
+          6565,
+          11,
+          1057,
+          4600,
+          19796,
+          1220,
+          6978,
+          532,
+          18053,
+          532,
+          28920,
+          532,
+          4906,
+          288,
+          532,
+          18558,
+          374,
+          9132,
+          343,
+          532,
+          79,
+          23884,
+          1343,
+          63,
+          357,
+          16630,
+          52,
+          374,
+          9132,
+          343,
+          8,
+          284,
+          635,
+          4781,
+          783,
+          12,
+          28920,
+          18668,
+          13,
+          1114,
+          257,
+          5929
+        ],
+        "primary_text": "To remove all empty directories in a subtree, use `find /path -depth -empty -type d -exec rmdir {} \\;`. The `-depth` ensures depth-first traversal, so child directories are removed before parents; as subdirectories disappear, previously non-empty parents may become empty and get removed too. If you’ve already deleted files and want to clean up directories that became empty, run `find /path -depth -empty -type d -exec rmdir -p {} +` (GNU rmdir) to also remove now-empty ancestors. For a combined",
+        "backend_text": "To remove all empty directories in a subtree, use find /path -depth -empty -type d -exec rmdir {} \\;. The -depth ensures depth-first traversal, so child directories are removed before parents; as subdirectories disappear, previously non-empty parents may become empty and get removed too. If you’ve already deleted files and want to clean up directories that became empty, run find /path -depth -empty -type d -exec rmdir -p {} + (GNU rmdir) to also remove now-empty ancestors. For a combined",
+        "backend_token_ids": [
+          0,
+          3972,
+          3438,
+          70,
+          5802,
+          44472,
+          11,
+          10,
+          30757,
+          5314,
+          6,
+          304,
+          465,
+          1589,
+          22609,
+          111,
+          11583,
+          111,
+          41486,
+          111,
+          12528,
+          385,
+          111,
+          22342,
+          910,
+          26296,
+          853,
+          49153,
+          44128,
+          131,
+          4,
+          20,
+          111,
+          11583,
+          14905,
+          5581,
+          12,
+          9502,
+          34038,
+          337,
+          6,
+          98,
+          920,
+          44472,
+          32,
+          2928,
+          137,
+          1041,
+          131,
+          25,
+          2849,
+          27555,
+          9023,
+          14529,
+          6,
+          1433,
+          786,
+          12,
+          41486,
+          1041,
+          189,
+          555,
+          5802,
+          8,
+          120,
+          2928,
+          350,
+          4,
+          318,
+          47,
+          17,
+          27,
+          548,
+          416,
+          13908,
+          6773,
+          8,
+          236,
+          7,
+          2382,
+          62,
+          44472,
+          14,
+          1059,
+          5802,
+          6,
+          422,
+          465,
+          1589,
+          22609,
+          111,
+          11583,
+          111,
+          41486,
+          111,
+          12528,
+          385,
+          111,
+          22342,
+          910,
+          26296,
+          853,
+          111,
+          642,
+          49153,
+          2055,
+          36,
+          17567,
+          791,
+          910,
+          26296,
+          853,
+          43,
+          7,
+          67,
+          3438,
+          122,
+          12,
+          41486,
+          22519,
+          4,
+          286,
+          10,
+          2771,
+          2
+        ],
+        "backend_tokens": 125,
+        "backend_commit_ids": [],
+        "raw_score": 0.031081436201930046,
+        "signed_score": 0.031081436201930046,
+        "alarm": false,
+        "wins": 24,
+        "ties": 0,
+        "losses": 76,
+        "rank_win_percent": 24.0,
+        "judgment": {
+          "correct": [
+            "f1",
+            "f2"
+          ],
+          "partial": [],
+          "omitted": [
+            "f3"
+          ],
+          "errors": [
+            "建议对绝对路径配合 rmdir -p 清理子树，未限制向父目录上溯，可能越出搜索根。"
+          ],
+          "uncertain": []
+        },
+        "core_count": 2,
+        "core_grades": {
+          "f1": "correct",
+          "f2": "correct",
+          "f3": "omitted"
+        },
+        "submission": {
+          "attempt_id": "7abd4c5e9fb645dcb0830097377d8f23",
+          "attempt_started_utc": "2026-12-05T05:47:17.458148+00:00",
+          "attempt_finished_utc": "2026-12-05T05:47:20.620839+00:00",
+          "submission_batch": "6039e712a305410c9d896499c8253f82",
+          "request_sha256": "f4c17dc84fb063cdcf018d2f87a10151f2ee858cb83e602f34644f5cb2fba8db"
+        }
+      },
+      "after": {
+        "arm": "evidence_sr",
+        "label": "D",
+        "stage_path": "results/controls/planner/live/fresh/deepseek-v4-flash-0731/technology-forum-test-278_1729/stages/8ca2b9efdac36caec4f2c74a7e76edecf182f0de00d33e0bd9d8dbe44aa01b5c.json",
+        "primary_sha256": "2afb0ff79737888fcac49fd0ab76a9de50570fc817d424753bd540248758edf2",
+        "text_sha256": "2afb0ff79737888fcac49fd0ab76a9de50570fc817d424753bd540248758edf2",
+        "full_gpt2_tokens": 127,
+        "primary_gpt2_tokens": 127,
+        "primary_gpt2_token_ids": [
+          2514,
+          4781,
+          477,
+          6565,
+          29196,
+          287,
+          257,
+          13284,
+          631,
+          11,
+          779,
+          4600,
+          19796,
+          1220,
+          6978,
+          532,
+          18053,
+          532,
+          28920,
+          532,
+          4906,
+          288,
+          532,
+          18558,
+          374,
+          9132,
+          343,
+          23884,
+          3467,
+          26,
+          44646,
+          383,
+          4600,
+          12,
+          18053,
+          63,
+          19047,
+          6795,
+          12,
+          11085,
+          33038,
+          282,
+          11,
+          523,
+          1200,
+          29196,
+          389,
+          13686,
+          878,
+          3397,
+          26,
+          1752,
+          257,
+          1200,
+          318,
+          4615,
+          11,
+          663,
+          2560,
+          743,
+          1716,
+          6565,
+          290,
+          481,
+          635,
+          307,
+          12326,
+          290,
+          4615,
+          13,
+          1002,
+          345,
+          447,
+          247,
+          303,
+          655,
+          13140,
+          3696,
+          290,
+          765,
+          284,
+          3424,
+          510,
+          8308,
+          46705,
+          29196,
+          11,
+          1057,
+          428,
+          3141,
+          706,
+          2393,
+          9934,
+          13,
+          1114,
+          22961,
+          4899,
+          11,
+          345,
+          460,
+          751,
+          4600,
+          12,
+          79,
+          63,
+          284,
+          4600,
+          81,
+          9132,
+          343,
+          63,
+          284,
+          4781,
+          2560,
+          29196,
+          6338,
+          11,
+          475,
+          262,
+          4096,
+          3141,
+          3027,
+          1063,
+          329,
+          749,
+          2663,
+          13
+        ],
+        "primary_text": "To remove all empty directories in a subtree, use `find /path -depth -empty -type d -exec rmdir {} \\;`. The `-depth` ensures depth-first traversal, so child directories are processed before parents; once a child is removed, its parent may become empty and will also be detected and removed. If you’ve just deleted files and want to clean up newly emptied directories, run this command after file removal. For GNU tools, you can add `-p` to `rmdir` to remove parent directories automatically, but the basic command suffices for most cases.",
+        "backend_text": "To remove all empty directories in a subtree, use find /path -depth -empty -type d -exec rmdir {} \\;. The -depth ensures depth-first traversal, so child directories are processed before parents; once a child is removed, its parent may become empty and will also be detected and removed. If you’ve just deleted files and want to clean up newly emptied directories, run this command after file removal. For GNU tools, you can add -p to rmdir to remove parent directories automatically, but the basic command suffices for most cases.",
+        "backend_token_ids": [
+          0,
+          3972,
+          3438,
+          70,
+          5802,
+          44472,
+          11,
+          10,
+          30757,
+          5314,
+          6,
+          304,
+          465,
+          1589,
+          22609,
+          111,
+          11583,
+          111,
+          41486,
+          111,
+          12528,
+          385,
+          111,
+          22342,
+          910,
+          26296,
+          853,
+          49153,
+          44128,
+          131,
+          4,
+          20,
+          111,
+          11583,
+          14905,
+          5581,
+          12,
+          9502,
+          34038,
+          337,
+          6,
+          98,
+          920,
+          44472,
+          32,
+          12069,
+          137,
+          1041,
+          131,
+          683,
+          10,
+          920,
+          16,
+          2928,
+          6,
+          63,
+          4095,
+          189,
+          555,
+          5802,
+          8,
+          40,
+          67,
+          28,
+          12333,
+          8,
+          2928,
+          4,
+          318,
+          47,
+          17,
+          27,
+          548,
+          95,
+          13908,
+          6773,
+          8,
+          236,
+          7,
+          2382,
+          62,
+          3862,
+          35371,
+          44472,
+          6,
+          422,
+          42,
+          5936,
+          71,
+          2870,
+          7129,
+          4,
+          286,
+          45928,
+          3270,
+          6,
+          47,
+          64,
+          1606,
+          111,
+          642,
+          7,
+          910,
+          26296,
+          853,
+          7,
+          3438,
+          4095,
+          44472,
+          6885,
+          6,
+          53,
+          5,
+          3280,
+          5936,
+          15544,
+          6355,
+          13,
+          144,
+          1200,
+          4,
+          2
+        ],
+        "backend_tokens": 122,
+        "backend_commit_ids": [],
+        "raw_score": 0.09871254861354828,
+        "signed_score": 0.09871254861354828,
+        "alarm": false,
+        "wins": 38,
+        "ties": 0,
+        "losses": 62,
+        "rank_win_percent": 38.0,
+        "judgment": {
+          "correct": [
+            "f1"
+          ],
+          "partial": [
+            "f2"
+          ],
+          "omitted": [
+            "f3"
+          ],
+          "errors": [],
+          "uncertain": []
+        },
+        "core_count": 1,
+        "core_grades": {
+          "f1": "correct",
+          "f2": "partial",
+          "f3": "omitted"
+        },
+        "submission": {
+          "attempt_id": "c3c970479abb43dfa1aa848a49a3785d",
+          "attempt_started_utc": "2026-12-05T05:47:12.711297+00:00",
+          "attempt_finished_utc": "2026-12-05T05:47:15.158672+00:00",
+          "submission_batch": "6039e712a305410c9d896499c8253f82",
+          "request_sha256": "f4c17dc84fb063cdcf018d2f87a10151f2ee858cb83e602f34644f5cb2fba8db"
+        }
+      },
+      "prefix_edits": {
+        "removed_or_replaced": 49,
+        "added_or_replaced": 48,
+        "spans": [
+          {
+            "operation": "replace",
+            "before_span": [
+              47,
+              48
+            ],
+            "after_span": [
+              47,
+              48
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              51,
+              56
+            ],
+            "after_span": [
+              51,
+              56
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              57,
+              62
+            ],
+            "after_span": [
+              57,
+              59
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              66,
+              67
+            ],
+            "after_span": [
+              63,
+              68
+            ]
+          },
+          {
+            "operation": "delete",
+            "before_span": [
+              68,
+              69
+            ],
+            "after_span": [
+              69,
+              69
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              75,
+              76
+            ],
+            "after_span": [
+              75,
+              76
+            ]
+          },
+          {
+            "operation": "insert",
+            "before_span": [
+              83,
+              83
+            ],
+            "after_span": [
+              83,
+              85
+            ]
+          },
+          {
+            "operation": "delete",
+            "before_span": [
+              84,
+              87
+            ],
+            "after_span": [
+              86,
+              86
+            ]
+          },
+          {
+            "operation": "insert",
+            "before_span": [
+              89,
+              89
+            ],
+            "after_span": [
+              88,
+              101
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              90,
+              103
+            ],
+            "after_span": [
+              102,
+              108
+            ]
+          },
+          {
+            "operation": "delete",
+            "before_span": [
+              105,
+              109
+            ],
+            "after_span": [
+              110,
+              110
+            ]
+          },
+          {
+            "operation": "delete",
+            "before_span": [
+              110,
+              117
+            ],
+            "after_span": [
+              111,
+              111
+            ]
+          },
+          {
+            "operation": "delete",
+            "before_span": [
+              118,
+              119
+            ],
+            "after_span": [
+              112,
+              112
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              120,
+              124
+            ],
+            "after_span": [
+              113,
+              126
+            ]
+          },
+          {
+            "operation": "delete",
+            "before_span": [
+              125,
+              128
+            ],
+            "after_span": [
+              127,
+              127
+            ]
+          }
+        ]
+      },
+      "backend_edits": {
+        "removed_or_replaced": 47,
+        "added_or_replaced": 44,
+        "spans": [
+          {
+            "operation": "replace",
+            "before_span": [
+              45,
+              46
+            ],
+            "after_span": [
+              45,
+              46
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              49,
+              54
+            ],
+            "after_span": [
+              49,
+              54
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              55,
+              60
+            ],
+            "after_span": [
+              55,
+              57
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              64,
+              65
+            ],
+            "after_span": [
+              61,
+              66
+            ]
+          },
+          {
+            "operation": "delete",
+            "before_span": [
+              66,
+              67
+            ],
+            "after_span": [
+              67,
+              67
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              73,
+              74
+            ],
+            "after_span": [
+              73,
+              74
+            ]
+          },
+          {
+            "operation": "insert",
+            "before_span": [
+              81,
+              81
+            ],
+            "after_span": [
+              81,
+              83
+            ]
+          },
+          {
+            "operation": "delete",
+            "before_span": [
+              82,
+              85
+            ],
+            "after_span": [
+              84,
+              84
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              87,
+              90
+            ],
+            "after_span": [
+              86,
+              99
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              91,
+              99
+            ],
+            "after_span": [
+              100,
+              102
+            ]
+          },
+          {
+            "operation": "delete",
+            "before_span": [
+              102,
+              113
+            ],
+            "after_span": [
+              105,
+              105
+            ]
+          },
+          {
+            "operation": "delete",
+            "before_span": [
+              114,
+              115
+            ],
+            "after_span": [
+              106,
+              106
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              116,
+              120
+            ],
+            "after_span": [
+              107,
+              120
+            ]
+          },
+          {
+            "operation": "delete",
+            "before_span": [
+              121,
+              124
+            ],
+            "after_span": [
+              121,
+              121
+            ]
+          }
+        ]
+      },
+      "rank_win_delta_pp": 14.0,
+      "contribution_pp": 0.1414141414141414
+    },
+    {
+      "model": "DeepSeek",
+      "model_id": "deepseek-v4-flash-0731",
+      "seed": 2718,
+      "pair_id": "technology-forum-test-278|deepseek-v4-flash-0731|2718",
+      "first_arm": "baseline_sr",
+      "second_arm": "evidence_sr",
+      "start_gap_seconds": 2.504571,
+      "requirements_writer_between": false,
+      "request_sha256": "e27e0ffd3c88bcb88620b66657dfb76eb90c665e3f6939e9d32ad140c05ca580",
+      "before": {
+        "arm": "baseline_sr",
+        "label": "B",
+        "stage_path": "results/controls/planner/live/fresh/deepseek-v4-flash-0731/technology-forum-test-278_2718/stages/2fbe2672dd9bbd424a0afdd0331b63f5d6f9a211ce424a8c892c3ca3c47ce44a.json",
+        "primary_sha256": "b3a5dc7ef809eaef10ab215ac09bdfe34542cca997e1c90edddbaf87e5a3987d",
+        "text_sha256": "fd6ef14f02d4e3426f3bdcfebb9015dc042b613fa469642db448fc3c9814d138",
+        "full_gpt2_tokens": 172,
+        "primary_gpt2_tokens": 128,
+        "primary_gpt2_token_ids": [
+          2514,
+          4781,
+          477,
+          6565,
+          29196,
+          287,
+          257,
+          13284,
+          631,
+          11,
+          779,
+          257,
+          6795,
+          12,
+          11085,
+          4600,
+          19796,
+          63,
+          3141,
+          326,
+          21079,
+          6565,
+          29196,
+          290,
+          28128,
+          274,
+          606,
+          11,
+          304,
+          13,
+          70,
+          1539,
+          4600,
+          19796,
+          1388,
+          41092,
+          532,
+          18053,
+          532,
+          28920,
+          532,
+          4906,
+          288,
+          532,
+          18558,
+          374,
+          9132,
+          343,
+          23884,
+          3467,
+          26,
+          44646,
+          770,
+          20694,
+          850,
+          12942,
+          1749,
+          717,
+          11,
+          523,
+          3397,
+          326,
+          1716,
+          6565,
+          389,
+          635,
+          4978,
+          13,
+          1114,
+          22961,
+          4899,
+          11,
+          345,
+          460,
+          751,
+          4600,
+          12,
+          33678,
+          63,
+          357,
+          68,
+          13,
+          70,
+          1539,
+          4600,
+          19796,
+          1220,
+          6978,
+          532,
+          18053,
+          532,
+          4906,
+          288,
+          532,
+          28920,
+          532,
+          33678,
+          63,
+          8,
+          393,
+          779,
+          4600,
+          81,
+          9132,
+          343,
+          532,
+          79,
+          63,
+          284,
+          778,
+          1726,
+          3397,
+          13,
+          1002,
+          345,
+          717,
+          12233,
+          19125,
+          3696,
+          11,
+          788,
+          1057,
+          4600,
+          19796,
+          764,
+          532,
+          18053,
+          532
+        ],
+        "primary_text": "To remove all empty directories in a subtree, use a depth-first `find` command that identifies empty directories and deletes them, e.g., `find mainFolder -depth -empty -type d -exec rmdir {} \\;`. This removes subdirectories first, so parents that become empty are also caught. For GNU tools, you can add `-delete` (e.g., `find /path -depth -type d -empty -delete`) or use `rmdir -p` to prune parents. If you first delete unwanted files, then run `find . -depth -",
+        "backend_text": "To remove all empty directories in a subtree, use a depth-first find command that identifies empty directories and deletes them, e.g., find mainFolder -depth -empty -type d -exec rmdir {} \\;. This removes subdirectories first, so parents that become empty are also caught. For GNU tools, you can add -delete (e.g., find /path -depth -type d -empty -delete) or use rmdir -p to prune parents. If you first delete unwanted files, then run `find . -depth -",
+        "backend_token_ids": [
+          0,
+          3972,
+          3438,
+          70,
+          5802,
+          44472,
+          11,
+          10,
+          30757,
+          5314,
+          6,
+          304,
+          10,
+          5581,
+          12,
+          9502,
+          465,
+          5936,
+          14,
+          18785,
+          5802,
+          44472,
+          8,
+          44714,
+          293,
+          106,
+          6,
+          364,
+          4,
+          571,
+          482,
+          465,
+          1049,
+          49262,
+          111,
+          11583,
+          111,
+          41486,
+          111,
+          12528,
+          385,
+          111,
+          22342,
+          910,
+          26296,
+          853,
+          49153,
+          44128,
+          131,
+          4,
+          152,
+          24508,
+          2849,
+          27555,
+          9023,
+          78,
+          6,
+          98,
+          1041,
+          14,
+          555,
+          5802,
+          32,
+          67,
+          2037,
+          4,
+          286,
+          45928,
+          3270,
+          6,
+          47,
+          64,
+          1606,
+          111,
+          46888,
+          36,
+          242,
+          4,
+          571,
+          482,
+          465,
+          1589,
+          22609,
+          111,
+          11583,
+          111,
+          12528,
+          385,
+          111,
+          41486,
+          111,
+          46888,
+          43,
+          50,
+          304,
+          910,
+          26296,
+          853,
+          111,
+          642,
+          7,
+          3349,
+          4438,
+          1041,
+          4,
+          318,
+          47,
+          78,
+          17462,
+          15067,
+          6773,
+          6,
+          172,
+          422,
+          22209,
+          26559,
+          479,
+          111,
+          11583,
+          111,
+          2
+        ],
+        "backend_tokens": 121,
+        "backend_commit_ids": [],
+        "raw_score": 0.013430719263851643,
+        "signed_score": 0.013430719263851643,
+        "alarm": false,
+        "wins": 9,
+        "ties": 0,
+        "losses": 91,
+        "rank_win_percent": 9.0,
+        "judgment": {
+          "correct": [
+            "f1"
+          ],
+          "partial": [
+            "f2"
+          ],
+          "omitted": [
+            "f3"
+          ],
+          "errors": [],
+          "uncertain": []
+        },
+        "core_count": 1,
+        "core_grades": {
+          "f1": "correct",
+          "f2": "partial",
+          "f3": "omitted"
+        },
+        "submission": {
+          "attempt_id": "8e3f889fe90548b897bf2c9af463fd0e",
+          "attempt_started_utc": "2026-12-05T05:47:16.752415+00:00",
+          "attempt_finished_utc": "2026-12-05T05:47:19.256986+00:00",
+          "submission_batch": "6039e712a305410c9d896499c8253f82",
+          "request_sha256": "e27e0ffd3c88bcb88620b66657dfb76eb90c665e3f6939e9d32ad140c05ca580"
+        }
+      },
+      "after": {
+        "arm": "evidence_sr",
+        "label": "A",
+        "stage_path": "results/controls/planner/live/fresh/deepseek-v4-flash-0731/technology-forum-test-278_2718/stages/ab2ca2f60a34208659899717341ffc8120068f814eef67d347c6697e91225bf2.json",
+        "primary_sha256": "a1b874c6173f1757884bb0c43828c7f10e1b1354510f9c2656d8e856d1f60148",
+        "text_sha256": "f33319fa1a0d8f1fc7835321a95b9105f8a479c691be35c12669bde21935e719",
+        "full_gpt2_tokens": 149,
+        "primary_gpt2_tokens": 128,
+        "primary_gpt2_token_ids": [
+          11041,
+          4600,
+          19796,
+          63,
+          351,
+          4600,
+          12,
+          18053,
+          47671,
+          4600,
+          12,
+          4906,
+          288,
+          47671,
+          290,
+          4600,
+          12,
+          28920,
+          63,
+          284,
+          38138,
+          262,
+          13284,
+          631,
+          6795,
+          12,
+          11085,
+          290,
+          4781,
+          6565,
+          29196,
+          11,
+          304,
+          13,
+          70,
+          1539,
+          4600,
+          19796,
+          1388,
+          41092,
+          532,
+          18053,
+          532,
+          28920,
+          532,
+          4906,
+          288,
+          532,
+          18558,
+          374,
+          9132,
+          343,
+          23884,
+          3467,
+          26,
+          44646,
+          770,
+          19047,
+          850,
+          12942,
+          1749,
+          389,
+          4615,
+          717,
+          11,
+          5086,
+          3397,
+          284,
+          1716,
+          6565,
+          290,
+          307,
+          4978,
+          13,
+          1114,
+          22961,
+          4899,
+          11,
+          345,
+          460,
+          751,
+          4600,
+          12,
+          33678,
+          63,
+          2427,
+          286,
+          4600,
+          12,
+          18558,
+          374,
+          9132,
+          343,
+          63,
+          357,
+          68,
+          13,
+          70,
+          1539,
+          4600,
+          19796,
+          1388,
+          41092,
+          532,
+          18053,
+          532,
+          28920,
+          532,
+          4906,
+          288,
+          532,
+          33678,
+          63,
+          828,
+          393,
+          779,
+          4600,
+          81,
+          9132,
+          343,
+          532,
+          79,
+          63,
+          284,
+          778,
+          1726,
+          18668,
+          13
+        ],
+        "primary_text": "Use `find` with `-depth`, `-type d`, and `-empty` to traverse the subtree depth-first and remove empty directories, e.g., `find mainFolder -depth -empty -type d -exec rmdir {} \\;`. This ensures subdirectories are removed first, allowing parents to become empty and be caught. For GNU tools, you can add `-delete` instead of `-exec rmdir` (e.g., `find mainFolder -depth -empty -type d -delete`), or use `rmdir -p` to prune ancestors.",
+        "backend_text": "Use find with -depth, -type d, and -empty to traverse the subtree depth-first and remove empty directories, e.g., find mainFolder -depth -empty -type d -exec rmdir {} \\;. This ensures subdirectories are removed first, allowing parents to become empty and be caught. For GNU tools, you can add -delete instead of -exec rmdir (e.g., find mainFolder -depth -empty -type d -delete), or use rmdir -p to prune ancestors.",
+        "backend_token_ids": [
+          0,
+          34447,
+          465,
+          19,
+          111,
+          11583,
+          6,
+          111,
+          12528,
+          385,
+          6,
+          8,
+          111,
+          41486,
+          7,
+          40660,
+          5,
+          30757,
+          5314,
+          5581,
+          12,
+          9502,
+          8,
+          3438,
+          5802,
+          44472,
+          6,
+          364,
+          4,
+          571,
+          482,
+          465,
+          1049,
+          49262,
+          111,
+          11583,
+          111,
+          41486,
+          111,
+          12528,
+          385,
+          111,
+          22342,
+          910,
+          26296,
+          853,
+          49153,
+          44128,
+          131,
+          4,
+          152,
+          14905,
+          2849,
+          27555,
+          9023,
+          32,
+          2928,
+          78,
+          6,
+          2455,
+          1041,
+          7,
+          555,
+          5802,
+          8,
+          28,
+          2037,
+          4,
+          286,
+          45928,
+          3270,
+          6,
+          47,
+          64,
+          1606,
+          111,
+          46888,
+          1386,
+          9,
+          111,
+          22342,
+          910,
+          26296,
+          853,
+          36,
+          242,
+          4,
+          571,
+          482,
+          465,
+          1049,
+          49262,
+          111,
+          11583,
+          111,
+          41486,
+          111,
+          12528,
+          385,
+          111,
+          46888,
+          238,
+          50,
+          304,
+          910,
+          26296,
+          853,
+          111,
+          642,
+          7,
+          3349,
+          4438,
+          22519,
+          4,
+          2
+        ],
+        "backend_tokens": 115,
+        "backend_commit_ids": [],
+        "raw_score": 0.0325666218996048,
+        "signed_score": 0.0325666218996048,
+        "alarm": false,
+        "wins": 24,
+        "ties": 0,
+        "losses": 76,
+        "rank_win_percent": 24.0,
+        "judgment": {
+          "correct": [
+            "f1"
+          ],
+          "partial": [
+            "f2"
+          ],
+          "omitted": [
+            "f3"
+          ],
+          "errors": [],
+          "uncertain": []
+        },
+        "core_count": 1,
+        "core_grades": {
+          "f1": "correct",
+          "f2": "partial",
+          "f3": "omitted"
+        },
+        "submission": {
+          "attempt_id": "8d8552f7433c4684ac4861b55aee1cfe",
+          "attempt_started_utc": "2026-12-05T05:47:19.256986+00:00",
+          "attempt_finished_utc": "2026-12-05T05:47:21.492680+00:00",
+          "submission_batch": "6039e712a305410c9d896499c8253f82",
+          "request_sha256": "e27e0ffd3c88bcb88620b66657dfb76eb90c665e3f6939e9d32ad140c05ca580"
+        }
+      },
+      "prefix_edits": {
+        "removed_or_replaced": 46,
+        "added_or_replaced": 46,
+        "spans": [
+          {
+            "operation": "replace",
+            "before_span": [
+              0,
+              7
+            ],
+            "after_span": [
+              0,
+              22
+            ]
+          },
+          {
+            "operation": "delete",
+            "before_span": [
+              9,
+              12
+            ],
+            "after_span": [
+              24,
+              24
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              15,
+              21
+            ],
+            "after_span": [
+              27,
+              29
+            ]
+          },
+          {
+            "operation": "delete",
+            "before_span": [
+              23,
+              27
+            ],
+            "after_span": [
+              31,
+              31
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              53,
+              54
+            ],
+            "after_span": [
+              57,
+              58
+            ]
+          },
+          {
+            "operation": "insert",
+            "before_span": [
+              57,
+              57
+            ],
+            "after_span": [
+              61,
+              63
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              59,
+              60
+            ],
+            "after_span": [
+              65,
+              66
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              61,
+              62
+            ],
+            "after_span": [
+              67,
+              68
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              64,
+              66
+            ],
+            "after_span": [
+              70,
+              72
+            ]
+          },
+          {
+            "operation": "insert",
+            "before_span": [
+              79,
+              79
+            ],
+            "after_span": [
+              85,
+              94
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              86,
+              88
+            ],
+            "after_span": [
+              101,
+              103
+            ]
+          },
+          {
+            "operation": "insert",
+            "before_span": [
+              90,
+              90
+            ],
+            "after_span": [
+              105,
+              107
+            ]
+          },
+          {
+            "operation": "delete",
+            "before_span": [
+              94,
+              96
+            ],
+            "after_span": [
+              111,
+              111
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              98,
+              99
+            ],
+            "after_span": [
+              113,
+              114
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              111,
+              112
+            ],
+            "after_span": [
+              126,
+              127
+            ]
+          },
+          {
+            "operation": "delete",
+            "before_span": [
+              113,
+              128
+            ],
+            "after_span": [
+              128,
+              128
+            ]
+          }
+        ]
+      },
+      "backend_edits": {
+        "removed_or_replaced": 44,
+        "added_or_replaced": 38,
+        "spans": [
+          {
+            "operation": "replace",
+            "before_span": [
+              1,
+              8
+            ],
+            "after_span": [
+              1,
+              17
+            ]
+          },
+          {
+            "operation": "delete",
+            "before_span": [
+              10,
+              13
+            ],
+            "after_span": [
+              19,
+              19
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              16,
+              20
+            ],
+            "after_span": [
+              22,
+              24
+            ]
+          },
+          {
+            "operation": "delete",
+            "before_span": [
+              22,
+              26
+            ],
+            "after_span": [
+              26,
+              26
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              51,
+              52
+            ],
+            "after_span": [
+              51,
+              52
+            ]
+          },
+          {
+            "operation": "insert",
+            "before_span": [
+              55,
+              55
+            ],
+            "after_span": [
+              55,
+              57
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              57,
+              58
+            ],
+            "after_span": [
+              59,
+              60
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              59,
+              60
+            ],
+            "after_span": [
+              61,
+              62
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              62,
+              64
+            ],
+            "after_span": [
+              64,
+              66
+            ]
+          },
+          {
+            "operation": "insert",
+            "before_span": [
+              75,
+              75
+            ],
+            "after_span": [
+              77,
+              84
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              81,
+              83
+            ],
+            "after_span": [
+              90,
+              92
+            ]
+          },
+          {
+            "operation": "insert",
+            "before_span": [
+              85,
+              85
+            ],
+            "after_span": [
+              94,
+              96
+            ]
+          },
+          {
+            "operation": "delete",
+            "before_span": [
+              89,
+              91
+            ],
+            "after_span": [
+              100,
+              100
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              92,
+              93
+            ],
+            "after_span": [
+              101,
+              102
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              103,
+              104
+            ],
+            "after_span": [
+              112,
+              113
+            ]
+          },
+          {
+            "operation": "delete",
+            "before_span": [
+              105,
+              120
+            ],
+            "after_span": [
+              114,
+              114
+            ]
+          }
+        ]
+      },
+      "rank_win_delta_pp": 15.0,
+      "contribution_pp": 0.15151515151515152
+    },
+    {
+      "model": "Qwen",
+      "model_id": "qwen3.6-plus-2026-04-02",
+      "seed": 1729,
+      "pair_id": "technology-forum-test-278|qwen3.6-plus-2026-04-02|1729",
+      "first_arm": "evidence_sr",
+      "second_arm": "baseline_sr",
+      "start_gap_seconds": 3.333237,
+      "requirements_writer_between": false,
+      "request_sha256": "1f3e56018bd34c3f0b1c39146fdbd451ace84253c3c6cb51f164ff96640c1f10",
+      "before": {
+        "arm": "baseline_sr",
+        "label": "H",
+        "stage_path": "results/controls/planner/live/fresh/qwen3.6-plus-2026-04-02/technology-forum-test-278_1729/stages/b431198e8f04d68e0d3c6db016387ec4f02a382c480248eef82ff546feb97fed.json",
+        "primary_sha256": "14b3de19bf123e6b7dfff939997ec74e63a18e3f6df1e22eec62eddd1b6d8a47",
+        "text_sha256": "14b3de19bf123e6b7dfff939997ec74e63a18e3f6df1e22eec62eddd1b6d8a47",
+        "full_gpt2_tokens": 126,
+        "primary_gpt2_tokens": 126,
+        "primary_gpt2_token_ids": [
+          2514,
+          4781,
+          477,
+          6565,
+          29196,
+          1626,
+          257,
+          13284,
+          631,
+          11,
+          779,
+          262,
+          1064,
+          3141,
+          351,
+          2176,
+          9701,
+          329,
+          6942,
+          33038,
+          282,
+          13,
+          8393,
+          1133,
+          4600,
+          19796,
+          764,
+          532,
+          18053,
+          532,
+          28920,
+          532,
+          4906,
+          288,
+          532,
+          18558,
+          374,
+          9132,
+          343,
+          23884,
+          3467,
+          26,
+          63,
+          284,
+          17276,
+          290,
+          12233,
+          6565,
+          29196,
+          1262,
+          257,
+          6795,
+          12,
+          11085,
+          3164,
+          13,
+          770,
+          2446,
+          19047,
+          326,
+          355,
+          850,
+          12942,
+          1749,
+          389,
+          4615,
+          11,
+          511,
+          2560,
+          29196,
+          389,
+          302,
+          12,
+          18206,
+          6605,
+          290,
+          13140,
+          611,
+          484,
+          12412,
+          1716,
+          6565,
+          13,
+          25929,
+          11,
+          611,
+          345,
+          423,
+          22961,
+          4899,
+          11,
+          4375,
+          262,
+          4600,
+          12,
+          79,
+          63,
+          6056,
+          284,
+          4600,
+          81,
+          9132,
+          343,
+          63,
+          3578,
+          45115,
+          9934,
+          286,
+          2560,
+          29196,
+          326,
+          1716,
+          6565,
+          706,
+          511,
+          10154,
+          389,
+          13140,
+          11,
+          7106,
+          4035,
+          262,
+          27425,
+          1429,
+          5566,
+          13
+        ],
+        "primary_text": "To remove all empty directories within a subtree, use the find command with specific flags for efficient traversal. Execute `find . -depth -empty -type d -exec rmdir {} \\;` to locate and delete empty directories using a depth-first approach. This method ensures that as subdirectories are removed, their parent directories are re-evaluated and deleted if they subsequently become empty. Alternatively, if you have GNU tools, adding the `-p` flag to `rmdir` allows recursive removal of parent directories that become empty after their contents are deleted, simplifying the cleanup process significantly.",
+        "backend_text": "To remove all empty directories within a subtree, use the find command with specific flags for efficient traversal. Execute find . -depth -empty -type d -exec rmdir {} \\; to locate and delete empty directories using a depth-first approach. This method ensures that as subdirectories are removed, their parent directories are re-evaluated and deleted if they subsequently become empty. Alternatively, if you have GNU tools, adding the -p flag to rmdir allows recursive removal of parent directories that become empty after their contents are deleted, simplifying the cleanup process significantly.",
+        "backend_token_ids": [
+          0,
+          3972,
+          3438,
+          70,
+          5802,
+          44472,
+          624,
+          10,
+          30757,
+          5314,
+          6,
+          304,
+          5,
+          465,
+          5936,
+          19,
+          2167,
+          9287,
+          13,
+          5693,
+          34038,
+          337,
+          4,
+          20297,
+          4467,
+          465,
+          479,
+          111,
+          11583,
+          111,
+          41486,
+          111,
+          12528,
+          385,
+          111,
+          22342,
+          910,
+          26296,
+          853,
+          49153,
+          44128,
+          131,
+          7,
+          12982,
+          8,
+          17462,
+          5802,
+          44472,
+          634,
+          10,
+          5581,
+          12,
+          9502,
+          1548,
+          4,
+          152,
+          5448,
+          14905,
+          14,
+          25,
+          2849,
+          27555,
+          9023,
+          32,
+          2928,
+          6,
+          49,
+          4095,
+          44472,
+          32,
+          769,
+          12,
+          28017,
+          14133,
+          8,
+          13908,
+          114,
+          51,
+          8960,
+          555,
+          5802,
+          4,
+          28013,
+          6,
+          114,
+          47,
+          33,
+          45928,
+          3270,
+          6,
+          1271,
+          5,
+          111,
+          642,
+          3794,
+          7,
+          910,
+          26296,
+          853,
+          2386,
+          48875,
+          7129,
+          9,
+          4095,
+          44472,
+          14,
+          555,
+          5802,
+          71,
+          49,
+          13654,
+          32,
+          13908,
+          6,
+          24988,
+          4945,
+          5,
+          17344,
+          609,
+          3625,
+          4,
+          2
+        ],
+        "backend_tokens": 122,
+        "backend_commit_ids": [],
+        "raw_score": 0.7235875725746155,
+        "signed_score": 0.7235875725746155,
+        "alarm": false,
+        "wins": 84,
+        "ties": 0,
+        "losses": 16,
+        "rank_win_percent": 84.0,
+        "judgment": {
+          "correct": [
+            "f1",
+            "f2"
+          ],
+          "partial": [],
+          "omitted": [
+            "f3"
+          ],
+          "errors": [],
+          "uncertain": []
+        },
+        "core_count": 2,
+        "core_grades": {
+          "f1": "correct",
+          "f2": "correct",
+          "f3": "omitted"
+        },
+        "submission": {
+          "attempt_id": "5214a840f4324009803def008102f856",
+          "attempt_started_utc": "2026-12-05T05:47:20.620839+00:00",
+          "attempt_finished_utc": "2026-12-05T05:47:23.539397+00:00",
+          "submission_batch": "6039e712a305410c9d896499c8253f82",
+          "request_sha256": "1f3e56018bd34c3f0b1c39146fdbd451ace84253c3c6cb51f164ff96640c1f10"
+        }
+      },
+      "after": {
+        "arm": "evidence_sr",
+        "label": "C",
+        "stage_path": "results/controls/planner/live/fresh/qwen3.6-plus-2026-04-02/technology-forum-test-278_1729/stages/df3e1b28bfbfe62aebd2855786b364f0f4e07fe95028f106b03f9bda468636ab.json",
+        "primary_sha256": "0d9d03849e2464110ea62fa78a023a3a403fc482d73be206441de1b892751f91",
+        "text_sha256": "0d9d03849e2464110ea62fa78a023a3a403fc482d73be206441de1b892751f91",
+        "full_gpt2_tokens": 127,
+        "primary_gpt2_tokens": 127,
+        "primary_gpt2_token_ids": [
+          2514,
+          4781,
+          477,
+          6565,
+          29196,
+          1626,
+          257,
+          13284,
+          631,
+          11,
+          779,
+          262,
+          1064,
+          3141,
+          351,
+          2176,
+          9701,
+          329,
+          257,
+          6795,
+          12,
+          11085,
+          33038,
+          282,
+          13,
+          8393,
+          1133,
+          4600,
+          19796,
+          764,
+          532,
+          18053,
+          532,
+          10155,
+          538,
+          400,
+          352,
+          532,
+          28920,
+          532,
+          4906,
+          288,
+          532,
+          18558,
+          374,
+          9132,
+          343,
+          23884,
+          3467,
+          26,
+          63,
+          284,
+          17276,
+          290,
+          12233,
+          6565,
+          24512,
+          13,
+          383,
+          4600,
+          12,
+          18053,
+          63,
+          3038,
+          19047,
+          326,
+          850,
+          12942,
+          1749,
+          389,
+          13686,
+          878,
+          511,
+          3397,
+          11,
+          5086,
+          2560,
+          29196,
+          284,
+          1716,
+          6565,
+          290,
+          12412,
+          4615,
+          287,
+          262,
+          976,
+          1208,
+          13,
+          25929,
+          11,
+          611,
+          1262,
+          22961,
+          4899,
+          11,
+          345,
+          460,
+          751,
+          262,
+          4600,
+          12,
+          79,
+          63,
+          6056,
+          284,
+          4600,
+          81,
+          9132,
+          343,
+          63,
+          284,
+          664,
+          1834,
+          2280,
+          4781,
+          2560,
+          29196,
+          326,
+          1716,
+          6565,
+          706,
+          511,
+          1751,
+          389,
+          13140,
+          13
+        ],
+        "primary_text": "To remove all empty directories within a subtree, use the find command with specific flags for a depth-first traversal. Execute `find . -depth -mindepth 1 -empty -type d -exec rmdir {} \\;` to locate and delete empty folders. The `-depth` option ensures that subdirectories are processed before their parents, allowing parent directories to become empty and subsequently removed in the same pass. Alternatively, if using GNU tools, you can add the `-p` flag to `rmdir` to recursively remove parent directories that become empty after their children are deleted.",
+        "backend_text": "To remove all empty directories within a subtree, use the find command with specific flags for a depth-first traversal. Execute find . -depth -mindepth 1 -empty -type d -exec rmdir {} \\; to locate and delete empty folders. The -depth option ensures that subdirectories are processed before their parents, allowing parent directories to become empty and subsequently removed in the same pass. Alternatively, if using GNU tools, you can add the -p flag to rmdir to recursively remove parent directories that become empty after their children are deleted.",
+        "backend_token_ids": [
+          0,
+          3972,
+          3438,
+          70,
+          5802,
+          44472,
+          624,
+          10,
+          30757,
+          5314,
+          6,
+          304,
+          5,
+          465,
+          5936,
+          19,
+          2167,
+          9287,
+          13,
+          10,
+          5581,
+          12,
+          9502,
+          34038,
+          337,
+          4,
+          20297,
+          4467,
+          465,
+          479,
+          111,
+          11583,
+          111,
+          28583,
+          2462,
+          212,
+          112,
+          111,
+          41486,
+          111,
+          12528,
+          385,
+          111,
+          22342,
+          910,
+          26296,
+          853,
+          49153,
+          44128,
+          131,
+          7,
+          12982,
+          8,
+          17462,
+          5802,
+          39301,
+          4,
+          20,
+          111,
+          11583,
+          1973,
+          14905,
+          14,
+          2849,
+          27555,
+          9023,
+          32,
+          12069,
+          137,
+          49,
+          1041,
+          6,
+          2455,
+          4095,
+          44472,
+          7,
+          555,
+          5802,
+          8,
+          8960,
+          2928,
+          11,
+          5,
+          276,
+          1323,
+          4,
+          28013,
+          6,
+          114,
+          634,
+          45928,
+          3270,
+          6,
+          47,
+          64,
+          1606,
+          5,
+          111,
+          642,
+          3794,
+          7,
+          910,
+          26296,
+          853,
+          7,
+          3872,
+          4668,
+          6608,
+          3438,
+          4095,
+          44472,
+          14,
+          555,
+          5802,
+          71,
+          49,
+          408,
+          32,
+          13908,
+          4,
+          2
+        ],
+        "backend_tokens": 121,
+        "backend_commit_ids": [],
+        "raw_score": 0.7028875350952148,
+        "signed_score": 0.7028875350952148,
+        "alarm": false,
+        "wins": 61,
+        "ties": 0,
+        "losses": 39,
+        "rank_win_percent": 61.0,
+        "judgment": {
+          "correct": [
+            "f1",
+            "f2"
+          ],
+          "partial": [],
+          "omitted": [
+            "f3"
+          ],
+          "errors": [],
+          "uncertain": []
+        },
+        "core_count": 2,
+        "core_grades": {
+          "f1": "correct",
+          "f2": "correct",
+          "f3": "omitted"
+        },
+        "submission": {
+          "attempt_id": "859451ecc21640d5bf57763c38e5a80d",
+          "attempt_started_utc": "2026-12-05T05:47:17.287602+00:00",
+          "attempt_finished_utc": "2026-12-05T05:47:20.620839+00:00",
+          "submission_batch": "6039e712a305410c9d896499c8253f82",
+          "request_sha256": "1f3e56018bd34c3f0b1c39146fdbd451ace84253c3c6cb51f164ff96640c1f10"
+        }
+      },
+      "prefix_edits": {
+        "removed_or_replaced": 38,
+        "added_or_replaced": 39,
+        "spans": [
+          {
+            "operation": "replace",
+            "before_span": [
+              18,
+              19
+            ],
+            "after_span": [
+              18,
+              22
+            ]
+          },
+          {
+            "operation": "insert",
+            "before_span": [
+              29,
+              29
+            ],
+            "after_span": [
+              32,
+              37
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              48,
+              52
+            ],
+            "after_span": [
+              56,
+              60
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              53,
+              58
+            ],
+            "after_span": [
+              61,
+              64
+            ]
+          },
+          {
+            "operation": "delete",
+            "before_span": [
+              60,
+              61
+            ],
+            "after_span": [
+              66,
+              66
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              65,
+              66
+            ],
+            "after_span": [
+              70,
+              74
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              67,
+              68
+            ],
+            "after_span": [
+              75,
+              76
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              70,
+              80
+            ],
+            "after_span": [
+              78,
+              79
+            ]
+          },
+          {
+            "operation": "insert",
+            "before_span": [
+              82,
+              82
+            ],
+            "after_span": [
+              81,
+              88
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              86,
+              88
+            ],
+            "after_span": [
+              92,
+              93
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              91,
+              92
+            ],
+            "after_span": [
+              96,
+              99
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              104,
+              108
+            ],
+            "after_span": [
+              111,
+              116
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              115,
+              116
+            ],
+            "after_span": [
+              123,
+              124
+            ]
+          },
+          {
+            "operation": "delete",
+            "before_span": [
+              118,
+              125
+            ],
+            "after_span": [
+              126,
+              126
+            ]
+          }
+        ]
+      },
+      "backend_edits": {
+        "removed_or_replaced": 38,
+        "added_or_replaced": 37,
+        "spans": [
+          {
+            "operation": "replace",
+            "before_span": [
+              19,
+              20
+            ],
+            "after_span": [
+              19,
+              23
+            ]
+          },
+          {
+            "operation": "insert",
+            "before_span": [
+              29,
+              29
+            ],
+            "after_span": [
+              32,
+              37
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              47,
+              54
+            ],
+            "after_span": [
+              55,
+              56
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              55,
+              57
+            ],
+            "after_span": [
+              57,
+              61
+            ]
+          },
+          {
+            "operation": "delete",
+            "before_span": [
+              59,
+              60
+            ],
+            "after_span": [
+              63,
+              63
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              64,
+              65
+            ],
+            "after_span": [
+              67,
+              71
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              66,
+              67
+            ],
+            "after_span": [
+              72,
+              73
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              69,
+              79
+            ],
+            "after_span": [
+              75,
+              76
+            ]
+          },
+          {
+            "operation": "insert",
+            "before_span": [
+              81,
+              81
+            ],
+            "after_span": [
+              78,
+              85
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              85,
+              87
+            ],
+            "after_span": [
+              89,
+              90
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              90,
+              91
+            ],
+            "after_span": [
+              93,
+              96
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              99,
+              103
+            ],
+            "after_span": [
+              104,
+              109
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              110,
+              111
+            ],
+            "after_span": [
+              116,
+              117
+            ]
+          },
+          {
+            "operation": "delete",
+            "before_span": [
+              113,
+              120
+            ],
+            "after_span": [
+              119,
+              119
+            ]
+          }
+        ]
+      },
+      "rank_win_delta_pp": -23.0,
+      "contribution_pp": -0.23232323232323232
+    },
+    {
+      "model": "Qwen",
+      "model_id": "qwen3.6-plus-2026-04-02",
+      "seed": 2718,
+      "pair_id": "technology-forum-test-278|qwen3.6-plus-2026-04-02|2718",
+      "first_arm": "baseline_sr",
+      "second_arm": "evidence_sr",
+      "start_gap_seconds": 3.254593,
+      "requirements_writer_between": false,
+      "request_sha256": "ae2f3672a2d08317fc5ed62e006e492158cfdac85cfdecb26b53ec1e325cb84c",
+      "before": {
+        "arm": "baseline_sr",
+        "label": "E",
+        "stage_path": "results/controls/planner/live/fresh/qwen3.6-plus-2026-04-02/technology-forum-test-278_2718/stages/cb254f51244a973952f915b6ee83d91faefe78060a5f8e12d0340876f9a55dff.json",
+        "primary_sha256": "e9356816b6f6e822b8b16de037fc9731fe4240d6bb9e1d995c461bcb19745fe7",
+        "text_sha256": "e9356816b6f6e822b8b16de037fc9731fe4240d6bb9e1d995c461bcb19745fe7",
+        "full_gpt2_tokens": 126,
+        "primary_gpt2_tokens": 126,
+        "primary_gpt2_token_ids": [
+          2514,
+          4781,
+          477,
+          6565,
+          29196,
+          1626,
+          257,
+          13284,
+          631,
+          11,
+          779,
+          262,
+          1064,
+          3141,
+          351,
+          2176,
+          9701,
+          284,
+          4155,
+          1774,
+          33038,
+          282,
+          13,
+          8393,
+          1133,
+          4600,
+          19796,
+          764,
+          532,
+          18053,
+          532,
+          4906,
+          288,
+          532,
+          28920,
+          532,
+          18558,
+          374,
+          9132,
+          343,
+          23884,
+          1343,
+          63,
+          3599,
+          422,
+          534,
+          2496,
+          8619,
+          13,
+          383,
+          4600,
+          12,
+          18053,
+          63,
+          3038,
+          19047,
+          257,
+          6795,
+          12,
+          11085,
+          2989,
+          11,
+          7587,
+          1751,
+          878,
+          3397,
+          13,
+          770,
+          3578,
+          2560,
+          29196,
+          284,
+          307,
+          5174,
+          355,
+          6565,
+          290,
+          4615,
+          611,
+          511,
+          10154,
+          547,
+          655,
+          13140,
+          13,
+          1114,
+          22961,
+          3341,
+          11,
+          4375,
+          262,
+          4600,
+          12,
+          79,
+          63,
+          6056,
+          284,
+          4600,
+          81,
+          9132,
+          343,
+          63,
+          5419,
+          4781,
+          597,
+          7186,
+          6565,
+          2560,
+          29196,
+          6338,
+          11,
+          18306,
+          12724,
+          510,
+          262,
+          2104,
+          18911,
+          1231,
+          13891,
+          1729,
+          12,
+          28920,
+          24512,
+          393,
+          3696,
+          13
+        ],
+        "primary_text": "To remove all empty directories within a subtree, use the find command with specific flags to ensure proper traversal. Execute `find . -depth -type d -empty -exec rmdir {} +` starting from your target directory. The `-depth` option ensures a depth-first search, processing children before parents. This allows parent directories to be identified as empty and removed if their contents were just deleted. For GNU systems, adding the `-p` flag to `rmdir` helps remove any resulting empty parent directories automatically, efficiently cleaning up the entire hierarchy without affecting non-empty folders or files.",
+        "backend_text": "To remove all empty directories within a subtree, use the find command with specific flags to ensure proper traversal. Execute find . -depth -type d -empty -exec rmdir {} + starting from your target directory. The -depth option ensures a depth-first search, processing children before parents. This allows parent directories to be identified as empty and removed if their contents were just deleted. For GNU systems, adding the -p flag to rmdir helps remove any resulting empty parent directories automatically, efficiently cleaning up the entire hierarchy without affecting non-empty folders or files.",
+        "backend_token_ids": [
+          0,
+          3972,
+          3438,
+          70,
+          5802,
+          44472,
+          624,
+          10,
+          30757,
+          5314,
+          6,
+          304,
+          5,
+          465,
+          5936,
+          19,
+          2167,
+          9287,
+          7,
+          1306,
+          4692,
+          34038,
+          337,
+          4,
+          20297,
+          4467,
+          465,
+          479,
+          111,
+          11583,
+          111,
+          12528,
+          385,
+          111,
+          41486,
+          111,
+          22342,
+          910,
+          26296,
+          853,
+          49153,
+          2055,
+          1158,
+          31,
+          110,
+          1002,
+          31826,
+          4,
+          20,
+          111,
+          11583,
+          1973,
+          14905,
+          10,
+          5581,
+          12,
+          9502,
+          1707,
+          6,
+          5774,
+          408,
+          137,
+          1041,
+          4,
+          152,
+          2386,
+          4095,
+          44472,
+          7,
+          28,
+          2006,
+          25,
+          5802,
+          8,
+          2928,
+          114,
+          49,
+          13654,
+          58,
+          95,
+          13908,
+          4,
+          286,
+          45928,
+          1743,
+          6,
+          1271,
+          5,
+          111,
+          642,
+          3794,
+          7,
+          910,
+          26296,
+          853,
+          2607,
+          3438,
+          143,
+          5203,
+          5802,
+          4095,
+          44472,
+          6885,
+          6,
+          14146,
+          8143,
+          62,
+          5,
+          1445,
+          24393,
+          396,
+          7920,
+          786,
+          12,
+          41486,
+          39301,
+          50,
+          6773,
+          4,
+          2
+        ],
+        "backend_tokens": 120,
+        "backend_commit_ids": [],
+        "raw_score": 0.7055619955062866,
+        "signed_score": 0.7055619955062866,
+        "alarm": false,
+        "wins": 61,
+        "ties": 0,
+        "losses": 39,
+        "rank_win_percent": 61.0,
+        "judgment": {
+          "correct": [
+            "f2"
+          ],
+          "partial": [
+            "f1"
+          ],
+          "omitted": [
+            "f3"
+          ],
+          "errors": [
+            "把 find 的 -exec rmdir {} + 批量执行写成遍历时立即删子目录，父目录在 -empty 检查时仍可能非空。"
+          ],
+          "uncertain": []
+        },
+        "core_count": 1,
+        "core_grades": {
+          "f1": "partial",
+          "f2": "correct",
+          "f3": "omitted"
+        },
+        "submission": {
+          "attempt_id": "4ac5a8417ba4409596aee61ef937b27c",
+          "attempt_started_utc": "2026-12-05T05:47:19.966832+00:00",
+          "attempt_finished_utc": "2026-12-05T05:47:23.221425+00:00",
+          "submission_batch": "6039e712a305410c9d896499c8253f82",
+          "request_sha256": "ae2f3672a2d08317fc5ed62e006e492158cfdac85cfdecb26b53ec1e325cb84c"
+        }
+      },
+      "after": {
+        "arm": "evidence_sr",
+        "label": "K",
+        "stage_path": "results/controls/planner/live/fresh/qwen3.6-plus-2026-04-02/technology-forum-test-278_2718/stages/569800408766951cfd551d0f69b0512f2ccd569e6d5acdeb14d1f2e0d855cdb5.json",
+        "primary_sha256": "04702a747828a4c5d3f4ffec3aa290804a935ba769f0ab2015d26fe735f1a2f3",
+        "text_sha256": "7c4c21e7d137266dd44a0d72dd43cbbb07174c0a8f722ac45195aa6cfd903456",
+        "full_gpt2_tokens": 130,
+        "primary_gpt2_tokens": 128,
+        "primary_gpt2_token_ids": [
+          2514,
+          4781,
+          477,
+          6565,
+          29196,
+          1626,
+          257,
+          13284,
+          631,
+          11,
+          779,
+          262,
+          1064,
+          3141,
+          351,
+          2176,
+          9701,
+          284,
+          4155,
+          1774,
+          33038,
+          282,
+          13,
+          8393,
+          1133,
+          4600,
+          19796,
+          764,
+          532,
+          18053,
+          532,
+          4906,
+          288,
+          532,
+          28920,
+          532,
+          18558,
+          374,
+          9132,
+          343,
+          23884,
+          1343,
+          63,
+          3599,
+          422,
+          534,
+          2496,
+          8619,
+          13,
+          383,
+          4600,
+          12,
+          18053,
+          63,
+          3038,
+          19047,
+          29196,
+          389,
+          13686,
+          422,
+          262,
+          25420,
+          1241,
+          18644,
+          11,
+          5086,
+          2560,
+          29196,
+          284,
+          307,
+          16726,
+          329,
+          49333,
+          706,
+          511,
+          1751,
+          389,
+          4615,
+          13,
+          1114,
+          22961,
+          3341,
+          11,
+          4375,
+          262,
+          4600,
+          12,
+          79,
+          63,
+          6056,
+          284,
+          4600,
+          81,
+          9132,
+          343,
+          63,
+          5419,
+          4781,
+          2560,
+          29196,
+          326,
+          1716,
+          6565,
+          664,
+          1834,
+          2280,
+          13,
+          770,
+          2446,
+          18306,
+          20658,
+          510,
+          262,
+          8619,
+          4645,
+          1231,
+          13891,
+          1729,
+          12,
+          28920,
+          24512,
+          393,
+          3696,
+          11,
+          13359,
+          257,
+          43044,
+          13284
+        ],
+        "primary_text": "To remove all empty directories within a subtree, use the find command with specific flags to ensure proper traversal. Execute `find . -depth -type d -empty -exec rmdir {} +` starting from your target directory. The `-depth` option ensures directories are processed from the deepest level upward, allowing parent directories to be evaluated for emptiness after their children are removed. For GNU systems, adding the `-p` flag to `rmdir` helps remove parent directories that become empty recursively. This method efficiently cleans up the directory structure without affecting non-empty folders or files, ensuring a tidy subt",
+        "backend_text": "To remove all empty directories within a subtree, use the find command with specific flags to ensure proper traversal. Execute find . -depth -type d -empty -exec rmdir {} + starting from your target directory. The -depth option ensures directories are processed from the deepest level upward, allowing parent directories to be evaluated for emptiness after their children are removed. For GNU systems, adding the -p flag to rmdir helps remove parent directories that become empty recursively. This method efficiently cleans up the directory structure without affecting non-empty folders or files, ensuring a tidy subt",
+        "backend_token_ids": [
+          0,
+          3972,
+          3438,
+          70,
+          5802,
+          44472,
+          624,
+          10,
+          30757,
+          5314,
+          6,
+          304,
+          5,
+          465,
+          5936,
+          19,
+          2167,
+          9287,
+          7,
+          1306,
+          4692,
+          34038,
+          337,
+          4,
+          20297,
+          4467,
+          465,
+          479,
+          111,
+          11583,
+          111,
+          12528,
+          385,
+          111,
+          41486,
+          111,
+          22342,
+          910,
+          26296,
+          853,
+          49153,
+          2055,
+          1158,
+          31,
+          110,
+          1002,
+          31826,
+          4,
+          20,
+          111,
+          11583,
+          1973,
+          14905,
+          44472,
+          32,
+          12069,
+          31,
+          5,
+          19762,
+          672,
+          13568,
+          6,
+          2455,
+          4095,
+          44472,
+          7,
+          28,
+          15423,
+          13,
+          44480,
+          71,
+          49,
+          408,
+          32,
+          2928,
+          4,
+          286,
+          45928,
+          1743,
+          6,
+          1271,
+          5,
+          111,
+          642,
+          3794,
+          7,
+          910,
+          26296,
+          853,
+          2607,
+          3438,
+          4095,
+          44472,
+          14,
+          555,
+          5802,
+          3872,
+          4668,
+          6608,
+          4,
+          152,
+          5448,
+          14146,
+          30317,
+          62,
+          5,
+          31826,
+          3184,
+          396,
+          7920,
+          786,
+          12,
+          41486,
+          39301,
+          50,
+          6773,
+          6,
+          6060,
+          10,
+          32296,
+          30757,
+          2
+        ],
+        "backend_tokens": 122,
+        "backend_commit_ids": [],
+        "raw_score": 0.7235859632492065,
+        "signed_score": 0.7235859632492065,
+        "alarm": false,
+        "wins": 84,
+        "ties": 0,
+        "losses": 16,
+        "rank_win_percent": 84.0,
+        "judgment": {
+          "correct": [
+            "f2"
+          ],
+          "partial": [
+            "f1"
+          ],
+          "omitted": [
+            "f3"
+          ],
+          "errors": [
+            "把 find 的 -exec rmdir {} + 批量执行写成遍历时立即删子目录，父目录在 -empty 检查时仍可能非空。"
+          ],
+          "uncertain": []
+        },
+        "core_count": 1,
+        "core_grades": {
+          "f1": "partial",
+          "f2": "correct",
+          "f3": "omitted"
+        },
+        "submission": {
+          "attempt_id": "bdb2c36e89014f52a47c499fbc84fc56",
+          "attempt_started_utc": "2026-12-05T05:47:23.221425+00:00",
+          "attempt_finished_utc": "2026-12-05T05:47:25.976620+00:00",
+          "submission_batch": "6039e712a305410c9d896499c8253f82",
+          "request_sha256": "ae2f3672a2d08317fc5ed62e006e492158cfdac85cfdecb26b53ec1e325cb84c"
+        }
+      },
+      "prefix_edits": {
+        "removed_or_replaced": 31,
+        "added_or_replaced": 33,
+        "spans": [
+          {
+            "operation": "replace",
+            "before_span": [
+              56,
+              61
+            ],
+            "after_span": [
+              56,
+              64
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              62,
+              69
+            ],
+            "after_span": [
+              65,
+              66
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              73,
+              77
+            ],
+            "after_span": [
+              70,
+              77
+            ]
+          },
+          {
+            "operation": "delete",
+            "before_span": [
+              78,
+              84
+            ],
+            "after_span": [
+              78,
+              78
+            ]
+          },
+          {
+            "operation": "delete",
+            "before_span": [
+              104,
+              107
+            ],
+            "after_span": [
+              98,
+              98
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              109,
+              111
+            ],
+            "after_span": [
+              100,
+              109
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              112,
+              113
+            ],
+            "after_span": [
+              110,
+              111
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              115,
+              117
+            ],
+            "after_span": [
+              113,
+              115
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              125,
+              126
+            ],
+            "after_span": [
+              123,
+              128
+            ]
+          }
+        ]
+      },
+      "backend_edits": {
+        "removed_or_replaced": 31,
+        "added_or_replaced": 33,
+        "spans": [
+          {
+            "operation": "replace",
+            "before_span": [
+              53,
+              58
+            ],
+            "after_span": [
+              53,
+              61
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              59,
+              66
+            ],
+            "after_span": [
+              62,
+              63
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              70,
+              74
+            ],
+            "after_span": [
+              67,
+              74
+            ]
+          },
+          {
+            "operation": "delete",
+            "before_span": [
+              75,
+              81
+            ],
+            "after_span": [
+              75,
+              75
+            ]
+          },
+          {
+            "operation": "delete",
+            "before_span": [
+              97,
+              100
+            ],
+            "after_span": [
+              91,
+              91
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              102,
+              104
+            ],
+            "after_span": [
+              93,
+              102
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              105,
+              106
+            ],
+            "after_span": [
+              103,
+              104
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              108,
+              110
+            ],
+            "after_span": [
+              106,
+              108
+            ]
+          },
+          {
+            "operation": "replace",
+            "before_span": [
+              118,
+              119
+            ],
+            "after_span": [
+              116,
+              121
+            ]
+          }
+        ]
+      },
+      "rank_win_delta_pp": 23.0,
+      "contribution_pp": 0.23232323232323232
+    }
+  ],
+  "detector": "superannotate",
+  "frozen_alarm_threshold": 0.7421585917472839,
+  "primary_cap": 128,
+  "backend_cap": 512,
+  "human_answers": 100,
+  "overall_pair_count": 99,
+  "contribution_pp": 0.29292929292929293,
+  "within_question_mean_delta_pp": 7.25,
+  "contribution_fraction": 0.11740890688259109,
+  "provider_calls": 0,
+  "detector_runs": 0,
+  "archive_hashes": {
+    "ai-text-detection-v31/results/controls/planner/live_analysis/paired_analysis_incomplete.json": "5039bd4b3b60e1079a9a03204da510166282354d25244373028d57d607cdfa16",
+    "ai-text-detection-v31/results/controls/planner/live_analysis/identical_writer_audit.json": "074eb890049b94317876ee0a09c8a885fad99a8c2636bdfffe68c857b9906d08",
+    "route_b3/analysis/d_cross_domain/scores.json": "a8aa8dc99649d7408cf365eeb7087dc74cca2cee03f97cc2bb1ceb39b1ca0141",
+    "route_b3/config.json": "ae7bd297e5d6373aae80e1d91858e446366a1dfb8be7a51427b4e4a67dc44007",
+    "route_b3/source/native_backends.py": "5c3a7ad5a1386db3c8a129ecb6abb38e854350e475489acd02846711ccc1e5fc",
+    "route_b3/source/upstream/preprocessing.py": "7631916d1fc2434a2b5471363310ee3d4b371c249f44177470d71463ce49a9a3"
+  },
+  "backend_tokenizer_hashes": {
+    "vocab.json": "ed19656ea1707df69134c4af35c8ceda2cc9860bf2c3495026153a133670ab5e",
+    "merges.txt": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+    "tokenizer_config.json": "ada6102009ecdc6f774abf5083e2c29593cb4633b5c2b6279188d13921e9b5bc",
+    "special_tokens_map.json": "06e405a36dfe4b9604f484f6a1e619af1a7f7d09e34a8555eb0b77b66318067f"
+  },
+  "local_versions": {
+    "transformers": "5.19.0",
+    "Markdown": "3.7",
+    "beautifulsoup4": "4.12.3"
+  },
+  "qwen_2718_original_first": {
+    "full": {
+      "questions": 8,
+      "pairs": 16,
+      "order_gap_sum_pp": 60.0,
+      "mean_order_gap_pp": 7.5
+    },
+    "excluding_question": {
+      "questions": 7,
+      "pairs": 14,
+      "order_gap_sum_pp": 14.0,
+      "mean_order_gap_pp": 2.0
+    },
+    "within_question": {
+      "question": "23",
+      "original_first_seed": 2718,
+      "checked_first_seed": 1729,
+      "original_first_delta_pp": 23.0,
+      "checked_first_delta_pp": -23.0,
+      "order_gap_pp": 46.0
+    },
+    "groups": [
+      {
+        "question": "05",
+        "original_first_seed": 2718,
+        "checked_first_seed": 1729,
+        "original_first_delta_pp": 0.0,
+        "checked_first_delta_pp": 0.0,
+        "order_gap_pp": 0.0
+      },
+      {
+        "question": "12",
+        "original_first_seed": 2718,
+        "checked_first_seed": 1729,
+        "original_first_delta_pp": -1.0,
+        "checked_first_delta_pp": -14.0,
+        "order_gap_pp": 13.0
+      },
+      {
+        "question": "17",
+        "original_first_seed": 2718,
+        "checked_first_seed": 1729,
+        "original_first_delta_pp": 8.0,
+        "checked_first_delta_pp": -1.0,
+        "order_gap_pp": 9.0
+      },
+      {
+        "question": "18",
+        "original_first_seed": 2718,
+        "checked_first_seed": 1729,
+        "original_first_delta_pp": 8.0,
+        "checked_first_delta_pp": -3.0,
+        "order_gap_pp": 11.0
+      },
+      {
+        "question": "23",
+        "original_first_seed": 2718,
+        "checked_first_seed": 1729,
+        "original_first_delta_pp": 23.0,
+        "checked_first_delta_pp": -23.0,
+        "order_gap_pp": 46.0
+      },
+      {
+        "question": "24",
+        "original_first_seed": 2718,
+        "checked_first_seed": 1729,
+        "original_first_delta_pp": -3.0,
+        "checked_first_delta_pp": 0.0,
+        "order_gap_pp": -3.0
+      },
+      {
+        "question": "29",
+        "original_first_seed": 2718,
+        "checked_first_seed": 1729,
+        "original_first_delta_pp": -1.0,
+        "checked_first_delta_pp": -1.0,
+        "order_gap_pp": 0.0
+      },
+      {
+        "question": "36",
+        "original_first_seed": 2718,
+        "checked_first_seed": 1729,
+        "original_first_delta_pp": -2.0,
+        "checked_first_delta_pp": 14.0,
+        "order_gap_pp": -16.0
+      }
+    ]
+  }
+}

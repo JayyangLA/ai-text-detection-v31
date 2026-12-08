@@ -650,11 +650,13 @@ def planner_question_text_comparison(question, model):
 def planner_writer_pair_diagnostic(question):
     data = read_result(f"planner/readme_q{question}_pair_diagnostic.json")
     q21 = question == "21"
+    q23 = question == "23"
     topics = {
         "21": "Homebrew downgrade from Python 3.7 to 3.6.5.x",
         "22": "Closing background apps on Android 5.0 Lollipop",
+        "23": "Removing empty directories in a subtree",
     }
-    fig = plt.figure(figsize=(11.8, {"21": 5.05, "22": 4.30}[question]))
+    fig = plt.figure(figsize=(11.8, {"21": 5.05, "22": 4.30, "23": 5.55}[question]))
     ax = fig.add_axes((0, 0, 1, 1))
     ax.set(xlim=(0, 1), ylim=(0, 1))
     ax.set_axis_off()
@@ -676,7 +678,7 @@ def planner_writer_pair_diagnostic(question):
     for i, row in enumerate(data["pairs"]):
         y = .727 - .117 * i
         before, after = row["before"], row["after"]
-        if i == 0:
+        if (q23 and row["model"] == "Qwen") or (not q23 and i == 0):
             ax.add_patch(Rectangle((.031, y - .075), .934, .108, facecolor="#eaf3f7", edgecolor="none"))
         ax.hlines(y - .075, .032, .965, color="#dbe4eb", linewidth=.75)
         ax.text(xs[0], y, row["model"], fontsize=11, weight="bold")
@@ -701,6 +703,8 @@ def planner_writer_pair_diagnostic(question):
         ax.text(xs[4], y, f"{' → '.join(facts)}", fontsize=10)
         counts = [len(arm["judgment"]["errors"]) for arm in (before, after)]
         focus_fact = "f2" if q21 else "f3"
+        if q23:
+            focus_fact = "f2" if row["model"] == "DeepSeek" else "f1"
         partial = ""
         if after["core_grades"][focus_fact] == "partial":
             timing = "in both" if before["core_grades"][focus_fact] == "partial" else "after"
@@ -736,9 +740,22 @@ def planner_writer_pair_diagnostic(question):
                 else:
                     reason = f"Fallback · all {len(entry['deleted_points'])} points dropped"
                 ax.text(left, y, reason, fontsize=9.5, color=INK if entry["eligible"] else BASE)
+    else:
+        gaps = data["qwen_2718_original_first"]
+        row, full, kept = (gaps[key] for key in ("within_question", "full", "excluding_question"))
+        ax.text(xs[0], .253, "Qwen · original SR first at seed 2718", fontsize=11, fontweight="bold")
+        note = (f"Q23 order gap: {row['original_first_delta_pp']:+.0f} − ({row['checked_first_delta_pp']:+.0f})"
+                f" = {row['order_gap_pp']:+.0f} pp")
+        ax.text(xs[0], .212, note, fontsize=10, color=INK)
+        ax.text(.430, .212, f"All {full['questions']}: {full['order_gap_sum_pp']:.0f} / {full['questions']} = "
+                f"{full['mean_order_gap_pp']:+.3f} pp   →   "
+                f"Without Q23: {kept['order_gap_sum_pp']:.0f} / {kept['questions']} = {kept['mean_order_gap_pp']:+.3f} pp",
+                fontsize=10, fontweight="bold", color=CHANGED)
+        ax.text(xs[0], .150, "DeepSeek 1729: ancestor removal may leave the subtree (original only). "
+                "Qwen 2718: batched removal timing (both).", fontsize=9, color=BASE)
     ax.text(xs[0], .084, "All values run Original SR → Checked except submission order. Rank wins use 100 frozen human scores.",
             fontsize=9, color=BASE)
-    fact_note = "F3 is omitted in all eight drafts." if q21 else "F2 is omitted in all four drafts."
+    fact_note = "F3 is omitted in all eight drafts." if q21 or q23 else "F2 is omitted in all four drafts."
     ax.text(xs[0], .044, f"−/+ count changed token spans. RoBERTa counts include special tokens. {fact_note}",
             fontsize=9, color=BASE)
     save(fig, f"planner-q{question}-pair-diagnostic.svg")
@@ -773,3 +790,4 @@ if __name__ == "__main__":
     planner_question_text_comparison("21", "qwen")
     planner_writer_pair_diagnostic("21")
     planner_writer_pair_diagnostic("22")
+    planner_writer_pair_diagnostic("23")
