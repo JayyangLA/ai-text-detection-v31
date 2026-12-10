@@ -1,8 +1,8 @@
 # AI Text Detection v31 · 检索、规划与审阅对照
 
-AI Text Detection v31 沿用 AI Text Detection v3的生成流程和六个检测器，在 LFRQA 上逐题核对三个问题：检索片段支持了哪些事实，规划让初稿多答对或漏答了什么，审阅建议让同一份初稿改对或改错了什么。 [AI Text Detection v3 基线](https://github.com/JayyangLA/ai-text-detection-v3) · [工作区导航](WORKSPACE_PATHS.md)
+AI Text Detection v31 是独立的检索、规划与审阅对照项目，在 LFRQA 上逐题核对检索片段、规划和审阅建议对答案与检测结果的影响。仓库自带运行源码和冻结实验输入，可单独克隆并复算。 [工作区导航](WORKSPACE_PATHS.md) · [随库归档与外部资源](reference/README.md)
 
-## 相对 v3 的改进
+## 实验设计与核验
 
 | 环节 | v31 的改动 | 核验证据 |
 |---|---|---|
@@ -156,7 +156,7 @@ R 比较原段落和替换一段证据后的报警率，每臂 16 份答案。M 
 
 **第 19、37、07 题贡献了剩余净差的 65.8%。** 三题合计净增 77 次，剔除后剩余 79 对，差值为 **+0.506 [−1.159, +2.000]** 个百分点。再剔除并列的第 08、17 题，剩余 71 对的差值为 **+0.000 [−1.703, +1.527]**。第 24、33 题是最大的抵消项，分别净减 29 和 19 次。题目按归档贡献事后排序。
 
-表内单位为百分点，区间为 10,000 次按题配对重抽的 95% 百分位区间，未作多重比较调整。沿用原 40 题的抽样框，同题保留的配对共享权重，两个 seed 一起抽。题目对应的人类参照跟随该题重抽，其余 60 份人类参照单独重抽。每次计算贡献时，分母为该次重抽中全部保留配对的权重。使用包含完整源码及冻结档案的本地 v31 工作区和 v3 基线时，运行 `python -B source/planner_residual_auroc.py` 可复算。 [八组、34 题留一和逐对数据](results/controls/planner/readme_identical_writer_residual.json) · [复算脚本](source/planner_residual_auroc.py)
+表内单位为百分点，区间为 10,000 次按题配对重抽的 95% 百分位区间，未作多重比较调整。沿用原 40 题的抽样框，同题保留的配对共享权重，两个 seed 一起抽。题目对应的人类参照跟随该题重抽，其余 60 份人类参照单独重抽。每次计算贡献时，分母为该次重抽中全部保留配对的权重。使用包含完整冻结档案的 v31 工作区时，运行 `python -B source/planner_residual_auroc.py` 可复算。 [八组、34 题留一和逐对数据](results/controls/planner/readme_identical_writer_residual.json) · [复算脚本](source/planner_residual_auroc.py)
 
 #### 第 19、37、07 题逐对初稿对照
 
@@ -166,7 +166,7 @@ R 比较原段落和替换一段证据后的报警率，每臂 16 份答案。M 
 
 **盲评有变化的配对。** 第 37 题 Qwen 1729 和 2718 对 F3（检验单元是否符合预期行为）分别由部分变为完整、由完整变为部分，排序胜率分别上升 5 和 9 个百分点。第 07 题的两臂都遗漏了三个关键事实，DeepSeek 1729 的确认错误由 1 项降为 0 项。核对稿把“必须同网”改为建议，盲评把改写后的说法记为待定。
 
-图中各项变化按原版 SR → 核对臂显示，提交间隔取两次请求实际开始的时间差。GPT-2 列是送检主视图，RoBERTa 列按冻结的 SuperAnnotate 预处理和分词器复算，含两个特殊 token。−/+ 分别计入删改和增改的 token。运行 `python -B source/planner_residual_cases.py` 可用附带 JSON 重画图，持有完整本地 v31 与 v3 冻结档案时加 `--rebuild-data` 可重建 JSON。 [逐对分数、送检文本及全文盲评](results/controls/planner/readme_residual_q19_q37_q07.json) · [复算与绘图源码](source/planner_residual_cases.py)
+图中各项变化按原版 SR → 核对臂显示，提交间隔取两次请求实际开始的时间差。GPT-2 列是送检主视图，RoBERTa 列按冻结的 SuperAnnotate 预处理和分词器复算，含两个特殊 token。−/+ 分别计入删改和增改的 token。运行 `python -B source/planner_residual_cases.py` 可用附带 JSON 重画图，持有完整的 v31 冻结档案时加 `--rebuild-data` 可重建 JSON。 [逐对分数、送检文本及全文盲评](results/controls/planner/readme_residual_q19_q37_q07.json) · [复算与绘图源码](source/planner_residual_cases.py)
 
 #### 双 seed 顺序互换的敏感性分析
 
@@ -333,4 +333,4 @@ DeepSeek 2718 是原版 SR 先提交，SuperAnnotate 排序胜率 **52% → 70%*
 
 - [工作区导航](WORKSPACE_PATHS.md)汇总源码、盲评标注、逐题表、检测分数和生成日志。
 - 用仓库内的归档 JSON 重画首页图表。安装 Matplotlib 后在 v31 根目录运行 `python -B source/plot_readme.py`。
-- 完整实验复算使用同级目录中的 v3 完整本地归档，通过历史路径 `route_b3` 读取。按报告中的输入哈希核对本地副本。 [复算入口](WORKSPACE_PATHS.md#离线复算)
+- 复算脚本从本仓库的 `reference/` 读取冻结协议和实验归档，并按报告中的哈希核对输入。 [复算入口](reference/README.md#离线核验与复算)

@@ -1,6 +1,6 @@
 # AI Text Detection v31 工作区导航
 
-v31 复用 [AI Text Detection v3 冻结基线](https://github.com/JayyangLA/ai-text-detection-v3/blob/main/WORKSPACE_PATHS.md)。下方是源码、档案和报告入口。
+v31 的源码、输入和冻结实验档案从本仓库读取。 [随库归档与外部资源](reference/README.md)
 
 ## 报告
 

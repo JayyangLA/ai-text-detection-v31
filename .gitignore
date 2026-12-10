@@ -9,3 +9,7 @@ __pycache__/
 *.key
 *.tmp
 run.lock
+
+/assets/
+/shared_models/
+/reference/formal/module_transfer/data/*.parquet

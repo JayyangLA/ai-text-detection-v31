@@ -176,7 +176,7 @@ def main():
             totals.update(f"new_error_plan_{item['plan_presence']}" for item in pair["new_error_traces"])
         summaries[contrast] = {"pairs": len(block), **totals}
     save(RESULTS / "asqa_qwen20.json", {"domain": "ASQA", "model": model, "seeds": seeds,
-         "archive": f"{B3.name}/runs/test20_two_seeds", "writer_requests_verified": len(outputs),
+         "archive": "ai-text-detection-v3/runs/test20_two_seeds", "writer_requests_verified": len(outputs),
          "matched_pairs_verified": len(pairs), "summary": summaries, "pairs": pairs, "questions": questions})
     print(json.dumps(summaries, ensure_ascii=False, indent=2))
 

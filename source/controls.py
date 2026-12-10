@@ -10,8 +10,7 @@ import sys
 from tempfile import TemporaryDirectory
 
 
-ROOT = Path(__file__).resolve().parents[1]
-B3 = ROOT.parent / "ai-text-detection-v3"
+from prepare import B3, ROOT
 TRANSFER = B3 / "formal/module_transfer"
 EXPANSION = B3 / "formal/module_transfer_40"
 D_ONLY = B3 / "analysis/d_cross_domain"

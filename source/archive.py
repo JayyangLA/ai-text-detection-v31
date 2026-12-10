@@ -2,18 +2,46 @@
 from itertools import product
 import json
 import math
+import os
 import sys
+from pathlib import Path
 
 from prepare import B3, BASE, NEW, OLD, ROOT, read, sha
 
 sys.path.insert(0, str(B3 / "source"))
-from native_backends import load_view_tokenizer
-from project import file_sha, load_config
+from project import file_sha, load_config as load_frozen_config
 from workflow import build_messages, build_payload, digest, sanitized_passages
 
 
 DETECTORS = ("fast_gpt2", "desklib", "roberta", "superannotate", "radar", "mage")
 CONDITIONS = ("D", "S", "R")
+
+
+def load_config():
+    config = load_frozen_config()
+    assets = Path(os.environ.get("V31_ASSETS", ROOT / "assets")).resolve()
+    for name, model in config["models"].items():
+        model["path"] = str(assets / "models" / name)
+    config["detection"]["dependency_path"] = str(assets / "python_deps")
+    config["detection"]["nltk_data_path"] = str(assets / "nltk_data")
+    config["detection"]["device"] = os.environ.get("V31_DEVICE", config["detection"]["device"])
+    return config
+
+
+def load_view_tokenizer(config):
+    from transformers import AutoTokenizer
+
+    key = config["detection"]["tokenizer_asset"]
+    model = config["models"][key]
+    assets = Path(model["path"])
+    # The archive only tokenizes text. Full inference verifies model weights separately.
+    bundled = B3 / "tokenizers" / key
+    path = assets if (assets / "tokenizer.json").exists() else bundled
+    for name, digest in model["sha256"].items():
+        if Path(name).suffix not in {".bin", ".safetensors"}:
+            require((path / name).is_file() and file_sha(path / name) == digest,
+                    f"Missing or changed tokenizer asset: {path / name}")
+    return AutoTokenizer.from_pretrained(path, local_files_only=True)
 
 
 def require(condition, detail):
@@ -22,7 +50,29 @@ def require(condition, detail):
 
 
 def source_path(path):
-    return path.relative_to(ROOT.parent).as_posix()
+    # Preserve the labels saved in frozen verification files.
+    if path.is_relative_to(B3):
+        return "ai-text-detection-v3/" + path.relative_to(B3).as_posix()
+    return "ai-text-detection-v31/" + path.relative_to(ROOT).as_posix()
+
+
+def archived_path(label):
+    prefix, _, relative = label.partition("/")
+    # Older exports recorded directory aliases in their provenance keys.
+    roots = {
+        "ai-text-detection-v3": B3,
+        "route_b3": B3,
+        "reference": B3,
+        "ai-text-detection-v31": ROOT,
+        "route_b31": ROOT,
+    }
+    if prefix not in roots or not relative:
+        raise ValueError(f"Unknown archive path: {label}")
+    base = roots[prefix]
+    path = (base / relative).resolve()
+    if not path.is_relative_to(base):
+        raise ValueError(f"Archive path leaves its root: {label}")
+    return path
 
 
 def index(rows, key):

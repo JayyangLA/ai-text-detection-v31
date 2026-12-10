@@ -4,7 +4,7 @@ from itertools import product
 
 import numpy as np
 
-from archive import BASE, NEW, ROOT, file_sha, read, require
+from archive import BASE, NEW, ROOT, file_sha, read, require, source_path, archived_path
 from audit import bootstrap_weights, interval
 from planner_identical_writer_audit import DETECTOR, ORDERS, OUTPUT as AUDIT, PAIRED, score_comparisons
 from sr_live_analysis import human_pool
@@ -18,7 +18,7 @@ OUTPUT = ROOT / "results/controls/planner/readme_identical_writer_residual.json"
 def analyze():
     archived = read(AUDIT)
     paths = archived["archive_hashes"]
-    require(all(file_sha(ROOT.parent / path) == digest for path, digest in paths.items()),
+    require(all(file_sha(archived_path(path)) == digest for path, digest in paths.items()),
             "Frozen archive hashes changed")
     snapshot = read(PAIRED)
     design = read(NEW / "data/design.json")
@@ -99,7 +99,7 @@ def analyze():
         by_question=by_question, cumulative_exclusions=cumulative,
         pair_deltas=[dict(pair_id=row["pair_id"], question=row["number"], model=row["model"], seed=row["seed"],
                           first_arm=row["first_arm"], net_rank_wins=float(value)) for row, value in zip(rows, wins, strict=True)],
-        source_hashes={path.relative_to(ROOT.parent).as_posix(): file_sha(path) for path in (AUDIT, BASE / "scores.json")},
+        source_hashes={source_path(path): file_sha(path) for path in (AUDIT, BASE / "scores.json")},
         provider_calls=0, detector_runs=0,
     )
 

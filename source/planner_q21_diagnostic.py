@@ -6,7 +6,7 @@ from importlib import metadata
 import json
 import re
 
-from archive import B3, BASE, NEW, ROOT, file_sha, index, load_view_tokenizer, read, require, sha
+from archive import B3, BASE, NEW, ROOT, file_sha, index, load_view_tokenizer, read, require, sha, source_path
 from native_backends import split_super
 from planner_evidence_decomposition import BASELINE, DETECTOR, PAIRED, TREATMENT, archived_stage, pair_rows
 from planner_identical_writer_audit import OUTPUT as ORDER_AUDIT, actual_order
@@ -36,6 +36,8 @@ def super_tokenizer(config):
 
     settings = config["models"][DETECTOR]
     path = resolve_path(settings["path"])
+    if not (path / "vocab.json").is_file():
+        path = B3 / "tokenizers" / DETECTOR
     require(all((path / name).is_file() and file_sha(path / name) == settings["sha256"][name]
                 for name in TOKENIZER_FILES), "Frozen SuperAnnotate tokenizer differs")
     return RobertaTokenizer.from_pretrained(path, local_files_only=True, do_lower_case=True)
@@ -207,7 +209,7 @@ def build(question=QUESTION):
         within_question_mean_delta_pp=sum(r["rank_win_delta_pp"] for r in pairs) / len(pairs),
         contribution_fraction=leave_one["contribution"] / audit["overall"]["delta"]["estimate"],
         provider_calls=0, detector_runs=0,
-        archive_hashes={p.relative_to(ROOT.parent).as_posix(): file_sha(p)
+        archive_hashes={source_path(p): file_sha(p)
                         for p in (PAIRED, ORDER_AUDIT, BASE / "scores.json", B3 / "config.json",
                                   B3 / "source/native_backends.py", B3 / "source/upstream/preprocessing.py")},
         backend_tokenizer_hashes={name: config["models"][DETECTOR]["sha256"][name] for name in TOKENIZER_FILES},

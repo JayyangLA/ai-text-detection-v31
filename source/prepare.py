@@ -6,7 +6,7 @@ from pathlib import Path
 import string
 
 ROOT = Path(__file__).resolve().parents[1]
-B3 = ROOT.parent / "ai-text-detection-v3"
+B3 = ROOT / "reference"
 OLD = B3 / "formal/module_transfer"
 NEW = B3 / "formal/module_transfer_40"
 BASE = B3 / "analysis/d_cross_domain"
