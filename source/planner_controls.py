@@ -45,7 +45,7 @@ def requirements_planner(protocol, question, passages, seed, control):
 
 
 def requirement_writers(protocol, question, passages, seed, no_plan, baseline, treatment):
-    """Bind independently generated original and requirements-first plans through the same B31 gate."""
+    """Bind independently generated original and requirements-first plans through the same v31 gate."""
     return {
         arm: frozen_writer_pair(protocol, question, passages, seed, no_plan, plan)
         for arm, plan in (("baseline_sr", baseline), ("requirements_sr", treatment))
@@ -135,7 +135,7 @@ def freeze(control="both"):
 
     original, source_verification = collect()
     require(original == read_json(SR / "requests.json") and source_verification == read_json(SR / "verification.json"),
-            "B3 inputs or original B31 SR−R design changed")
+            "B3 inputs or original v31 SR−R design changed")
     questions = index(read_json(AUDIT), lambda q: q["qid"])
     fact_counts = Counter(f["kind"] for q in questions.values() for f in q["facts"])
     require(fact_counts == {"core": 150, "supplement": 62}, f"Frozen scoring rubric changed: {fact_counts}")

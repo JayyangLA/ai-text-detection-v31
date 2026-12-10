@@ -29,7 +29,7 @@ def pair_key(row):
 
 def frozen_stage(meta, role, arm):
     path = ROOT / meta["stage_path"]
-    require(path.resolve().is_relative_to(ROOT.resolve()), f"Stage path outside B31: {path}")
+    require(path.resolve().is_relative_to(ROOT.resolve()), f"Stage path outside v31: {path}")
     stage = read_json(path)
     expected = {k: v for k, v in stage.items() if k != "record_sha256"}
     require(stage["record_sha256"] == digest(expected) and stage["stage_key"] == meta["stage_key"]

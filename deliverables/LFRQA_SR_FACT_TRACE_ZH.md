@@ -52,7 +52,7 @@
 ## 离线复算
 
 ```powershell
-Set-Location -LiteralPath 'F:/Codex_workspace/nlp_pre/route_b31'
+Set-Location -LiteralPath 'F:/Codex_workspace/nlp_pre/ai-text-detection-v31'
 & F:/Anaconda/envs/harness/python.exe -B -X utf8 source/sr_fact_trace.py --analyze
 & F:/Anaconda/envs/harness/python.exe -B -X utf8 source/sr_fact_trace.py --view 02 20 21 24 29 40
 ```

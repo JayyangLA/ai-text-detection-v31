@@ -1,4 +1,4 @@
-# B31 M 空反馈对照
+# v31 M 空反馈对照
 
 **首批 57 对的同期比较中，保留建议臂的正确事实覆盖由 92 次增至 98 次，错误由 27 项减至 24 项。** 关键事实新增 7 次、失去 8 次，净增来自补充事实。跨日补齐的 11 对中，正确覆盖由 12 次增至 15 次，错误由 7 项增至 8 项。下文按批次报告，逐题表可以查看全部 69 对的正文、盲评以及六个检测器的分数和报警变化。 [34 题逐题表](../results/controls/m_live/QUESTION_PAIRS_ZH.html) · [69 对结果 JSON](../results/controls/m_live/paired_analysis.json)
 
@@ -51,7 +51,7 @@
 
 ## 离线复算
 
-在 B31 根目录执行，读取已验证的响应和冻结盲评。首批快照的独立复算命令见首批报告。
+在 v31 根目录执行，读取已验证的响应和冻结盲评。首批快照的独立复算命令见首批报告。
 
 ```powershell
 & F:/Anaconda/envs/harness/python.exe -B source/m_live_archive.py --verify

@@ -41,9 +41,9 @@ R 相对 D 的关键事实净增 10 次，相对 S 净增 1 次。两组的大�
 | MAGE | Qwen | −6.59 [−17.16, 3.31] | +8.75 [−5.00, 22.50] | −4.58 [−15.06, 5.97] | +6.25 [−6.25, 20.00] |
 | MAGE | DeepSeek | −15.53 [−22.84, −8.61] | +2.50 [−2.50, 7.50] | +2.14 [−4.36, 8.29] | −2.50 [−6.25, 0.00] |
 
-R−D 有五个 AUROC 区间完全为负，DeepSeek 的 Fast-GPT2 区间完全为正。R−S 只有 DeepSeek 的 RoBERTa AUROC 区间完全为负。全部 FNR 区间均含零。B31 把 72 个 B3 条件指标和 48 个配对区间逐一复算至一致。 [完整点估计、区间、方向和阈值](../results/audit/paired_statistics.json)
+R−D 有五个 AUROC 区间完全为负，DeepSeek 的 Fast-GPT2 区间完全为正。R−S 只有 DeepSeek 的 RoBERTa AUROC 区间完全为负。全部 FNR 区间均含零。v31 把 72 个 B3 条件指标和 48 个配对区间逐一复算至一致。 [完整点估计、区间、方向和阈值](../results/audit/paired_statistics.json)
 
-按答题结果分组后，R−D 有 89 对新增了至少一个被片段完整支持的事实。在这 89 对里，Desklib 有 12 对从报警转为漏检、4 对从漏检转为报警，净 FNR 为 +9.0 个百分点。Fast-GPT2 对同一批配对有 6 对从报警转为漏检、14 对反向变化，净 FNR 为 −9.0 个百分点。另 71 对没有新增完整支持事实，Desklib 的两种翻转分别为 10 和 7，Fast-GPT2 为 10 和 11。分组使用归档答案里已经发生的变化，显示不同检测器和事实增益的共现模式。要估计单段内容的作用，B31 已核验四题的单段证据替换对照。 [分组数据](../results/audit/paired_statistics.json) · [R 对照设计](CONTROLS_ZH.md#r-的单段证据替换)
+按答题结果分组后，R−D 有 89 对新增了至少一个被片段完整支持的事实。在这 89 对里，Desklib 有 12 对从报警转为漏检、4 对从漏检转为报警，净 FNR 为 +9.0 个百分点。Fast-GPT2 对同一批配对有 6 对从报警转为漏检、14 对反向变化，净 FNR 为 −9.0 个百分点。另 71 对没有新增完整支持事实，Desklib 的两种翻转分别为 10 和 7，Fast-GPT2 为 10 和 11。分组使用归档答案里已经发生的变化，显示不同检测器和事实增益的共现模式。要估计单段内容的作用，v31 已核验四题的单段证据替换对照。 [分组数据](../results/audit/paired_statistics.json) · [R 对照设计](CONTROLS_ZH.md#r-的单段证据替换)
 
 ## 代表性案例
 
@@ -54,4 +54,4 @@ R−D 有五个 AUROC 区间完全为负，DeepSeek 的 Fast-GPT2 区间完全�
 
 ## LFRQA 的 S−D
 
-同一套逐题要点也用于 S−D 的 160 对初稿。S 新增 48 个关键事实和 25 个补充事实，失去 39 个关键事实和 24 个补充事实。19 对从无错误变为有错误，总错误数由 34 降至 27。LFRQA 的 S 与 D 都使用空证据。带检索的 SR−R 初稿对照见 ASQA 原 20 题 P/RP 归档，按 Qwen 和双 seed 单独报告。 [规划对照](PLANNING_ZH.md) · [B31 规划输入校验](../results/planning/plan_gate_verification.json)
+同一套逐题要点也用于 S−D 的 160 对初稿。S 新增 48 个关键事实和 25 个补充事实，失去 39 个关键事实和 24 个补充事实。19 对从无错误变为有错误，总错误数由 34 降至 27。LFRQA 的 S 与 D 都使用空证据。带检索的 SR−R 初稿对照见 ASQA 原 20 题 P/RP 归档，按 Qwen 和双 seed 单独报告。 [规划对照](PLANNING_ZH.md) · [v31 规划输入校验](../results/planning/plan_gate_verification.json)

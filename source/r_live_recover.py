@@ -1,4 +1,4 @@
-"""Recover one interrupted B31 R pair in a separate journal under a cumulative cap."""
+"""Recover one interrupted v31 R pair in a separate journal under a cumulative cap."""
 import argparse
 import os
 

@@ -4,7 +4,7 @@ Qwen 的 40 对 S−D 初稿里，规划新增 6 项核心事实、漏掉 7 项�
 
 ## 归档和核验
 
-使用 B3 `runs/test20_two_seeds/outputs.json` 中 ASQA 原 20 题的 D、P、R、RP 四组原始初稿，P 在 B31 写为 S，RP 写为 SR。每道题取 seed 1729 和 2718，共 160 份初稿、每个对照 40 对。脚本经 `draft_stage_key` 回查 `stages/` 中的初稿和 `plan_stage_key`，核对题号、原条件、seed、模型、初稿原文及 SHA-256。80 对 writer 请求去掉规划块后逐字段相同，R/RP 使用同序检索 ID。
+使用 B3 `runs/test20_two_seeds/outputs.json` 中 ASQA 原 20 题的 D、P、R、RP 四组原始初稿，P 在 v31 写为 S，RP 写为 SR。每道题取 seed 1729 和 2718，共 160 份初稿、每个对照 40 对。脚本经 `draft_stage_key` 回查 `stages/` 中的初稿和 `plan_stage_key`，核对题号、原条件、seed、模型、初稿原文及 SHA-256。80 对 writer 请求去掉规划块后逐字段相同，R/RP 使用同序检索 ID。
 
 判读时以题目、冻结参考和短答案为起点，先给每题统一列出独立事实，再看随机排列的 A–H 初稿。完整正确、部分回答、确认错误与资料不足分开记录。配对汇总统计完整正确点和确认错误的集合差。同一个要点在不同种子上发生变化各计一次。人类参考中与正式资料冲突的要点在逐题备注中标明。逐条回查了各配对中新出现的确认错误，标出它是否已在规划文字中写明。 [逐题初稿与配对记录](../results/planning/asqa_qwen20.json) · [错误与提纲原句](../data/annotations/planning_error_traces.json)
 
@@ -31,13 +31,13 @@ Qwen 的 40 对 S−D 初稿里，规划新增 6 项核心事实、漏掉 7 项�
 
 ## B3 结论的适用范围
 
-B3 `runs/test20_two_seeds/plan_audit.json` 的 79/85 是预选 5 题中提纲命题进入初稿的次数。B31 用同题未规划初稿作基线，核验了全 20 题中正确内容与错误分别增加了多少。原 20 题的 Qwen 结果由两名 Codex 审阅者分题完成，同题没有独立复评，表格用于本次归档描述。
+B3 `runs/test20_two_seeds/plan_audit.json` 的 79/85 是预选 5 题中提纲命题进入初稿的次数。v31 用同题未规划初稿作基线，核验了全 20 题中正确内容与错误分别增加了多少。原 20 题的 Qwen 结果由两名 Codex 审阅者分题完成，同题没有独立复评，表格用于本次归档描述。
 
 两道题的冻结参考需要按具体问法处理。《玩具总动员 2》的官方原声带明确区分 Robert Goulet 和 Tom Scott 的版本，Gipsy Kings 的西语版本归入第 3 部。美国正式进入对德、意的欧洲战事按 1941 年 12 月 11 日的宣战记录判断，12 月 7 日对应珍珠港事件。 [第 2 部原声带](https://disney.go.com/disneyrecords/toystory2/index.html) · [第 3 部原声带](https://www.randynewman.com/albums/toy-story-3-soundtrack/) · [美国国务院档案](https://history.state.gov/countries/germany)
 
 ## 复算
 
-从 B31 根目录运行。复算读取冻结初稿、两份匿名事实判读和错误溯源记录，在 `results/planning/asqa_qwen20.json` 输出每题初稿、题号、原始条件、文本哈希、提纲、配对差和汇总。
+从 v31 根目录运行。复算读取冻结初稿、两份匿名事实判读和错误溯源记录，在 `results/planning/asqa_qwen20.json` 输出每题初稿、题号、原始条件、文本哈希、提纲、配对差和汇总。
 
 ```powershell
 & F:/Anaconda/envs/harness/python.exe -B -X utf8 source/planning_audit.py

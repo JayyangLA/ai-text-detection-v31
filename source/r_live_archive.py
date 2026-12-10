@@ -1,4 +1,4 @@
-"""Verify the contemporaneous B31 R run or show one question for blind review."""
+"""Verify the contemporaneous v31 R run or show one question for blind review."""
 
 import argparse
 from collections import Counter, defaultdict

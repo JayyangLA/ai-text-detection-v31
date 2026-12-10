@@ -4,7 +4,7 @@
 
 ## 第一项　先列清题目要求再取证
 
-对照臂使用同期重跑的原版 Planner。改进臂只替换 Planner 的一段任务指令，要求先区分直接问题、适用对象和必要条件，再为每一项筛选能支持它的片段和原句。内部取证时用精确原句，输出在原有 `source` 字段登记来源 ID。可靠且直接相关的模型知识仍可标为 `model_knowledge`。缺条件或把握不足时放入 `unresolved`。两臂输出仍用原 JSON 字段，经同一 B31 校验，再由同一 Writer 设置生成。
+对照臂使用同期重跑的原版 Planner。改进臂只替换 Planner 的一段任务指令，要求先区分直接问题、适用对象和必要条件，再为每一项筛选能支持它的片段和原句。内部取证时用精确原句，输出在原有 `source` 字段登记来源 ID。可靠且直接相关的模型知识仍可标为 `model_knowledge`。缺条件或把握不足时放入 `unresolved`。两臂输出仍用原 JSON 字段，经同一 v31 校验，再由同一 Writer 设置生成。
 
 这项对照估计整项提示改动的效果。先看 Planner 漏列、只列一部分、错用片段各有多少，再看改动能否增加初稿的正确覆盖。按原 top-3 的完整、部分及无实质支持分别报结果。
 
@@ -68,7 +68,7 @@
 ## 离线复算
 
 ```powershell
-Set-Location -LiteralPath 'F:/Codex_workspace/nlp_pre/route_b31'
+Set-Location -LiteralPath 'F:/Codex_workspace/nlp_pre/ai-text-detection-v31'
 & F:/Anaconda/envs/harness/python.exe -B -X utf8 source/planner_controls.py --verify
 & F:/Anaconda/envs/harness/python.exe -B -X utf8 source/planner_controls.py --verify --control requirements
 & F:/Anaconda/envs/harness/python.exe -B -X utf8 source/planner_controls.py --verify --control evidence

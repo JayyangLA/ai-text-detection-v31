@@ -1,4 +1,4 @@
-"""Verify paired B31 M generation and expose question-level blind review."""
+"""Verify paired v31 M generation and expose question-level blind review."""
 
 import argparse
 from collections import Counter, defaultdict

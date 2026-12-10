@@ -1,4 +1,4 @@
-"""Rebuild and verify exact B3 inputs for two B31 paired controls."""
+"""Rebuild and verify exact B3 inputs for two v31 paired controls."""
 
 import argparse
 from collections import Counter

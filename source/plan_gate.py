@@ -1,15 +1,15 @@
-"""Guard future B31 Writer requests and audit the equivalent B3 requests."""
+"""Guard future v31 Writer requests and audit the equivalent B3 requests."""
 
 import argparse
 from collections import Counter
 
-from controls import (B3, D_ONLY, EXPANSION, TRANSFER, RunStore, atomic_json,
+from controls import (B3, D_ONLY, EXPANSION, ROOT, TRANSFER, RunStore, atomic_json,
                       build_messages, build_payload, digest, file_hash, load_protocol,
                       read_json, relative, require, sanitized_passages, text_hash)
 from workflow import validate_plan
 
 
-RESULTS = B3.parent / "route_b31/results/planning"
+RESULTS = ROOT / "results/planning"
 
 
 def writer_request(protocol, question, passages, seed, planner=None):
@@ -71,11 +71,11 @@ def verify_row(directory, manifest, row, task, model, cohort, passages, validati
                 and not prospective["validation"]["forward_raw"]
                 and prospective["payload"] == expected_fallback
                 and prospective["payload"] != archived_writer,
-                f"Invalid plan entered B31 Writer input: {directory}/{qid}/{seed}")
+                f"Invalid plan entered v31 Writer input: {directory}/{qid}/{seed}")
     else:
         require(prospective["disposition"] == "plan_used"
                 and prospective["payload"] == archived_writer,
-                f"B31 unexpectedly changed a valid plan input: {directory}/{qid}/{seed}")
+                f"v31 unexpectedly changed a valid plan input: {directory}/{qid}/{seed}")
     return dict(cohort=cohort, qid=qid, model=model, seed=seed, condition=condition,
                 validation=validation, raw_plan_forwarded_in_b3=True,
                 b31_disposition=prospective["disposition"],
@@ -180,7 +180,7 @@ def main():
     atomic_json(RESULTS / "plan_gate_rows.json", rows)
     atomic_json(RESULTS / "plan_gate_verification.json", output)
     print(f"Verified {len(rows)} archive plans and Writer requests. "
-          f"B31 preserved {len(rows) - len(invalid)} valid and gated {len(invalid)} invalid inputs.")
+          f"v31 preserved {len(rows) - len(invalid)} valid and gated {len(invalid)} invalid inputs.")
 
 
 if __name__ == "__main__":

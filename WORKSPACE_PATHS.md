@@ -6,7 +6,7 @@ v31 复用 [AI Text Detection v3 冻结基线](https://github.com/JayyangLA/ai-t
 
 | 入口 | 内容 |
 |---|---|
-| [B3 缺陷与 B31 改动清单](deliverables/DEFECTS_ZH.md) | R、S、M 各项问题、源码和档案证据、受影响的结论、改动和验收 |
+| [B3 缺陷与 v31 改动清单](deliverables/DEFECTS_ZH.md) | R、S、M 各项问题、源码和档案证据、受影响的结论、改动和验收 |
 | [LFRQA 40 题审计报告](deliverables/LFRQA_AUDIT_ZH.md) | 片段实际支持、答案质量、双 seed 配对区间和典型案例 |
 | [40 题内部逐题表](results/audit/QUESTION_AUDIT_ZH.html) | 展开题号查看参考、片段 ID 和原句、12 份盲评结果、六个检测器的分数和报警翻转 |
 | [ASQA 归档规划对照](deliverables/PLANNING_ZH.md) | 原 20 题 Qwen 的 P−D 和 RP−R、事实增删、错误从提纲到初稿的追溯 |

@@ -1,4 +1,4 @@
-"""Verify the B31 LFRQA SR−R live archive and expose blind question views."""
+"""Verify the v31 LFRQA SR−R live archive and expose blind question views."""
 import argparse
 from collections import Counter, defaultdict
 from datetime import datetime

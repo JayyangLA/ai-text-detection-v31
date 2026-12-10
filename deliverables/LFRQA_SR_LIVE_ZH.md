@@ -1,4 +1,4 @@
-# B31 LFRQA SR−R 同期实验
+# v31 LFRQA SR−R 同期实验
 
 **加入规划后，正确事实覆盖由 385 次降至 357 次。** 160 对中，关键事实新增 21 次、失去 48 次，占全部 28 次净减少中的 27 次。确认错误由 51 项降至 46 项。检测变化依模型和检测器而异，Qwen 的 MAGE 和 DeepSeek 的 SuperAnnotate 的 AUROC 差值区间完全为负。 [40 题逐题表](../results/controls/sr/live_analysis/QUESTION_PAIRS_ZH.html) · [完整配对数据](../results/controls/sr/live_analysis/paired_analysis.json)
 
@@ -6,7 +6,7 @@
 
 2026 年 12 月 4 日 16:07–16:14（北京时间），沿用 B3 的阿里云百炼配置完成 480 次提交。40 题 × 2 生成器 × 2 seed，共 160 次 Planner、160 次 R Writer 和 160 次 SR Writer。提交与响应一一对应，模型名、全文哈希、原 top-3 的 ID、顺序和内容、Writer 参数及请求正文均已逐对核验。成功响应合计报告 408,507 tokens。 [生成与请求验收](../results/controls/sr/live_analysis/generation_verification.json)
 
-同一批次最多四对并行，请求发送入口设 0.75 秒间隔。每对的两份 Writer 请求按 seed 倒换顺序，1729 先 R，2718 先 SR。两臂日志中的提交时间相隔 2.19–4.64 秒，中位数 3.12 秒。R 保持 `(none)`，SR 仅在预写区加入 B31 校验通过的规划。
+同一批次最多四对并行，请求发送入口设 0.75 秒间隔。每对的两份 Writer 请求按 seed 倒换顺序，1729 先 R，2718 先 SR。两臂日志中的提交时间相隔 2.19–4.64 秒，中位数 3.12 秒。R 保持 `(none)`，SR 仅在预写区加入 v31 校验通过的规划。
 
 | 样本状态 | 配对数 |
 |---|---:|
@@ -71,7 +71,7 @@
 
 ## 离线复算
 
-在 B31 根目录执行。用现有生成日志与冻结盲评重算评分和表格。
+在 v31 根目录执行。用现有生成日志与冻结盲评重算评分和表格。
 
 ```powershell
 & F:/Anaconda/envs/harness/python.exe -B source/sr_live_archive.py --verify

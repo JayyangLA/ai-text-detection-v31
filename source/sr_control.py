@@ -1,4 +1,4 @@
-"""Verify frozen LFRQA SR−R inputs and exercise the B31 planning gate offline."""
+"""Verify frozen LFRQA SR−R inputs and exercise the v31 planning gate offline."""
 import argparse
 from collections import Counter
 from itertools import product
@@ -128,7 +128,7 @@ def collect():
             and original["seeds"] == seeds and len(old) == len(new) == 20 and len(set(qids)) == 40
             and seeds == [1729, 2718] and len(set(models)) == 2, "Unexpected LFRQA roster")
     audits = index(read_json(AUDIT), lambda row: row["qid"])
-    require(set(audits) == set(qids), "B31 audit has a different question roster")
+    require(set(audits) == set(qids), "v31 audit has a different question roster")
     cohorts = ((TRANSFER, old, original["questions"]), (EXPANSION, new, design["questions"]["LFRQA"]))
     protocol = load_protocol()
     pairs = []
